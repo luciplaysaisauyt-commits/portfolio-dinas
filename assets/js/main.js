@@ -136,17 +136,6 @@
     },{threshold:0.5}).observe(el);
   });
 
-  /* ── 8. КАСТОМНЫЙ КУРСОР ── */
-  if (!isTouch) {
-    var cursor=document.getElementById('dinCursor'), ring=document.getElementById('dinCursorRing');
-    if (cursor && ring) {
-      var mx=-999,my=-999,rx=-999,ry=-999,moved=false;
-      cursor.style.cssText+=';left:-999px;top:-999px;opacity:0'; ring.style.cssText+=';left:-999px;top:-999px;opacity:0';
-      document.addEventListener('mousemove',function(e){ mx=e.clientX;my=e.clientY; cursor.style.left=mx+'px'; cursor.style.top=my+'px'; if(!moved){moved=true;cursor.style.opacity='1';ring.style.opacity='1';} },{passive:true});
-      (function animRing(){ rx+=(mx-rx)*0.09; ry+=(my-ry)*0.09; ring.style.left=rx+'px'; ring.style.top=ry+'px'; requestAnimationFrame(animRing); })();
-    }
-  }
-
   /* ── 10. SCROLL REVEAL + PROGRESS BAR ── */
   document.addEventListener('DOMContentLoaded', function(){
     var bar=document.getElementById('progressBar')||document.getElementById('psProgress')||document.getElementById('ubProgress');

@@ -67,7 +67,7 @@ a { text-decoration: none; color: inherit; }
 .gallery-header__left { display: flex; flex-direction: column; gap: 4px; }
 .gallery-header__eyebrow {
   font-family: var(--mono);
-  font-size: 9px; letter-spacing: 0.26em; text-transform: uppercase;
+  font-size: 11px; letter-spacing: 0.01em;
   color: var(--accent);
 }
 .gallery-header__title {
@@ -75,7 +75,6 @@ a { text-decoration: none; color: inherit; }
   font-size: clamp(32px, 4.2vw, 56px);
   font-weight: 300; line-height: 0.9; color: #fff;
 }
-.gallery-header__title em { font-style: italic; color: var(--accent); }
 .gallery-header__count {
   font-family: var(--mono);
   font-size: clamp(48px, 8vw, 96px); font-weight: 700;
@@ -208,7 +207,7 @@ a { text-decoration: none; color: inherit; }
 }
 .bcard__cat {
   font-family: var(--mono);
-  font-size: 8px; letter-spacing: 0.22em; text-transform: uppercase;
+  font-size: 11px; letter-spacing: 0.01em;
   color: var(--accent); margin-bottom: 6px; display: block;
 }
 .bcard__title {
@@ -234,7 +233,7 @@ a { text-decoration: none; color: inherit; }
 .bcard__cta {
   display: inline-flex; align-items: center; gap: 7px;
   font-family: var(--mono);
-  font-size: 8.5px; letter-spacing: 0.14em; text-transform: uppercase;
+  font-size: 11px; letter-spacing: 0.01em;
   color: var(--accent);
   padding: 8px 14px; margin-top: 12px;
   border: 1px solid rgba(200,169,110,0.32);
@@ -252,7 +251,6 @@ a { text-decoration: none; color: inherit; }
 .bcard__cta--status .status-dot {
   width: 6px; height: 6px; border-radius: 50%;
   background: var(--accent); flex-shrink: 0;
-  animation: avpulse 2.4s ease-in-out infinite;
 }
 
 /* ─────────────────────────────────────
@@ -263,7 +261,7 @@ a { text-decoration: none; color: inherit; }
 }
 .bcard__chip {
   font-family: var(--mono);
-  font-size: 8px; letter-spacing: 0.08em; text-transform: uppercase;
+  font-size: 11px; letter-spacing: 0.01em;
   color: rgba(255,255,255,0.72);
   background: rgba(255,255,255,0.06);
   border: 1px solid rgba(255,255,255,0.10);
@@ -312,8 +310,7 @@ a { text-decoration: none; color: inherit; }
 .bcard__phone-screen img{ width: 100%; height: 100%; object-fit: cover; display: block; }
 .bcard__phone-screen img.is-hidden{ display: none; }
 .bcard__phone-screen .ph-empty{
-  font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: .14em;
-  text-transform: uppercase; color: rgba(255,255,255,.32);
+  font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.01em; color: rgba(255,255,255,.32);
 }
 
 .bcard__browser{
@@ -343,8 +340,7 @@ a { text-decoration: none; color: inherit; }
 .bcard__browser-screen img{ width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
 .bcard__browser-screen img.is-hidden{ display: none; }
 .bcard__browser-screen .ph-empty{
-  font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: .14em;
-  text-transform: uppercase; color: rgba(255,255,255,.32);
+  font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.01em; color: rgba(255,255,255,.32);
 }
 
 /* small 1-cell cards need a smaller browser frame so it never overflows */
@@ -387,7 +383,7 @@ a { text-decoration: none; color: inherit; }
 .bcard__expand {
   position: absolute; right: 12px; bottom: 10px; z-index: 5;
   display: inline-flex; align-items: center; gap: 5px;
-  font-family: var(--mono); font-size: 8px; letter-spacing: 0.14em; text-transform: uppercase;
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.01em;
   color: rgba(255,255,255,0.7);
   opacity: 0; transform: translateY(4px);
   transition: opacity 0.3s var(--ease), transform 0.3s var(--ease);
@@ -429,7 +425,7 @@ a { text-decoration: none; color: inherit; }
 }
 .intro__eyebrow {
   font-family: var(--mono);
-  font-size: 8px; letter-spacing: 0.24em; text-transform: uppercase;
+  font-size: 11px; letter-spacing: 0.01em;
   color: var(--accent); margin-bottom: 10px; display: block;
 }
 .intro__name {
@@ -437,10 +433,9 @@ a { text-decoration: none; color: inherit; }
   font-size: clamp(28px, 3.4vw, 42px);
   font-weight: 300; line-height: 1.0; color: #fff; margin-bottom: 8px;
 }
-.intro__name em { font-style: italic; color: var(--accent); }
 .intro__role {
   font-family: var(--mono);
-  font-size: 8px; letter-spacing: 0.16em; text-transform: uppercase;
+  font-size: 11px; letter-spacing: 0.01em;
   color: rgba(255,255,255,0.35); margin-bottom: 12px;
 }
 .intro__line {
@@ -471,19 +466,15 @@ a { text-decoration: none; color: inherit; }
   border-radius: 999px;
   background: rgba(62,184,90,0.05);
   font-family: var(--mono);
-  font-size: 8px; letter-spacing: 0.16em; text-transform: uppercase;
+  font-size: 11px; letter-spacing: 0.01em;
   color: rgba(255,255,255,0.52);
   margin-top: 12px;
 }
 .avail-dot {
   width: 5px; height: 5px; border-radius: 50%;
   background: #3eb85a; flex-shrink: 0;
-  animation: avpulse 2.4s ease-in-out infinite;
 }
-@keyframes avpulse {
-  0%,100% { box-shadow: 0 0 0 2px rgba(62,184,90,0.18); }
-  50%     { box-shadow: 0 0 0 5px rgba(62,184,90,0.07); }
-}
+
 
 /* ─────────────────────────────────────
    CTA CARD
@@ -505,7 +496,7 @@ a { text-decoration: none; color: inherit; }
 }
 .cta__eyebrow {
   font-family: var(--mono);
-  font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase;
+  font-size: 11px; letter-spacing: 0.01em;
   color: var(--accent); margin-bottom: 8px; display: block;
 }
 .cta__title {
@@ -513,7 +504,6 @@ a { text-decoration: none; color: inherit; }
   font-size: clamp(28px, 3.2vw, 40px);
   font-weight: 300; line-height: 1.02; color: #fff; margin-bottom: 10px;
 }
-.cta__title em { font-style: italic; color: var(--accent); }
 .cta__line {
   width: 30px; height: 1px;
   background: linear-gradient(to right, var(--accent), transparent);
@@ -645,7 +635,7 @@ a { text-decoration: none; color: inherit; }
   pointer-events: none;
 }
 .reel-lightbox.is-visible .reel-lightbox__meta { opacity: 1; transform: none; }
-.reel-lightbox__meta-cat { font-family: var(--mono); font-size: 8px; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); }
+.reel-lightbox__meta-cat { font-family: var(--mono); font-size: 11px; letter-spacing: 0.01em; color: var(--accent); }
 .reel-lightbox__meta-title { font-family: var(--serif); font-size: clamp(18px, 3vw, 24px); color: #fff; margin-top: 3px; }
 
 .reel-lightbox__progress {

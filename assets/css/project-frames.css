@@ -83,7 +83,7 @@
   background: rgba(0,0,0,.78); backdrop-filter: blur(8px);
   border: 1px solid rgba(255,255,255,.13);
   color: rgba(255,255,255,.82);
-  font-size: 9px; letter-spacing: .14em; text-transform: uppercase;
+  font-size: 11px; letter-spacing: 0.01em;
   font-family: var(--font-mono, 'Space Mono', monospace);
   pointer-events: none; white-space: nowrap;
 }
@@ -91,9 +91,8 @@
 .pf__tag--after  { border-color: rgba(255,215,0,.5); color: #FFD700; }
 .pf__tag--alert  {
   background: #FF3B3B; border-color: #FF3B3B; color: #fff; font-weight: 700;
-  animation: pfPulse 2s ease-in-out infinite;
 }
-@keyframes pfPulse { 0%,100%{opacity:1} 50%{opacity:.6} }
+
 
 .pf__overlay {
   position: absolute; inset: 0;
@@ -105,7 +104,7 @@
   position: absolute; bottom: 10px; right: 10px; z-index: 2;
   padding: 6px 12px; border-radius: 5px;
   background: #FFD700; color: #080808;
-  font-size: 9px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+  font-size: 11px; font-weight: 700; letter-spacing: 0.01em;
   font-family: var(--font-mono, 'Space Mono', monospace); pointer-events: none;
 }
 

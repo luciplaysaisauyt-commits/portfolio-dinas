@@ -68,15 +68,3 @@ const mobileClose = document.getElementById('mobileClose');
 burger?.addEventListener('click', () => mobileMenu.classList.add('open'));
 mobileClose?.addEventListener('click', () => mobileMenu.classList.remove('open'));
 mobileMenu?.addEventListener('click', (e) => { if (e.target === mobileMenu) mobileMenu.classList.remove('open'); });
-
-// Custom cursor
-const cursor = document.getElementById('dinCursor');
-const ring = document.getElementById('dinCursorRing');
-if (cursor && ring) {
-  document.addEventListener('mousemove', e => {
-    cursor.style.left = e.clientX + 'px';
-    cursor.style.top  = e.clientY + 'px';
-    ring.style.left   = e.clientX + 'px';
-    ring.style.top    = e.clientY + 'px';
-  });
-}
