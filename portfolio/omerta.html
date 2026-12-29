@@ -65,7 +65,7 @@
         <div class="case-subnav-pill" role="navigation" aria-label="Case sections">
           <a href="#overview" class="case-subnav-link">Overview</a>
           <a href="#structure" class="case-subnav-link">IA &amp; Flow</a>
-          <a href="#table" class="case-subnav-link">Player feedback</a>
+          <a href="#table" class="case-subnav-link">User test</a>
           <a href="#colours" class="case-subnav-link">Colours</a>
           <a href="#mistakes" class="case-subnav-link">Mistakes</a>
           <a href="#laws" class="case-subnav-link">UX laws</a>
@@ -110,7 +110,7 @@
             <h2 class="case-h2">In short</h2>
             <dl class="case-cols">
               <div><dt>Problem</dt><dd>Classic Mafia needs ten people, and someone has to explain the rules. That is hard to arrange, even with friends.</dd></div>
-              <div><dt>What I did</dt><dd>I designed the structure, the user flows and the interface. Then I built the frontend and backend with one collaborator.</dd></div>
+              <div><dt>What I did</dt><dd>I designed the structure, the user flows and the interface, and tested the game table with 10 people. I built the frontend and backend with one collaborator.</dd></div>
               <div><dt>Result</dt><dd>The product is live. It has 2,000+ registered users, and 40–50 people play online every day.</dd></div>
             </dl>
           </section>
@@ -136,8 +136,22 @@
           </section>
 
           <section class="case-section" id="table" data-reveal>
-            <h2 class="case-h2">What players told us about the table</h2>
-            <p class="case-p">Players said the table was uncomfortable to use. They saw too many panels and buttons at the bottom, all at once. This came from player feedback, not from a formal usability test.</p>
+            <h2 class="case-h2">I tested the table with 10 people</h2>
+            <p class="case-p">They played on phones. The table was uncomfortable for them: too many panels and buttons in the bottom bar, all at once. So I moved the buttons they rarely need behind a gear.</p>
+            <dl class="case-cols">
+              <div><dt>Who</dt><dd>10 people, on phones.</dd></div>
+              <div><dt>What I asked them to do</dt><dd>Press the buttons, try the functions and tell me what is inconvenient.</dd></div>
+              <div><dt>What it cannot tell</dt><dd>There are no numbers for time or mistakes here. The test shows what gets in the way, not by how much.</dd></div>
+            </dl>
+
+            <h3 class="dg-h">The same moment on a phone</h3>
+            <div class="ba-pair">
+              <figure><img src="/assets/images/omerta/phone-before.webp" alt="Old Mafia table on a phone held sideways: eleven buttons in two columns on the right and red frames around most players" width="1688" height="780" loading="lazy" decoding="async"><figcaption><strong>Before, August 2026: 11 buttons</strong>They stand in two columns, without labels and in different colours. Everyone put up for the vote also gets a red frame, so it is hard to see who is speaking.</figcaption></figure>
+              <figure><img src="/assets/images/omerta/phone-after.webp" alt="New Mafia table on a phone held sideways: one column of buttons on the right with one red button, and a green frame around the person who speaks" width="1688" height="780" loading="lazy" decoding="async"><figcaption><strong>After, December 2026: 8 buttons</strong>One column and one filled button, Pass, because it ends your speech. Only the person who speaks has a frame. Players put up for the vote are shown as numbers in the middle.</figcaption></figure>
+            </div>
+            <p class="case-p case-note">I ran both versions of the project code at phone size and stopped at the same step: it is your turn to speak. When the phone is held sideways, the bottom bar stands on the right. The before picture is the last version before table settings moved into the gear. Sample characters stand in for real players.</p>
+
+            <h3 class="dg-h">The bar on a computer</h3>
             <div class="ba-pair">
               <figure><img src="/assets/images/omerta/bar-before.webp" alt="Old bottom bar with five buttons: Hide role, Settings, Shout, More and Pause" width="1000" height="200" loading="lazy" decoding="async"><figcaption><strong>Before, August 2026: five buttons</strong>Hide role, Settings, Shout, More and Pause stood in one row in different colours. The word on the Shout button did not fit.</figcaption></figure>
               <figure><img src="/assets/images/omerta/bar-after.webp" alt="New bottom bar with a large Shout button, a More button and a gear" width="1000" height="200" loading="lazy" decoding="async"><figcaption><strong>After, October 2026: two buttons and a gear</strong>Shout is the action you may need fast, so it is the only filled button. The rest moved behind the gear.</figcaption></figure>
@@ -269,7 +283,8 @@
             <dl class="case-cols">
               <div><dt>Text contrast (WCAG)</dt><dd>Main text has 17:1 contrast on the background. White on the red Play button is 4.7:1 on a phone, but 3.9:1 on a computer, so that red has to be darker.</dd></div>
               <div><dt>Not known yet</dt><dd>I have the number of users and daily players here, but not how many guests come back for a second game. I have also not measured how fast players find Pause in the new menu.</dd></div>
-              <div><dt>Next step</dt><dd>Watch five players do the same tasks at the table, such as hiding a role and pausing the game, and write down where they get stuck.</dd></div>
+              <div><dt>Still to fix on phones</dt><dd>Four side buttons are now 38 by 34 px. Before they were 44 by 44, the size Apple recommends. I made the bar calmer, but these buttons became harder to hit.</dd></div>
+              <div><dt>Next step</dt><dd>Test the new table with players again. Ask them to hide a role and pause the game, and write down the time and where they get stuck.</dd></div>
             </dl>
             <div class="cta-banner" data-reveal style="margin-top:48px">
               <h3>See it live</h3>
