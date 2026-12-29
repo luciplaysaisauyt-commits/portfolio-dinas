@@ -262,6 +262,8 @@
     currentIdx=gallery.indexOf(clickedCard); if(currentIdx<0) currentIdx=0;
   }
   function updateNav(){
+    /* phone screens open at phone size, not stretched across a desktop */
+    const cur=gallery[currentIdx];img.style.margin='0 auto';img.style.maxWidth=cur&&cur.matches('.pf--mobile,.nb-screen-img-wrap')?'460px':'';
     if(gallery.length<=1){prevBtn.disabled=true;nextBtn.disabled=true;counter.classList.remove('visible');}
     else{prevBtn.disabled=currentIdx<=0;nextBtn.disabled=currentIdx>=gallery.length-1;counter.textContent=(currentIdx+1)+' / '+gallery.length;counter.classList.add('visible');}
   }
@@ -413,7 +415,7 @@ if (!isTouchPF) {
     if(i){
       img.onload=()=>{
         loading.style.display='none';img.style.display='block';vp.scrollTop=0;
-        if(!hintShown&&window.innerWidth<768){hintShown=true;const h=document.createElement('div');h.className='pf-swipe-hint';h.textContent=gallery.length>1?'← → свайп · ↓ скролл · потяни вниз чтобы закрыть':'↓ скролл · потяни вниз чтобы закрыть';document.body.appendChild(h);setTimeout(()=>h.remove(),3500);}
+        if(!hintShown&&window.innerWidth<768){hintShown=true;const h=document.createElement('div');h.className='pf-swipe-hint';h.textContent=gallery.length>1?'Swipe ← → for more, pull down to close':'Pull down to close';document.body.appendChild(h);setTimeout(()=>h.remove(),3500);}
       };
       img.onerror=()=>{loading.style.display='none';img.style.display='block';};
       img.alt=i.alt||'';img.src=i.src;
