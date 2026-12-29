@@ -20,6 +20,7 @@
   <meta property="og:url" content="https://portfolio-dinas.vercel.app/portfolio/avion.html">
   <meta property="og:image" content="https://portfolio-dinas.vercel.app/assets/images/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/css/diagrams.css?v=2">
   <link rel="stylesheet" href="/assets/css/refine.css?v=2">
 </head>
 
@@ -65,6 +66,7 @@
           <a href="#overview"  class="case-subnav-link">Overview</a>
           <a href="#problem"   class="case-subnav-link">Problem</a>
           <a href="#process"   class="case-subnav-link">Process</a>
+          <a href="#structure" class="case-subnav-link">IA &amp; Flow</a>
           <a href="#colors"    class="case-subnav-link">Colors & Type</a>
           <a href="#screens"   class="case-subnav-link">Screens</a>
           <a href="#mobile"    class="case-subnav-link">Mobile</a>
@@ -157,6 +159,16 @@
               <div class="pstep" data-reveal data-reveal-delay="3"><div class="pnum">03</div><div class="ptitle">Desktop layouts</div><div class="pdesc">Designed home and product pages for wide screens, with generous whitespace and a strong grid.</div></div>
               <div class="pstep" data-reveal data-reveal-delay="4"><div class="pnum">04</div><div class="ptitle">Mobile adaptation</div><div class="pdesc">Adapted every screen for mobile: stacked cards, tap-friendly CTAs and optimized images.</div></div>
             </div>
+          </section>
+
+          <!-- IA + USER FLOW -->
+          <section class="case-section" id="structure" data-reveal>
+            <h2 class="case-h2">Structure and user flow</h2>
+            <p class="case-p">The menu shows product categories at once, so the shopper never has to guess where things are.</p>
+            <div class="dg dg-ia" role="group" aria-label="Avion information architecture"><div class="dg-trunk"><span class="dg-node dg-node--start">Avion shop<small>search, cart and account are always in the header</small></span></div><div class="dg-cols" style="--cols:6"><section class="dg-col"><h4 class="dg-col__title">Home</h4><ul class="dg-list"><li>Hero</li><li>Why Avion<span class="dg-small">brand benefits</span></li><li>New ceramics</li><li>Popular products</li><li>Club sign-up</li><li>About the brand</li></ul></section><section class="dg-col"><h4 class="dg-col__title">Categories</h4><ul class="dg-list"><li>Plant pots</li><li>Ceramics</li><li>Tables</li><li>Chairs</li><li>Crockery</li><li>Tableware</li><li>Cutlery</li></ul></section><section class="dg-col"><h4 class="dg-col__title">All products</h4><ul class="dg-list"><li class="is-key">Filters<ul><li>Product type</li><li>Price</li><li>Designer</li></ul></li><li>Product cards<span class="dg-small">photo, name, price</span></li><li>Load more</li></ul></section><section class="dg-col"><h4 class="dg-col__title">Product page</h4><ul class="dg-list"><li>Photo and price</li><li>Description and dimensions</li><li>Quantity</li><li>Add to cart</li><li>Save to favorites</li><li>Related products</li></ul></section><section class="dg-col"><h4 class="dg-col__title">Cart</h4><ul class="dg-list"><li>Items and quantity</li><li>Subtotal</li><li>Go to checkout</li></ul></section><section class="dg-col"><h4 class="dg-col__title">Footer</h4><ul class="dg-list"><li>Menu</li><li>Categories</li><li>Our company</li><li>Mailing list</li></ul></section></div></div>
+            <p class="case-p" style="margin-top:44px">The main path has four steps: home, list, product, cart.</p>
+            <div class="dg dg-flowbox" role="group" aria-label="Avion user flow: from the home page to the cart"><ul class="dg-legend" aria-label="Legend"><li><span class="dg-swatch dg-swatch--entry"></span>Entry</li><li><span class="dg-swatch"></span>Screen / step</li><li><span class="dg-swatch dg-swatch--decision"></span>Decision</li><li><span class="dg-swatch dg-swatch--end"></span>End</li></ul><div class="dg-flow"><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">1</span><span>Find<small>two ways in</small></span></div><ol class="dg-steps"><li class="dg-step dg-step--entry"><span>Home</span></li><li class="dg-step dg-step--decision"><span class="dg-q">Knows what to buy?</span><ul class="dg-branches"><li class="y"><b>Yes</b> → open a category or search</li><li class="n"><b>No</b> → new and popular products</li></ul></li><li class="dg-step"><span>All products</span><small>filter by type, price or designer</small></li><li class="dg-step"><span>Product card</span></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">2</span><span>Choose<small>on the product page</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Product page</span><small>photo, price, size</small></li><li class="dg-step dg-step--decision"><span class="dg-q">Is it the right one?</span><ul class="dg-branches"><li class="y"><b>Yes</b> → set quantity, add to cart</li><li class=""><b>Later</b> → save to favorites</li><li class="n"><b>No</b> → related products</li></ul></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">3</span><span>Buy<small>from the cart</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Cart</span><small>change quantity, see subtotal</small></li><li class="dg-step"><span>Go to checkout</span></li><li class="dg-step dg-step--end"><span>Checkout</span><small>not designed in this project</small></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">4</span><span>Stay in touch<small>from Home or the footer</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Club sign-up</span><small>email</small></li><li class="dg-step dg-step--end"><span>On the mailing list</span></li></ol></div></div></div>
+            
           </section>
 
           <!-- COLORS -->

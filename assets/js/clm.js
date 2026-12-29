@@ -22,16 +22,6 @@ document.addEventListener('DOMContentLoaded', function () {
     }, { passive: true });
   }
 
-  /* ── scroll reveal ── */
-  var ro = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (!e.isIntersecting) return;
-      e.target.classList.add('revealed');
-      ro.unobserve(e.target);
-    });
-  }, { threshold: 0.07 });
-  document.querySelectorAll('[data-reveal]').forEach(function (el) { ro.observe(el); });
-
   /* ── subnav ── */
   setTimeout(function () {
 

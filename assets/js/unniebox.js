@@ -13,14 +13,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }, { passive: true });
   }
 
-  /* ── Reveal on scroll ── */
-  const revObs = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (e.isIntersecting) { e.target.classList.add('revealed'); revObs.unobserve(e.target); }
-    });
-  }, { threshold: 0.07 });
-  document.querySelectorAll('[data-reveal]').forEach(el => revObs.observe(el));
-
   /* ── Subnav active highlight ── */
   const subnavLinks = document.querySelectorAll('.case-subnav-link, .case-subnav-pill a');
   const secObs = new IntersectionObserver(entries => {

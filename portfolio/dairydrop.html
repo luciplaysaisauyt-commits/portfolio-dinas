@@ -20,6 +20,7 @@
   <meta property="og:url" content="https://portfolio-dinas.vercel.app/portfolio/dairydrop.html">
   <meta property="og:image" content="https://portfolio-dinas.vercel.app/assets/images/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/css/diagrams.css?v=2">
   <link rel="stylesheet" href="/assets/css/refine.css?v=2">
 </head>
 
@@ -279,26 +280,25 @@
             <h2 class="case-h2">User flows, IA &amp; journey</h2>
             <p class="case-p">I mapped a flow from my assumptions first, checked it against the user interview and secondary research, and rebuilt it. Guest browsing, search-first discovery, and one-tap subscription control all came out of those findings.</p>
 
-            <div class="pf-grid--slides">
-              <div class="pf pf--slide" data-reveal data-reveal-delay="1">
-                <span class="pf__tag pf__tag--before">Assumptive Flow</span>
-                <img src="/assets/images/dairydrop/p022.png" alt="Assumptive user flow" loading="lazy" decoding="async">
-              </div>
-              <div class="pf pf--slide" data-reveal data-reveal-delay="2">
-                <span class="pf__tag pf__tag--after">Flow after research</span>
-                <img src="/assets/images/dairydrop/p023.webp" alt="User flow after research" loading="lazy" decoding="async">
-              </div>
-            </div>
+            <h3 class="dg-h">Site map</h3>
+            <div class="dg dg-ia" role="group" aria-label="Dairy Drop information architecture"><div class="dg-trunk"><span class="dg-node dg-node--start">Dairy Drop app<small>Splash → log in or continue as a guest</small></span></div><div class="dg-cols" style="--cols:5"><section class="dg-col"><h4 class="dg-col__title">Home</h4><ul class="dg-list"><li>Delivery address</li><li>Search bar</li><li>Promo banner</li><li>Categories</li><li>Best sellers</li></ul></section><section class="dg-col"><h4 class="dg-col__title">Search</h4><ul class="dg-list"><li>Search bar</li><li>Category filters</li><li>Product list</li><li class="is-key">Product page<ul><li>Price and size</li><li>Quantity</li><li>Subscribe &amp; Save</li><li>Add to cart</li></ul></li></ul></section><section class="dg-col"><h4 class="dg-col__title">Cart</h4><ul class="dg-list"><li>Items and total</li><li class="is-key">Checkout<ul><li>Address</li><li>Payment</li><li>Promo code</li><li>Order review</li></ul></li><li>Confirmation</li><li>Delivery tracking</li></ul></section><section class="dg-col"><h4 class="dg-col__title">Profile</h4><ul class="dg-list"><li>My orders</li><li class="is-key">Subscriptions<ul><li>Skip</li><li>Edit</li><li>Cancel</li></ul></li><li>Saved addresses</li><li>Payment methods</li><li>Notifications</li><li>Accessibility mode</li><li>Account settings</li></ul></section><section class="dg-col"><h4 class="dg-col__title">Saved</h4><ul class="dg-list"><li>Saved products</li></ul></section></div></div>
 
-            <div class="pf-grid--slides">
-              <div class="pf pf--slide" data-reveal data-reveal-delay="1">
-                <span class="pf__tag">IA Site Map</span>
-                <img src="/assets/images/dairydrop/p024.png" alt="Information architecture site map" loading="lazy" decoding="async">
-              </div>
-              <div class="pf pf--slide" data-reveal data-reveal-delay="2">
-                <span class="pf__tag">Customer Journey Map</span>
-                <img src="/assets/images/dairydrop/p025.webp" alt="Customer journey map" loading="lazy" decoding="async">
-              </div>
+            <h3 class="dg-h">First flow, from my assumptions</h3>
+            <div class="dg dg-flowbox" role="group" aria-label="Dairy Drop first user flow, made from assumptions"><ul class="dg-legend" aria-label="Legend"><li><span class="dg-swatch dg-swatch--entry"></span>Entry</li><li><span class="dg-swatch"></span>Screen / step</li><li><span class="dg-swatch dg-swatch--decision"></span>Decision</li><li><span class="dg-swatch dg-swatch--end"></span>End</li></ul><div class="dg-flow"><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">1</span><span>Sign in first<small>before anything else</small></span></div><ol class="dg-steps"><li class="dg-step dg-step--entry"><span>Splash</span></li><li class="dg-step"><span>Sign in</span></li><li class="dg-step dg-step--decision"><span class="dg-q">Have an account?</span><ul class="dg-branches"><li class="y"><b>Yes</b> → enter details</li><li class="n"><b>No</b> → register</li></ul></li><li class="dg-step"><span>Home</span></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">2</span><span>Buy<small>one straight path</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Search products</span></li><li class="dg-step"><span>Product page</span></li><li class="dg-step"><span>Add to cart</span></li><li class="dg-step dg-step--decision"><span class="dg-q">Add more?</span><ul class="dg-branches"><li class="y"><b>Yes</b> → back to products</li><li class="n"><b>No</b> → checkout</li></ul></li><li class="dg-step"><span>Card details</span></li><li class="dg-step dg-step--end"><span>Order confirmed</span></li></ol></div></div></div>
+
+            <h3 class="dg-h">Flow after research</h3>
+            <div class="dg dg-flowbox" role="group" aria-label="Dairy Drop user flow after research"><ul class="dg-legend" aria-label="Legend"><li><span class="dg-swatch dg-swatch--entry"></span>Entry</li><li><span class="dg-swatch"></span>Screen / step</li><li><span class="dg-swatch dg-swatch--decision"></span>Decision</li><li><span class="dg-swatch dg-swatch--end"></span>End</li></ul><div class="dg-flow"><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">1</span><span>Come in<small>no account needed</small></span></div><ol class="dg-steps"><li class="dg-step dg-step--entry"><span>Splash</span></li><li class="dg-step dg-step--decision"><span class="dg-q">Sign in now?</span><ul class="dg-branches"><li class="y"><b>Yes</b> → log in</li><li class="n"><b>No</b> → continue as a guest</li></ul></li><li class="dg-step"><span>Home</span></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">2</span><span>Find a product<small>search comes first</small></span></div><ol class="dg-steps"><li class="dg-step dg-step--decision"><span class="dg-q">Knows the product?</span><ul class="dg-branches"><li class="y"><b>Yes</b> → search and filters</li><li class="n"><b>No</b> → categories or best sellers</li></ul></li><li class="dg-step"><span>Results</span></li><li class="dg-step"><span>Product page</span><small>price, size, reviews</small></li><li class="dg-step"><span>Subscribe &amp; Save</span><small>on or off</small></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">3</span><span>Check the cart</span></div><ol class="dg-steps"><li class="dg-step"><span>Add to cart</span></li><li class="dg-step dg-step--decision"><span class="dg-q">Anything else?</span><ul class="dg-branches"><li class="y"><b>Yes</b> → back to search</li><li class="n"><b>No</b> → open the cart</li></ul></li><li class="dg-step"><span>Cart</span><small>items and total</small></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">4</span><span>Pay<small>sign-in moved here</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Checkout</span></li><li class="dg-step dg-step--decision"><span class="dg-q">Signed in?</span><ul class="dg-branches"><li class="y"><b>Yes</b> → continue</li><li class="n"><b>No</b> → sign in now</li></ul></li><li class="dg-step"><span>Address</span></li><li class="dg-step"><span>Payment</span><small>card, Apple Pay or cash, promo code</small></li><li class="dg-step dg-step--end"><span>Order placed</span><small>app and email</small></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">5</span><span>After the order<small>one-tap control</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Delivery tracking</span><small>exact arrival time</small></li><li class="dg-step"><span>Profile → Subscriptions</span></li><li class="dg-step dg-step--end"><span>Skip, edit or cancel</span></li></ol></div></div></div>
+
+            <dl class="case-cols dg-changes">
+              <div><dt>Guest first</dt><dd>The sign-in step moved from the start to checkout.</dd></div>
+              <div><dt>Search first</dt><dd>Search is the main way to find a product.</dd></div>
+              <div><dt>Faster payment</dt><dd>Checkout got a promo code field and Apple Pay.</dd></div>
+              <div><dt>Easy to skip</dt><dd>A delivery can be skipped or cancelled from the profile.</dd></div>
+            </dl>
+
+            <h3 class="dg-h">Customer journey: Maya</h3>
+            <div class="pf pf--slide" data-reveal>
+              <img class="is-wide" src="/assets/images/dairydrop/p025.webp" alt="Customer journey map for Maya Patel, from opening the app to tracking a delivery" width="1584" height="1224" loading="lazy" decoding="async">
             </div>
 
             <div class="case-eyebrow" style="margin-top:28px;margin-bottom:10px">From sketch to structure</div>

@@ -5,14 +5,6 @@ window.addEventListener('scroll', () => {
   prog.style.width = (window.scrollY / total * 100) + '%';
 }, { passive: true });
 
-// Reveal on scroll
-const revObs = new IntersectionObserver((entries) => {
-  entries.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add('revealed'); revObs.unobserve(e.target); }
-  });
-}, { threshold: 0.07 });
-document.querySelectorAll('[data-reveal]').forEach(el => revObs.observe(el));
-
 // Subnav active state — scroll-based (надёжнее чем IntersectionObserver на длинных секциях)
 const subnavLinks = document.querySelectorAll('.case-subnav-pill a');
 const sections = Array.from(document.querySelectorAll('.case-section[id]'));

@@ -39,7 +39,7 @@
       entries.forEach(function (e) {
         if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
       });
-    }, { threshold: 0.12 });
+    }, { rootMargin: '0px 0px -15% 0px' });
     diagrams.forEach(function (d) { d.classList.add('is-armed'); io.observe(d); });
     /* a diagram inside a hidden tab never intersects: re-check when tabs change */
     document.addEventListener('click', function () {
@@ -68,7 +68,7 @@
     }
     if ('ResizeObserver' in window) { var ro = new ResizeObserver(draw); ro.observe(map); map.querySelectorAll('ol').forEach(function (l) { ro.observe(l); }); } else draw();
     if (reduce || !('IntersectionObserver' in window)) { map.classList.add('is-in'); return; }
-    new IntersectionObserver(function (en, o) { if (en[0].isIntersecting) { map.classList.add('is-in'); o.disconnect(); } }, { threshold: 0.25 }).observe(map);
+    new IntersectionObserver(function (en, o) { if (en[0].isIntersecting) { map.classList.add('is-in'); o.disconnect(); } }, { rootMargin: '0px 0px -25% 0px' }).observe(map);
   });
 
   /* Home: project cover follows the pointer a little (mouse only) */

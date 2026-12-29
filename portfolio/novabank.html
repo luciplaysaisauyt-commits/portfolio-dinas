@@ -25,6 +25,7 @@
   <meta property="og:image" content="https://portfolio-dinas.vercel.app/assets/images/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/assets/css/diagrams.css?v=2">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"><!-- only for the Nova Bank type specimen -->
   <link rel="stylesheet" href="/assets/css/refine.css?v=2">
 </head>
 
@@ -266,25 +267,28 @@ UI system built from scratch</div>
 
   <!-- PANEL: PERSONA -->
   <div class="nb-tab-panel" id="nbtab-persona" style="margin-top:16px">
-    <div class="pf nb-pf-full" data-reveal data-reveal-delay="1">
-      <img src="/assets/images/novabank/Persona.webp" alt="Nova Bank persona: Marina" style="width:100%;display:block">
-      <span class="pf__tag nb-pf-tag">Persona: primary user</span>
+    <div class="pers">
+      <figure><img src="/assets/images/novabank/marina.webp" alt="Portrait for the persona Marina" width="640" height="780" loading="lazy" decoding="async"><figcaption><strong>Marina, 29</strong>Works in marketing. Lives in Toronto, single.</figcaption></figure>
+      <dl>
+        <div class="is-wide"><dt>Background</dt><dd>Marina works in a busy marketing team and manages most of her money from her phone. She moved to a neobank two years ago because her old bank’s app felt outdated. Now she compares every new banking app with Revolut.</dd></div>
+        <div><dt>Goals</dt><dd>Move money in seconds and know that it worked. See her balance and every fee at once.</dd></div>
+        <div><dt>Frustrations</dt><dd>Hidden menus and unclear navigation. Error messages that don’t say what went wrong or what to do next.</dd></div>
+        <div><dt>Comfortable with</dt><dd>Mobile banking and budgeting apps.</dd></div>
+        <div><dt>Less confident with</dt><dd>Investing and crypto.</dd></div>
+      </dl>
     </div>
+    <p class="nb-note">Marina is not a real customer. She stands for the main user I designed for.</p>
   </div>
 
   <!-- PANEL: EMPATHY MAP -->
   <div class="nb-tab-panel nb-tab-panel--hidden" id="nbtab-empathy" style="margin-top:16px">
-    <div class="pf nb-pf-full" data-reveal data-reveal-delay="1">
-      <img src="/assets/images/novabank/Empathymap.webp" alt="Nova Bank Empathy Map" style="width:100%;display:block">
-      <span class="pf__tag nb-pf-tag">Empathy Map</span>
-    </div>
+    <dl class="emp"><div><dt>Thinks</dt><dd>“Did that transfer really go through?” She worries when an app does not confirm right away.</dd></div><div><dt>Feels</dt><dd>Nervous before she confirms a payment. Relieved when it goes through at once.</dd></div><div><dt>Hears</dt><dd>Coworkers recommend faster banking apps. Friends complain about hidden fees.</dd></div><div><dt>Sees</dt><dd>Revolut and Monzo send money in three taps. Her own bank’s app looks old next to them.</dd></div><div><dt>Says</dt><dd>“Why did that take three taps?” “I don’t trust apps that hide fees.”</dd></div><div><dt>Does</dt><dd>Checks her balance several times a day. Enters her PIN again when she is not sure it worked.</dd></div><div><dt>Pains</dt><dd>Key actions are hidden in menus. She can’t tell if a payment failed or is still processing.</dd></div><div><dt>Needs</dt><dd>A transfer that confirms clearly. Balance, fees and history without searching.</dd></div></dl>
   </div>
 
   <!-- PANEL: JOURNEY MAP -->
   <div class="nb-tab-panel nb-tab-panel--hidden" id="nbtab-journey" style="margin-top:16px">
     <div class="pf nb-pf-full" data-reveal data-reveal-delay="1">
-      <img src="/assets/images/novabank/Cjm.webp" alt="Nova Bank journey map: sending money, from intent to confirmation" style="width:100%;display:block">
-      <span class="pf__tag nb-pf-tag">Journey map: sending money, from intent to confirmation</span>
+      <img class="is-wide" src="/assets/images/novabank/Cjm.webp" alt="Nova Bank journey map: sending money, from intent to confirmation" style="width:100%;display:block">
     </div>
   </div>
 
@@ -317,7 +321,7 @@ UI system built from scratch</div>
                     <td class="nb-yes" data-label="Revolut"><span class="nb-icon nb-icon-yes" aria-label="Yes"><svg viewBox="0 0 24 24"><path class="nb-icon-path" d="M4 12.5L9.5 18L20 6"/></svg></span></td>
                     <td class="nb-yes" data-label="Monzo"><span class="nb-icon nb-icon-yes" aria-label="Yes"><svg viewBox="0 0 24 24"><path class="nb-icon-path" d="M4 12.5L9.5 18L20 6"/></svg></span></td>
                     <td class="nb-yes" data-label="Chime"><span class="nb-icon nb-icon-yes" aria-label="Yes"><svg viewBox="0 0 24 24"><path class="nb-icon-path" d="M4 12.5L9.5 18L20 6"/></svg></span></td>
-                    <td class="nb-yes" data-label="Nova Bank"><span class="nb-icon nb-icon-yes" aria-label="Yes"><svg viewBox="0 0 24 24"><path class="nb-icon-path" d="M4 12.5L9.5 18L20 6"/></svg></span></td>
+                    <td class="nb-partial" data-label="Nova Bank"><span class="nb-icon nb-icon-partial" aria-label="Partial"><svg viewBox="0 0 24 24"><path class="nb-icon-path" d="M6 12h12"/></svg></span></td>
                   </tr>
                   <tr>
                     <td data-label="Feature">Budgeting / savings pots</td>
@@ -455,13 +459,13 @@ UI system built from scratch</div>
     and error states sit in the tree.
   </p>
 
-  <div class="dg dg-ia" role="group" aria-label="Nova Bank information architecture: app structure and screens"><div class="dg-trunk"><span class="dg-node dg-node--start">Nova Bank app<small>App start → Splash screen → Home dashboard</small></span></div><div class="dg-cols" style="--cols:5"><section class="dg-col"><h4 class="dg-col__title">Onboarding &amp; auth</h4><ol class="dg-list"><li>Welcome / get started</li><li>Create account · email or phone</li><li>Verify identity · OTP code</li><li>Create &amp; confirm PIN</li><li>Verify ID · KYC document</li><li>Tell us about yourself</li><li>Verification<span class="dg-small">in progress / failed / verified</span></li><li>Login · Face ID, PIN or password</li></ol></section><section class="dg-col"><h4 class="dg-col__title">Home</h4><ul class="dg-list"><li>Balance</li><li>My cards preview</li><li>Recent transactions</li><li class="is-key">Transfer flow<ul><li>Transfer form · account, receiver, amount, purpose</li><li>PIN confirmation</li><li>Processing → Successful or Failed</li><li>Incorrect PIN</li></ul></li></ul></section><section class="dg-col"><h4 class="dg-col__title">Cards</h4><ul class="dg-list"><li>Card list</li><li class="is-key">Card detail<ul><li>Show full card number / CVV</li></ul></li><li class="is-key">Card settings<ul><li>Change PIN</li><li>Remove card</li></ul></li><li class="is-key">Card transactions<ul><li>Transaction list</li><li>View statement</li></ul></li><li>Suspicious activity<span class="dg-small">→ warning popup</span></li></ul></section><section class="dg-col"><h4 class="dg-col__title">Transactions</h4><ul class="dg-list"><li>Full history list</li><li>All</li><li>Income</li><li>Expense</li></ul></section><section class="dg-col"><h4 class="dg-col__title">Profile</h4><ul class="dg-list"><li>Edit avatar</li><li>Edit fields · name, email, phone, password</li><li>Save changes<span class="dg-small">→ profile updated</span></li></ul></section></div></div>
+  <div class="dg dg-ia" role="group" aria-label="Nova Bank information architecture: app structure and screens"><div class="dg-trunk"><span class="dg-node dg-node--start">Nova Bank app<small>Welcome → log in or join → Home</small></span></div><div class="dg-cols" style="--cols:5"><section class="dg-col"><h4 class="dg-col__title">Onboarding &amp; log in</h4><ol class="dg-list"><li>Welcome<span class="dg-small">create an account or log in</span></li><li>Create account<span class="dg-small">email or phone</span></li><li>Enter the 6-digit code<span class="dg-small">incorrect code state</span></li><li>Create and confirm PIN<span class="dg-small">PINs don’t match state</span></li><li>Tell us about yourself</li><li>Verify your ID<span class="dg-small">government ID and selfie</span></li><li>Verification<span class="dg-small">in progress, failed or verified</span></li><li>Log in with a PIN<span class="dg-small">returning users, forgot PIN</span></li></ol></section><section class="dg-col"><h4 class="dg-col__title">Home</h4><ul class="dg-list"><li>Balance</li><li class="is-key">Quick actions<ul><li>Transfer</li><li>Pay Bills</li><li>Top Up</li><li>Services</li></ul></li><li>My cards preview</li><li>Recent transactions</li><li class="is-key">Transfer flow<ul><li>Account, receiver, amount, purpose</li><li>PIN confirmation<span class="dg-small">incorrect PIN state</span></li><li>Processing</li><li>Successful or Failed</li></ul></li></ul></section><section class="dg-col"><h4 class="dg-col__title">Cards</h4><ul class="dg-list"><li>Card list</li><li>Make a payment</li><li class="is-key">Card settings<ul><li>Change PIN</li><li>Remove card</li></ul></li><li class="is-key">Card transactions<ul><li>Transaction list</li><li>View statement</li></ul></li><li>Several payments in a row<span class="dg-small">→ warning</span></li></ul></section><section class="dg-col"><h4 class="dg-col__title">Transactions</h4><ul class="dg-list"><li>Full history</li><li>All, Income, Expense</li><li>Filter by date</li></ul></section><section class="dg-col"><h4 class="dg-col__title">Profile</h4><ul class="dg-list"><li>Edit avatar</li><li>Edit fields<span class="dg-small">name, email, phone, password</span></li><li>Save changes<span class="dg-small">→ profile updated</span></li></ul></section></div></div>
 
   <div class="nb-tab-caption" style="margin-top:16px">
     <div class="nb-cap-item"><span class="nb-cap-dot"></span>Bottom navigation: Home / Cards / Transactions / Profile</div>
     <div class="nb-cap-item"><span class="nb-cap-dot"></span>PIN confirmation nested under Transfer</div>
-    <div class="nb-cap-item"><span class="nb-cap-dot"></span>Card detail sub-screens: Settings, Change PIN, Remove Card, Statement</div>
-    <div class="nb-cap-item"><span class="nb-cap-dot"></span>Success / error states mapped for every core flow</div>
+    <div class="nb-cap-item"><span class="nb-cap-dot"></span>Cards tab: payment, card settings, change PIN, remove card, statement</div>
+    <div class="nb-cap-item"><span class="nb-cap-dot"></span>Error states: wrong code, PIN mismatch, wrong PIN, failed ID check, failed transfer</div>
   </div>
 </section>
 
@@ -474,8 +478,8 @@ UI system built from scratch</div>
             <h2 class="case-h2 nb-h2">Wireframe, User Flow &amp; Layouts</h2>
             <p class="case-p nb-p">
               Before styling anything, I mapped the screen structure and interaction paths.
-              The wireframes set layout and hierarchy, and the user flow covers all 4 core paths
-              (onboarding, transfer, transactions, and card management) so edge cases were designed up front.
+              The wireframes set layout and hierarchy, and the user flow starts when the app opens and then covers 4 core paths
+              (onboarding, transfer, card management and transactions) so edge cases were designed up front.
               I also put two home screen layouts side by side and compared them on two questions: is the balance clear at once,
               and is anything hidden or cut off? This was my own design review, not a test with users.
             </p>
@@ -490,21 +494,21 @@ UI system built from scratch</div>
             <!-- PANEL: WIREFRAME -->
             <div class="nb-tab-panel" id="nbtab-wireframe" style="margin-top:16px">
               <div class="pf nb-pf-full" data-reveal data-reveal-delay="1">
-                <img src="/assets/images/novabank/Wireframes.webp" alt="Wireframes" style="width:100%;display:block">
-                <span class="pf__tag nb-pf-tag">Wireframe: full screen spread</span>
+                <img src="/assets/images/novabank/Wireframes.webp" alt="Nova Bank wireframes: home, transfer, PIN, my cards, profile and account verified" class="is-wide is-full" style="width:100%;display:block">
+                <span class="pf__tag nb-pf-tag">Wireframes: six main screens</span>
               </div>
 
               <div class="nb-tab-caption">
                 <div class="nb-cap-item"><span class="nb-cap-dot"></span>Navigation &amp; header structure</div>
                 <div class="nb-cap-item"><span class="nb-cap-dot"></span>Dashboard layout &amp; card hierarchy</div>
-                <div class="nb-cap-item"><span class="nb-cap-dot"></span>Transfer &amp; modal entry points</div>
-                <div class="nb-cap-item"><span class="nb-cap-dot"></span>Onboarding &amp; settings flows</div>
+                <div class="nb-cap-item"><span class="nb-cap-dot"></span>Transfer form and PIN keypad</div>
+                <div class="nb-cap-item"><span class="nb-cap-dot"></span>Profile and account verified</div>
               </div>
             </div>
 
             <!-- PANEL: USER FLOW -->
             <div class="nb-tab-panel nb-tab-panel--hidden" id="nbtab-userflow" style="margin-top:16px">
-              <div class="dg dg-flowbox" role="group" aria-label="Nova Bank user flow: five paths from opening the app to checking transactions"><ul class="dg-legend" aria-label="Legend"><li><span class="dg-swatch dg-swatch--entry"></span>Entry</li><li><span class="dg-swatch"></span>Screen / step</li><li><span class="dg-swatch dg-swatch--decision"></span>Decision</li><li><span class="dg-swatch dg-swatch--error"></span>Error state</li><li><span class="dg-swatch dg-swatch--end"></span>End</li></ul><div class="dg-flow"><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">1</span><span>Open the app<small>every session starts here</small></span></div><ol class="dg-steps"><li class="dg-step dg-step--entry"><span>App launch</span><small>push, referral link or returning user</small></li><li class="dg-step"><span>Splash screen</span></li><li class="dg-step dg-step--decision"><span class="dg-q">Have an account?</span><ul class="dg-branches"><li class="n"><b>No</b> → join (path 2)</li><li class="y"><b>Yes</b> → log in with Face ID or PIN</li></ul></li><li class="dg-step"><span>Home dashboard</span></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">2</span><span>Join<small>new users</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Create account</span><small>email or phone, then OTP code</small></li><li class="dg-step"><span>Create &amp; confirm PIN</span></li><li class="dg-step"><span>Verify ID</span><small>KYC document</small></li><li class="dg-step"><span>Tell us about yourself</span></li><li class="dg-step dg-step--decision"><span class="dg-q">Verified?</span><ul class="dg-branches"><li class="y"><b>Yes</b> → card issued, go to Home</li><li class="n"><b>No</b> → verification failed: retry or contact support</li></ul></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">3</span><span>Send money<small>from Home → Transfer</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Transfer form</span><small>account, receiver, amount, purpose</small></li><li class="dg-step dg-step--decision"><span class="dg-q">PIN correct?</span><ul class="dg-branches"><li class="y"><b>Yes</b> → processing</li><li class="n"><b>No</b> → incorrect PIN, try again</li></ul></li><li class="dg-step"><span>Processing</span></li><li class="dg-step dg-step--decision"><span class="dg-q">Did it go through?</span><ul class="dg-branches"><li class="y"><b>Yes</b> → success screen</li><li class="n"><b>No</b> → failed screen with retry</li></ul></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">4</span><span>Manage cards<small>from the Cards tab</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Card list</span></li><li class="dg-step"><span>Card detail</span><small>show full number and CVV</small></li><li class="dg-step dg-step--decision"><span class="dg-q">What next?</span><ul class="dg-branches"><li class=""><b>Settings</b> → change PIN or remove card</li><li class=""><b>Transactions</b> → list and statement</li><li class="n"><b>Suspicious activity</b> → warning popup</li></ul></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">5</span><span>Check transactions<small>from the Transactions tab</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Transactions</span><small>full history</small></li><li class="dg-step dg-step--end"><span>Filter</span><small>All, Income or Expense</small></li></ol></div></div></div>
+              <div class="dg dg-flowbox" role="group" aria-label="Nova Bank user flow: opening the app and four core paths"><ul class="dg-legend" aria-label="Legend"><li><span class="dg-swatch dg-swatch--entry"></span>Entry</li><li><span class="dg-swatch"></span>Screen / step</li><li><span class="dg-swatch dg-swatch--decision"></span>Decision</li><li><span class="dg-swatch dg-swatch--end"></span>End</li></ul><div class="dg-flow"><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">1</span><span>Open the app<small>every session starts here</small></span></div><ol class="dg-steps"><li class="dg-step dg-step--entry"><span>App launch</span><small>new or returning user</small></li><li class="dg-step"><span>Welcome</span></li><li class="dg-step dg-step--decision"><span class="dg-q">Have an account?</span><ul class="dg-branches"><li class="n"><b>No</b> → join (path 2)</li><li class="y"><b>Yes</b> → log in with a PIN</li></ul></li><li class="dg-step"><span>Home</span></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">2</span><span>Join<small>new users</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Create account</span><small>email or phone, then a 6-digit code</small></li><li class="dg-step"><span>Create and confirm PIN</span></li><li class="dg-step"><span>Tell us about yourself</span></li><li class="dg-step"><span>Verify your ID</span><small>government ID and selfie</small></li><li class="dg-step dg-step--decision"><span class="dg-q">Verified?</span><ul class="dg-branches"><li class="y"><b>Yes</b> → virtual card is ready, go to Home</li><li class="n"><b>No</b> → try again or contact support</li></ul></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">3</span><span>Send money<small>from Home → Transfer</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Transfer form</span><small>account, receiver, amount, purpose</small></li><li class="dg-step dg-step--decision"><span class="dg-q">PIN correct?</span><ul class="dg-branches"><li class="y"><b>Yes</b> → processing</li><li class="n"><b>No</b> → incorrect PIN, try again</li></ul></li><li class="dg-step"><span>Processing</span></li><li class="dg-step dg-step--decision"><span class="dg-q">Did it go through?</span><ul class="dg-branches"><li class="y"><b>Yes</b> → success screen</li><li class="n"><b>No</b> → not enough balance: add funds or try again</li></ul></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">4</span><span>Manage cards<small>from the Cards tab</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Card list</span></li><li class="dg-step"><span>Choose a card</span></li><li class="dg-step dg-step--decision"><span class="dg-q">What next?</span><ul class="dg-branches"><li class=""><b>Settings</b> → change PIN or remove card</li><li class=""><b>Transactions</b> → list and statement</li><li class=""><b>Several payments in a row</b> → warning</li></ul></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">5</span><span>Check transactions<small>from the Transactions tab</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Transactions</span><small>full history</small></li><li class="dg-step dg-step--end"><span>Filter</span><small>All, Income, Expense or by date</small></li></ol></div></div></div>
 
               
               
@@ -512,7 +516,7 @@ UI system built from scratch</div>
                 <div class="nb-flow-card" data-reveal data-reveal-delay="1">
                   <div class="nb-flow-num">01</div>
                   <div class="nb-flow-title">Onboarding</div>
-                  <div class="nb-flow-desc">Sign up → ID verify → card setup → dashboard. The first screens a new user sees, so they need to feel trustworthy.</div>
+                  <div class="nb-flow-desc">Sign up → code → PIN → about you → ID check → dashboard. The first screens a new user sees, so they need to feel trustworthy.</div>
                 </div>
                 <div class="nb-flow-card" data-reveal data-reveal-delay="2">
                   <div class="nb-flow-num">02</div>
@@ -521,13 +525,13 @@ UI system built from scratch</div>
                 </div>
                 <div class="nb-flow-card" data-reveal data-reveal-delay="3">
                   <div class="nb-flow-num">03</div>
-                  <div class="nb-flow-title">Transactions</div>
-                  <div class="nb-flow-desc">Full history → filter by income or expense. An unusual payment opens a warning.</div>
+                  <div class="nb-flow-title">Card Management</div>
+                  <div class="nb-flow-desc">Card → settings → change PIN or remove card. Several payments in a row open a warning.</div>
                 </div>
                 <div class="nb-flow-card" data-reveal data-reveal-delay="4">
                   <div class="nb-flow-num">04</div>
-                  <div class="nb-flow-title">Card Management</div>
-                  <div class="nb-flow-desc">Card → settings → change PIN or remove card. Payments and statements are on the same screen.</div>
+                  <div class="nb-flow-title">Transactions</div>
+                  <div class="nb-flow-desc">Full history → filter by income, expense or date.</div>
                 </div>
               </div>
             </div>
@@ -582,7 +586,7 @@ UI system built from scratch</div>
             <!-- TYPOGRAPHY -->
             <div class="nb-ds-block" style="margin-top:28px" data-reveal>
               <div class="nb-ds-block-title">Typography</div>
-              <div class="nb-type-row" style="grid-template-columns:1fr 1fr">
+              <div class="nb-type-row">
                 <div class="nb-type-card">
                   <span class="nb-type-k">Primary font</span>
                   <div class="nb-type-s" style="font-family:'Poppins',sans-serif;font-weight:700">Poppins</div>
@@ -618,159 +622,154 @@ UI system built from scratch</div>
 
   <div class="nb-screens-grid" style="margin-top:32px">
 
-  <!-- ONBOARDING / SIGN UP -->
   <div class="nb-screen-card" data-reveal data-reveal-delay="1">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/createacc.webp" alt="Nova Bank Create Account"></div>
-    <div class="nb-screen-label"><span class="nb-screen-num">01</span>Create Account</div>
-    <p class="nb-screen-desc">Entry point for new users to start signing up with email or phone.</p>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Account.webp" alt="Nova Bank screen: Welcome" width="1956" height="4000" loading="lazy" decoding="async"></div>
+    <div class="nb-screen-label"><span class="nb-screen-num">01</span>Welcome</div>
+    <p class="nb-screen-desc">A new user creates an account. A returning user logs in.</p>
   </div>
 
   <div class="nb-screen-card" data-reveal data-reveal-delay="2">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/acctellus.webp" alt="Nova Bank Account Details"></div>
-    <div class="nb-screen-label"><span class="nb-screen-num">02</span>Tell Us About You</div>
-    <p class="nb-screen-desc">Personal details form collected before identity verification begins.</p>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/createacc.webp" alt="Nova Bank screen: Create Account" width="1956" height="4000" loading="lazy" decoding="async"></div>
+    <div class="nb-screen-label"><span class="nb-screen-num">02</span>Create Account</div>
+    <p class="nb-screen-desc">Sign up with an email or a phone number.</p>
   </div>
 
   <div class="nb-screen-card" data-reveal data-reveal-delay="3">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Verifyyourid.webp" alt="Nova Bank Verify Your ID"></div>
-    <div class="nb-screen-label"><span class="nb-screen-num">03</span>Verify Your ID</div>
-    <p class="nb-screen-desc">Document upload step required to confirm identity before account activation.</p>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Verifycode.webp" alt="Nova Bank screen: Verify Code" width="1956" height="4000" loading="lazy" decoding="async"></div>
+    <div class="nb-screen-label"><span class="nb-screen-num">03</span>Verify Code</div>
+    <p class="nb-screen-desc">A 6-digit code confirms the email or phone number.</p>
   </div>
 
   <div class="nb-screen-card" data-reveal data-reveal-delay="1">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Verifycode.webp" alt="Nova Bank Verify Code"></div>
-    <div class="nb-screen-label"><span class="nb-screen-num">04</span>Verify Code</div>
-    <p class="nb-screen-desc">One-time code entry to confirm the email or phone number provided at sign up.</p>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Verifycodeerror.webp" alt="Nova Bank screen: Incorrect Code" width="1956" height="4000" loading="lazy" decoding="async"></div>
+    <div class="nb-screen-label"><span class="nb-screen-num">04</span>Incorrect Code</div>
+    <p class="nb-screen-desc">The user can try again or ask for a new code.</p>
   </div>
 
   <div class="nb-screen-card" data-reveal data-reveal-delay="2">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Verifycodeerror.webp" alt="Nova Bank Verify Code Error"></div>
-    <div class="nb-screen-label"><span class="nb-screen-num">05</span>Incorrect Code</div>
-    <p class="nb-screen-desc">Error state guiding the user to retry or request a new verification code.</p>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/createpin.webp" alt="Nova Bank screen: Create PIN" width="1956" height="4000" loading="lazy" decoding="async"></div>
+    <div class="nb-screen-label"><span class="nb-screen-num">05</span>Create PIN</div>
+    <p class="nb-screen-desc">The PIN protects the new account.</p>
   </div>
 
   <div class="nb-screen-card" data-reveal data-reveal-delay="3">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/VerificationInprogress.webp" alt="Nova Bank Verification In Progress"></div>
-    <div class="nb-screen-label"><span class="nb-screen-num">06</span>Verification in Progress</div>
-    <p class="nb-screen-desc">Loading state shown while identity documents are being reviewed.</p>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/confirmpin.webp" alt="Nova Bank screen: Confirm PIN" width="1956" height="4000" loading="lazy" decoding="async"></div>
+    <div class="nb-screen-label"><span class="nb-screen-num">06</span>Confirm PIN</div>
+    <p class="nb-screen-desc">The user enters the PIN again to avoid a mistake.</p>
   </div>
 
   <div class="nb-screen-card" data-reveal data-reveal-delay="1">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Verificationfailed.webp" alt="Nova Bank Verification Failed"></div>
-    <div class="nb-screen-label"><span class="nb-screen-num">07</span>Verification Failed</div>
-    <p class="nb-screen-desc">Error state offering the user a clear path to retry document verification.</p>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/confirmpinissue.webp" alt="Nova Bank screen: PIN Mismatch" width="1956" height="4000" loading="lazy" decoding="async"></div>
+    <div class="nb-screen-label"><span class="nb-screen-num">07</span>PIN Mismatch</div>
+    <p class="nb-screen-desc">The two PINs are different, so the user enters it again.</p>
   </div>
 
   <div class="nb-screen-card" data-reveal data-reveal-delay="2">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Accountverified.webp" alt="Nova Bank Account Verified"></div>
-    <div class="nb-screen-label"><span class="nb-screen-num">08</span>Account Verified</div>
-    <p class="nb-screen-desc">Confirmation state marking successful completion of identity verification.</p>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/acctellus.webp" alt="Nova Bank screen: Tell Us About You" width="1956" height="4000" loading="lazy" decoding="async"></div>
+    <div class="nb-screen-label"><span class="nb-screen-num">08</span>Tell Us About You</div>
+    <p class="nb-screen-desc">Personal details, needed for the identity check.</p>
   </div>
 
-  <!-- PIN SETUP -->
   <div class="nb-screen-card" data-reveal data-reveal-delay="3">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/createpin.webp" alt="Nova Bank Create PIN"></div>
-    <div class="nb-screen-label"><span class="nb-screen-num">09</span>Create PIN</div>
-    <p class="nb-screen-desc">First-time PIN setup to secure the new account before first use.</p>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Verifyyourid.webp" alt="Nova Bank screen: Verify Your ID" width="1956" height="4000" loading="lazy" decoding="async"></div>
+    <div class="nb-screen-label"><span class="nb-screen-num">09</span>Verify Your ID</div>
+    <p class="nb-screen-desc">A government ID and a selfie.</p>
   </div>
 
   <div class="nb-screen-card" data-reveal data-reveal-delay="1">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/confirmpin.webp" alt="Nova Bank Confirm PIN"></div>
-    <div class="nb-screen-label"><span class="nb-screen-num">10</span>Confirm PIN</div>
-    <p class="nb-screen-desc">Re-entry step to confirm the newly created PIN matches before saving.</p>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/VerificationInprogress.webp" alt="Nova Bank screen: Verification in Progress" width="1956" height="4000" loading="lazy" decoding="async"></div>
+    <div class="nb-screen-label"><span class="nb-screen-num">10</span>Verification in Progress</div>
+    <p class="nb-screen-desc">The user sees that the check has started.</p>
   </div>
 
   <div class="nb-screen-card" data-reveal data-reveal-delay="2">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/confirmpinissue.webp" alt="Nova Bank Confirm PIN Issue"></div>
-    <div class="nb-screen-label"><span class="nb-screen-num">11</span>PIN Mismatch</div>
-    <p class="nb-screen-desc">Error state when the confirmed PIN doesn't match the one just created.</p>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Verificationfailed.webp" alt="Nova Bank screen: Verification Failed" width="1956" height="4000" loading="lazy" decoding="async"></div>
+    <div class="nb-screen-label"><span class="nb-screen-num">11</span>Verification Failed</div>
+    <p class="nb-screen-desc">Try again or contact support.</p>
   </div>
 
   <div class="nb-screen-card" data-reveal data-reveal-delay="3">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Account.webp" alt="Nova Bank Account Created"></div>
-    <div class="nb-screen-label"><span class="nb-screen-num">12</span>Account Created</div>
-    <p class="nb-screen-desc">Welcome state marking the completion of onboarding and card issuance.</p>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Accountverified.webp" alt="Nova Bank screen: Account Verified" width="1956" height="4000" loading="lazy" decoding="async"></div>
+    <div class="nb-screen-label"><span class="nb-screen-num">12</span>Account Verified</div>
+    <p class="nb-screen-desc">The virtual card is ready. The next step is the dashboard.</p>
   </div>
 
-  <!-- CORE APP -->
   <div class="nb-screen-card" data-reveal data-reveal-delay="1">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/home.webp" alt="Nova Bank Dashboard"></div>
-    <div class="nb-screen-label"><span class="nb-screen-num">13</span>Dashboard</div>
-    <p class="nb-screen-desc">Main overview with balance, cards, quick actions, and recent transactions.</p>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/normalpinentry.webp" alt="Nova Bank screen: PIN Entry" width="1956" height="4000" loading="lazy" decoding="async"></div>
+    <div class="nb-screen-label"><span class="nb-screen-num">13</span>PIN Entry</div>
+    <p class="nb-screen-desc">Returning users log in here. The same keypad confirms a transfer.</p>
   </div>
 
   <div class="nb-screen-card" data-reveal data-reveal-delay="2">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/mycards.webp" alt="Nova Bank My Cards"></div>
-    <div class="nb-screen-label"><span class="nb-screen-num">14</span>My Cards</div>
-    <p class="nb-screen-desc">Card management screen with payment actions, settings, and statements.</p>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/incorrectpin.webp" alt="Nova Bank screen: Wrong PIN" width="1956" height="4000" loading="lazy" decoding="async"></div>
+    <div class="nb-screen-label"><span class="nb-screen-num">14</span>Wrong PIN</div>
+    <p class="nb-screen-desc">The screen says the PIN is wrong and lets the user try again.</p>
   </div>
 
   <div class="nb-screen-card" data-reveal data-reveal-delay="3">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Mycardsmultipletransactions.webp" alt="Nova Bank Transaction Alert"></div>
-    <div class="nb-screen-label"><span class="nb-screen-num">15</span>Transaction Alert</div>
-    <p class="nb-screen-desc">Security warning state for repeated or unusual transaction activity.</p>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/home.webp" alt="Nova Bank screen: Dashboard" width="1956" height="4000" loading="lazy" decoding="async"></div>
+    <div class="nb-screen-label"><span class="nb-screen-num">15</span>Dashboard</div>
+    <p class="nb-screen-desc">Balance, quick actions, cards and recent transactions.</p>
   </div>
 
-  <!-- SEND MONEY / PIN ENTRY FLOW -->
   <div class="nb-screen-card" data-reveal data-reveal-delay="1">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Transefer.webp" alt="Nova Bank Send Money"></div>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Transefer.webp" alt="Nova Bank screen: Send Money" width="1956" height="4000" loading="lazy" decoding="async"></div>
     <div class="nb-screen-label"><span class="nb-screen-num">16</span>Send Money</div>
-    <p class="nb-screen-desc">Simple transfer flow for choosing a recipient, amount, and confirmation.</p>
+    <p class="nb-screen-desc">Account, receiver, amount and purpose on one screen.</p>
   </div>
 
   <div class="nb-screen-card" data-reveal data-reveal-delay="2">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/normalpinentry.webp" alt="Nova Bank PIN Entry"></div>
-    <div class="nb-screen-label"><span class="nb-screen-num">17</span>PIN Entry</div>
-    <p class="nb-screen-desc">Standard PIN confirmation step before completing a first payment.</p>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Processingpayment.webp" alt="Nova Bank screen: Processing Transfer" width="1956" height="4000" loading="lazy" decoding="async"></div>
+    <div class="nb-screen-label"><span class="nb-screen-num">17</span>Processing Transfer</div>
+    <p class="nb-screen-desc">The user sees the amount and the receiver while waiting.</p>
   </div>
 
   <div class="nb-screen-card" data-reveal data-reveal-delay="3">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/incorrectpin.webp" alt="Nova Bank Wrong PIN"></div>
-    <div class="nb-screen-label"><span class="nb-screen-num">18</span>Wrong PIN</div>
-    <p class="nb-screen-desc">Error feedback for an incorrect PIN attempt during payment confirmation.</p>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Paymentsuccessful.webp" alt="Nova Bank screen: Transfer Successful" width="1956" height="4000" loading="lazy" decoding="async"></div>
+    <div class="nb-screen-label"><span class="nb-screen-num">18</span>Transfer Successful</div>
+    <p class="nb-screen-desc">A clear confirmation that the money was sent.</p>
   </div>
 
   <div class="nb-screen-card" data-reveal data-reveal-delay="1">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Processingpayment.webp" alt="Nova Bank Processing Payment"></div>
-    <div class="nb-screen-label"><span class="nb-screen-num">19</span>Processing Payment</div>
-    <p class="nb-screen-desc">Loading state shown while the first payment is being processed.</p>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Paymentfailed.webp" alt="Nova Bank screen: Transfer Failed" width="1956" height="4000" loading="lazy" decoding="async"></div>
+    <div class="nb-screen-label"><span class="nb-screen-num">19</span>Transfer Failed</div>
+    <p class="nb-screen-desc">The reason is on the screen: not enough balance. Add funds or try again.</p>
   </div>
 
   <div class="nb-screen-card" data-reveal data-reveal-delay="2">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Paymentsuccessful.webp" alt="Nova Bank Payment Successful"></div>
-    <div class="nb-screen-label"><span class="nb-screen-num">20</span>Payment Successful</div>
-    <p class="nb-screen-desc">Confirmation state celebrating the user's first completed payment.</p>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/mycards.webp" alt="Nova Bank screen: My Cards" width="1956" height="4000" loading="lazy" decoding="async"></div>
+    <div class="nb-screen-label"><span class="nb-screen-num">20</span>My Cards</div>
+    <p class="nb-screen-desc">Payments, card settings, transactions and statements.</p>
   </div>
 
   <div class="nb-screen-card" data-reveal data-reveal-delay="3">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Paymentfailed.webp" alt="Nova Bank Payment Failed"></div>
-    <div class="nb-screen-label"><span class="nb-screen-num">21</span>Payment Failed</div>
-    <p class="nb-screen-desc">Error state explaining why the first payment attempt didn't go through.</p>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Mycardsmultipletransactions.webp" alt="Nova Bank screen: Transaction Warning" width="1956" height="4000" loading="lazy" decoding="async"></div>
+    <div class="nb-screen-label"><span class="nb-screen-num">21</span>Transaction Warning</div>
+    <p class="nb-screen-desc">A warning after several payments in a row.</p>
   </div>
 
-  <!-- TRANSACTIONS / PROFILE -->
   <div class="nb-screen-card" data-reveal data-reveal-delay="1">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Transactionsall.webp" alt="Nova Bank All Transactions"></div>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Transactionsall.webp" alt="Nova Bank screen: All Transactions" width="1956" height="4000" loading="lazy" decoding="async"></div>
     <div class="nb-screen-label"><span class="nb-screen-num">22</span>All Transactions</div>
-    <p class="nb-screen-desc">Complete transaction history with clear payment records and activity tracking.</p>
+    <p class="nb-screen-desc">The full history with a date filter.</p>
   </div>
 
   <div class="nb-screen-card" data-reveal data-reveal-delay="2">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Transactionsincome.webp" alt="Nova Bank Income Transactions"></div>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Transactionsincome.webp" alt="Nova Bank screen: Income" width="1956" height="4000" loading="lazy" decoding="async"></div>
     <div class="nb-screen-label"><span class="nb-screen-num">23</span>Income</div>
-    <p class="nb-screen-desc">Filtered transaction view focused on incoming payments and deposits.</p>
+    <p class="nb-screen-desc">Only incoming payments.</p>
   </div>
 
   <div class="nb-screen-card" data-reveal data-reveal-delay="3">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Transactionsexpense.webp" alt="Nova Bank Expense Transactions"></div>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/Transactionsexpense.webp" alt="Nova Bank screen: Expenses" width="1956" height="4000" loading="lazy" decoding="async"></div>
     <div class="nb-screen-label"><span class="nb-screen-num">24</span>Expenses</div>
-    <p class="nb-screen-desc">Expense focused transaction view for tracking outgoing payments.</p>
+    <p class="nb-screen-desc">Only outgoing payments.</p>
   </div>
 
   <div class="nb-screen-card" data-reveal data-reveal-delay="1">
-    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/profile.webp" alt="Nova Bank Profile"></div>
+    <div class="nb-screen-img-wrap"><img src="/assets/images/novabank/profile.webp" alt="Nova Bank screen: Profile" width="1956" height="4000" loading="lazy" decoding="async"></div>
     <div class="nb-screen-label"><span class="nb-screen-num">25</span>Profile</div>
-    <p class="nb-screen-desc">Personal account area with user details, settings, and app preferences.</p>
+    <p class="nb-screen-desc">Photo, name, email, phone and password.</p>
   </div>
 
 </div>
