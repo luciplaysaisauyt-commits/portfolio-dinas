@@ -317,7 +317,7 @@ body:not(.is-loaded) .clm-content { opacity: 0; transform: translateY(14px); }
   border-radius: 18px; padding: 20px;
   transition: transform .3s, box-shadow .3s;
 }
-.stat:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(255,60,60,0.18); }
+.stat:hover { transform: translateY(-4px);  }
 
 .stat-n {
   font-family: var(--font-serif);
@@ -357,7 +357,7 @@ body:not(.is-loaded) .clm-content { opacity: 0; transform: translateY(14px); }
   display: flex; flex-direction: column;
 }
 .screen-card:hover,
-.ba-card:hover { transform: translateY(-4px); box-shadow: 0 20px 60px rgba(255,60,60,0.15); border-color: rgba(255,60,60,0.50); }
+.ba-card:hover { transform: translateY(-4px);  border-color: rgba(255,60,60,0.50); }
 
 .screen-card img,
 .ba-card img { display: block; width: 100%; height: auto; flex: 1; }

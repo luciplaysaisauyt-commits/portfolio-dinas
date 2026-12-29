@@ -293,7 +293,7 @@ h1, h2, h3, h4 {
   border-radius: 18px; padding: 18px;
   transition: transform .3s, box-shadow .3s;
 }
-.stat:hover { transform: translateY(-4px); box-shadow: 0 12px 36px rgba(34,184,201,.22); }
+.stat:hover { transform: translateY(-4px);  }
 
 .stat-n {
   font-family: var(--font-serif);
@@ -711,7 +711,7 @@ h1, h2, h3, h4 {
 
 /* ── DAIRY DROP THEME EXTRAS ── */
 .theme-dairy .pf:hover {
-  box-shadow: 0 20px 55px rgba(140,228,237,.18);
+  
   border-color: rgba(140,228,237,.42);
 }
 .theme-dairy .pf__tag--after { border-color: rgba(140,228,237,.5); color: #8CE4ED; }

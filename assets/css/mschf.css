@@ -321,7 +321,7 @@ body::before {
   transition: transform .3s, box-shadow .3s, border-color .3s;
 }
 .stat::before { content: ''; position: absolute; top: 0; left: 0; width: 3px; height: 100%; background: var(--ac); }
-.stat:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(255,215,0,0.14); border-color: var(--ac-bdr-h); }
+.stat:hover { transform: translateY(-4px);  border-color: var(--ac-bdr-h); }
 
 .stat-n { font-family: var(--font-sans); font-weight: 900; font-size: clamp(38px,5vw,50px); line-height: 1; color: var(--ac); margin-bottom: 10px; text-shadow: 0 0 28px rgba(255,215,0,0.3); }
 .stat-t { font-size: 12px; color: var(--text-muted); line-height: 1.5; }
@@ -347,7 +347,7 @@ body::before {
 .ba-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; margin-top: 20px; }
 
 .ba-card { position: relative; border-radius: 16px; overflow: hidden; cursor: zoom-in; border: 1px solid var(--ac-bdr); background: var(--bg-card); transition: transform .3s, box-shadow .3s, border-color .3s; }
-.ba-card:hover { transform: translateY(-4px); box-shadow: 0 20px 60px rgba(255,215,0,0.12); border-color: var(--ac-bdr-h); }
+.ba-card:hover { transform: translateY(-4px);  border-color: var(--ac-bdr-h); }
 .ba-card img { display: block; width: 100%; height: auto; }
 
 .ba-tag { position: absolute; top: 12px; left: 12px; z-index: 2; padding: 5px 10px; border-radius: 4px; background: rgba(0,0,0,.78); backdrop-filter: blur(8px); pointer-events: none; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.01em; }
@@ -387,7 +387,7 @@ body::before {
 .screens-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; margin-top: 20px; }
 
 .screen-card { position: relative; border-radius: 16px; overflow: hidden; cursor: zoom-in; border: 1px solid var(--ac-bdr); background: var(--bg-card); transition: transform .3s, box-shadow .3s, border-color .3s; }
-.screen-card:hover { transform: translateY(-4px); box-shadow: 0 20px 60px rgba(255,215,0,0.12); border-color: var(--ac-bdr-h); }
+.screen-card:hover { transform: translateY(-4px);  border-color: var(--ac-bdr-h); }
 .screen-card img { display: block; width: 100%; height: auto; }
 .screen-card.full { grid-column: span 2; }
 

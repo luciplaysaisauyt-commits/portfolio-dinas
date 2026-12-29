@@ -171,7 +171,7 @@ a    { text-decoration: none; color: inherit; }
 .nb-body .case-subnav-pill {
   background: rgba(13,13,13,0.85);
   border-color: rgba(255,120,77,0.20);
-  box-shadow: 0 0 40px rgba(255,120,77,0.06);
+  
 }
 .nb-body .case-subnav-pill a { color: rgba(238,238,238,0.60); }
 .nb-body .case-subnav-pill a.active,
@@ -237,7 +237,7 @@ a    { text-decoration: none; color: inherit; }
   font-size: 11px; letter-spacing: 0.01em;
   background: rgba(255,120,77,0.90);
   color: #fff; padding: 6px 12px; border-radius: 999px;
-  box-shadow: 0 4px 18px rgba(255,120,77,0.35);
+  
 }
 
 /* hero image pf override */
@@ -370,7 +370,7 @@ a    { text-decoration: none; color: inherit; }
 }
 .nb-stat:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 40px rgba(255,120,77,0.18);
+  
 }
 
 .nb-stat-n {
@@ -399,7 +399,7 @@ a    { text-decoration: none; color: inherit; }
 .nb-research-card:hover {
   transform: translateY(-4px);
   border-color: var(--nb-ac-bdr-h);
-  box-shadow: 0 14px 44px rgba(255,120,77,0.14);
+  
 }
 
 .nb-research-icon { font-size: 28px; margin-bottom: 12px; }
@@ -464,7 +464,7 @@ a    { text-decoration: none; color: inherit; }
 .nb-pstep:hover {
   transform: translateY(-4px);
   border-color: var(--nb-ac-bdr-h);
-  box-shadow: 0 10px 32px rgba(255,120,77,0.14);
+  
 }
 .nb-pstep::after {
   content: '→';
@@ -497,7 +497,7 @@ a    { text-decoration: none; color: inherit; }
 .nb-flow-card:hover {
   transform: translateY(-4px);
   border-color: var(--nb-ac-bdr-h);
-  box-shadow: 0 12px 36px rgba(255,120,77,0.16);
+  
 }
 
 .nb-flow-num {
@@ -583,7 +583,7 @@ a    { text-decoration: none; color: inherit; }
 }
 .nb-pf:hover {
   transform: translateY(-4px);
-  box-shadow: 0 16px 48px rgba(255,120,77,0.14);
+  
 }
 .nb-pf img { display: block; width: 100%; height: auto; }
 
@@ -600,7 +600,7 @@ a    { text-decoration: none; color: inherit; }
   font-family: var(--nb-mono); font-size: 11px; letter-spacing: 0.01em;
   background: rgba(255,120,77,0.92); color: #fff;
   padding: 5px 11px; border-radius: 999px;
-  box-shadow: 0 4px 16px rgba(255,120,77,0.35);
+  
 }
 
 .pf-grid {
@@ -690,7 +690,7 @@ a    { text-decoration: none; color: inherit; }
   background: linear-gradient(135deg, #1a0a00 0%, #3d1500 50%, #4a1a00 100%);
   border: 1px solid rgba(255,120,77,0.35);
   position: relative; overflow: hidden; text-align: center;
-  box-shadow: 0 0 80px rgba(255,120,77,0.12);
+  
 }
 
 .nb-cta-banner h3 {
@@ -766,7 +766,7 @@ a    { text-decoration: none; color: inherit; }
 .nb-footer-form button:hover {
   background: var(--nb-ac-2);
   transform: scale(1.03);
-  box-shadow: 0 6px 20px rgba(255,120,77,.40);
+  
 }
 
 .nb-footer-bottom {
@@ -881,7 +881,7 @@ a    { text-decoration: none; color: inherit; }
   background: rgba(255,120,77,0.20);
   border-color: rgba(255,120,77,0.65);
   color: var(--nb-text);
-  box-shadow: 0 0 20px rgba(255,120,77,0.18);
+  
 }
 
 /* Panels */
@@ -908,7 +908,7 @@ a    { text-decoration: none; color: inherit; }
   border-radius: 50%;
   background: var(--nb-ac);
   flex-shrink: 0;
-  box-shadow: 0 0 8px rgba(255,120,77,0.55);
+  
 }
 
 
@@ -922,7 +922,7 @@ a    { text-decoration: none; color: inherit; }
   border: 1px solid rgba(255,120,77,0.32);
   background: var(--nb-surface);
   overflow: hidden;
-  box-shadow: 0 0 80px rgba(255,120,77,0.08);
+  
 }
 
 /* When you replace placeholder with <img>, the frame auto-fits */
@@ -942,7 +942,7 @@ a    { text-decoration: none; color: inherit; }
   color: #fff;
   padding: 6px 13px;
   border-radius: 999px;
-  box-shadow: 0 4px 16px rgba(255,120,77,0.35);
+  
 }
 
 /* Placeholder — tall canvas feel */
@@ -994,10 +994,7 @@ a    { text-decoration: none; color: inherit; }
   overflow: hidden;
   padding: 16px 16px 22px;
   border-radius: 34px;
-  background:
-    radial-gradient(circle at 50% 0%, rgba(255, 120, 77, 0.16), transparent 46%),
-    linear-gradient(180deg, rgba(255, 120, 77, 0.12), rgba(255, 120, 77, 0.035)),
-    rgba(255, 255, 255, 0.035);
+  background: rgba(255, 255, 255, 0.04);
   border: 1px solid rgba(255, 120, 77, 0.22);
   box-shadow:
     0 24px 70px rgba(0, 0, 0, 0.35),
@@ -1012,9 +1009,7 @@ a    { text-decoration: none; color: inherit; }
   align-items: center;
   overflow: hidden;
   border-radius: 28px;
-  background:
-    radial-gradient(circle at 50% 0%, rgba(255, 120, 77, 0.18), transparent 48%),
-    linear-gradient(180deg, rgba(255, 120, 77, 0.10), rgba(0, 0, 0, 0.18));
+  background: rgba(255, 255, 255, 0.04);
 }
 
 

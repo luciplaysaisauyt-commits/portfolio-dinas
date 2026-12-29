@@ -9,7 +9,7 @@
   align-items: center;
   padding: calc(var(--navH) + 60px) 64px 64px;
   position: relative;
-  background: radial-gradient(ellipse 80% 60% at 20% 50%, rgba(200,169,110,0.05) 0%, transparent 60%);
+  background: none;
 }
 
 .about-hero-grid {
@@ -181,7 +181,7 @@
   text-decoration: none;
 }
 
-.about-cta-btn:hover { background: var(--accent-2); transform: scale(1.03); box-shadow: 0 8px 32px rgba(200,169,110,0.3); }
+.about-cta-btn:hover { background: var(--accent-2); transform: scale(1.03);  }
 
 .about-outline-btn {
   display: inline-flex;
@@ -311,7 +311,7 @@
   top: -120px; right: -100px;
   width: 500px; height: 500px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(200,169,110,0.05) 0%, transparent 65%);
+  background: none;
   pointer-events: none;
 }
 
@@ -430,9 +430,7 @@
   content: '';
   position: absolute;
   inset: 0;
-  background:
-    radial-gradient(ellipse 60% 80% at -5% 50%, rgba(200,169,110,0.06) 0%, transparent 60%),
-    radial-gradient(ellipse 40% 40% at 105% 10%, rgba(200,169,110,0.04) 0%, transparent 60%);
+  background: none;
   pointer-events: none;
 }
 
@@ -575,7 +573,7 @@ a.cta-value:hover { color: var(--accent); }
 
 .cta-circle-btn:hover {
   border-color: var(--accent);
-  box-shadow: 0 0 50px rgba(200,169,110,0.25), 0 0 100px rgba(200,169,110,0.1);
+  
   transform: rotate(10deg) scale(1.06);
 }
 

@@ -293,7 +293,7 @@ h1, h2, h3, h4 {
   border-radius: 18px; padding: 18px;
   transition: transform .3s, box-shadow .3s;
 }
-.stat:hover { transform: translateY(-4px); box-shadow: 0 12px 36px rgba(78,77,147,.22); }
+.stat:hover { transform: translateY(-4px);  }
 
 .stat-n {
   font-family: var(--font-serif);

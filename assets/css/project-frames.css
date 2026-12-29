@@ -179,17 +179,17 @@
 }
 
 /* ── ТЕМЫ ── */
-.theme-mschf .pf:hover { box-shadow: 0 20px 55px rgba(255,215,0,.16); border-color: rgba(255,215,0,.42); }
+.theme-mschf .pf:hover {  border-color: rgba(255,215,0,.42); }
 .theme-mschf .pf__tag--after { border-color: rgba(255,215,0,.5); color: #FFD700; }
 .theme-mschf .pf__badge { background: #FFD700; color: #080808; }
 
-.theme-clm .pf:hover { box-shadow: 0 20px 55px rgba(255,60,60,.16); border-color: rgba(255,60,60,.38); }
+.theme-clm .pf:hover {  border-color: rgba(255,60,60,.38); }
 .theme-clm .pf__tag--after { border-color: rgba(255,60,60,.5); color: #ff6666; }
 
-.theme-unniebox .pf:hover { box-shadow: 0 20px 55px rgba(100,170,255,.16); border-color: rgba(100,170,255,.38); }
+.theme-unniebox .pf:hover {  border-color: rgba(100,170,255,.38); }
 .theme-unniebox .pf__tag--after { border-color: rgba(100,170,255,.5); color: #88bbff; }
 
-.theme-avion .pf:hover { box-shadow: 0 20px 55px rgba(200,180,140,.16); border-color: rgba(200,180,140,.38); }
+.theme-avion .pf:hover {  border-color: rgba(200,180,140,.38); }
 .theme-avion .pf__tag--after { border-color: rgba(200,180,140,.5); color: #c8b48a; }
 
 /* ── RESPONSIVE ── */

@@ -128,10 +128,7 @@ a { text-decoration: none; color: inherit; }
 .bcard.is-media:hover {
   transform: translateY(-3px);
   border-color: var(--border-h);
-  box-shadow:
-    0 30px 70px rgba(0,0,0,0.65),
-    0 0 0 1px rgba(200,169,110,0.12),
-    0 0 46px rgba(200,169,110,0.06);
+  
   z-index: 10;
 }
 
@@ -526,12 +523,12 @@ a { text-decoration: none; color: inherit; }
 .cta-btn--primary {
   background: linear-gradient(135deg, var(--accent), var(--accent-2));
   color: #080808; font-weight: 600;
-  box-shadow: 0 4px 18px rgba(200,169,110,0.20);
+  
 }
 .cta-btn--primary:hover {
   filter: brightness(1.08);
   transform: translateY(-1px);
-  box-shadow: 0 8px 26px rgba(200,169,110,0.30);
+  
 }
 .cta-btn--ghost {
   background: rgba(255,255,255,0.04);
