@@ -753,3 +753,7 @@ h1, h2, h3, h4 {
 
 /* Persona/empathy pairing */
 .theme-dairy .pf-grid--slides .pf--slide { aspect-ratio: 792 / 612; }
+
+/* Captions under the skip / pause / cancel screens */
+.scr { margin: 0; }
+.scr figcaption { margin-top: 12px; font: 400 15px/1.55 var(--font-sans); color: rgba(255, 255, 255, 0.72); }
