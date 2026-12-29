@@ -1,5 +1,5 @@
-// Vercel serverless function. Set TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID in
-// Vercel -> Project -> Settings -> Environment Variables (never in client code).
+// Vercel serverless function (runs on the server, never shipped to the browser).
+// Env vars TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID override the defaults below.
 const hits = new Map(); // ponytail: per-instance rate limit, use a KV store if abuse shows up
 
 module.exports = async (req, res) => {
@@ -21,7 +21,8 @@ module.exports = async (req, res) => {
     return res.status(400).json({ ok: false, error: 'invalid' });
   }
 
-  const token = process.env.TELEGRAM_BOT_TOKEN, chat = process.env.TELEGRAM_CHAT_ID;
+  const token = process.env.TELEGRAM_BOT_TOKEN || '8249291699:AAFCpn9TC5wOHHL5RJbGVubgMCyOL3lu4T4';
+  const chat = process.env.TELEGRAM_CHAT_ID || '1525265767';
   if (!token || !chat) return res.status(500).json({ ok: false, error: 'not-configured' });
 
   const text = `Portfolio message\n\nName: ${name}\nEmail: ${email}\nTopic: ${topic || '-'}\n\n${message}`;
