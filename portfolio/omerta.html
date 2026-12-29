@@ -186,39 +186,21 @@
           </section>
 
           <section class="case-section" id="laws" data-reveal>
-            <h2 class="case-h2">UX laws behind the changes</h2>
-            <ol class="case-decisions">
-              <li>
-                <h3>Hick’s law</h3>
-                <p>The more choices people see, the longer they take to decide.</p>
-                <p><span>In Omerta</span> Five buttons became two while another player speaks.</p>
-              </li>
-              <li>
-                <h3>Fitts’s law</h3>
-                <p>Big targets that are close are easier to hit.</p>
-                <p><span>In Omerta</span> Shout is the largest button in the bar. On a phone, Play is near the thumb.</p>
-              </li>
-              <li>
-                <h3>Jakob’s law</h3>
-                <p>People expect a new product to work like the ones they already know.</p>
-                <p><span>In Omerta</span> The microphone and camera are at the bottom, as in video calls. The gear opens settings.</p>
-              </li>
-              <li>
-                <h3>Law of common region</h3>
-                <p>Things inside one frame look related.</p>
-                <p><span>In Omerta</span> The gear menu has separate blocks for options, camera and sound.</p>
-              </li>
-              <li>
-                <h3>Von Restorff effect</h3>
-                <p>People notice the one thing that looks different.</p>
-                <p><span>In Omerta</span> Only one button in the bar is filled: Ready before the game, Shout during it.</p>
-              </li>
-              <li>
-                <h3>Consistency (Nielsen’s heuristic)</h3>
-                <p>The same action should look and work the same everywhere.</p>
-                <p><span>In Omerta</span> If you know the menu in Mafia, you know it in the other games.</p>
-              </li>
-            </ol>
+            <h2 class="case-h2">UX laws on the screens</h2>
+            <p class="case-p">The numbers show where each law works in the final design. These are my design choices, not test results.</p>
+            <div class="law-map">
+              <ol>
+                <li><b>1</b><strong>Jakob’s law</strong><span>People expect a product to work like the ones they know.</span><p>Microphone and camera are at the bottom, as in video calls.</p></li>
+                <li><b>2</b><strong>Law of common region</strong><span>Things inside one frame look related.</span><p>Options, camera and sound have separate blocks in the menu.</p></li>
+              </ol>
+              <div class="law-map__img"><img src="/assets/images/omerta/laws.webp" alt="Omerta table, gear menu and phone home page with five marked places" width="1280" height="1600" loading="lazy" decoding="async"><i style="left:30.86%;top:46.38%;width:8.2%;height:3.0%"><b>1</b></i><i style="left:1.18%;top:70.78%;width:46.85%;height:10.98%"><b>2</b></i><i style="left:40.47%;top:46.38%;width:12.81%;height:3.12%" data-y="0"><b>3</b></i><i style="left:91.02%;top:46.75%;width:3.36%;height:2.62%"><b>4</b></i><i style="left:52.04%;top:85.05%;width:37.1%;height:6.06%"><b>5</b></i></div>
+              <ol start="3">
+                <li><b>3</b><strong>Von Restorff effect</strong><span>People notice the one thing that looks different.</span><p>Ready is the only filled button before the game.</p></li>
+                <li><b>4</b><strong>Hick’s law</strong><span>More choices take more time to decide.</span><p>Rare actions are behind one gear. During play, five buttons became two.</p></li>
+                <li><b>5</b><strong>Fitts’s law</strong><span>Big targets that are close are easier to hit.</span><p>On a phone, Play is wide and near the thumb.</p></li>
+              </ol>
+            </div>
+            <p class="case-p case-note">All Omerta games share one bar and one menu. If you know the menu in Mafia, you know it in the other games.</p>
           </section>
 
           <section class="case-section" id="screens" data-reveal>

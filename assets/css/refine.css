@@ -396,3 +396,32 @@ body:has(#pillNav) { padding-top: 64px; }
 }
 .bc-unnie .bcard__reveal { grid-template-rows: 1fr; opacity: 1; }
 @media (min-width: 621px) and (max-width: 1024px) { .bento { grid-auto-rows: 290px; } }
+
+/* UX laws drawn on real screens; motion.js draws the lines */
+.law-map { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.35fr) minmax(0, 1fr); gap: 0 52px; align-items: center; margin-top: 32px; }
+.law-map__img { position: relative; }
+.law-map__img > img { display: block; width: 100%; height: auto; border-radius: 14px; outline: 1px solid rgba(255, 255, 255, 0.16); }
+.law-map i { position: absolute; border: 2px solid #ff2d87; border-radius: 6px; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.45); }
+.law-map b { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: #ff2d87; color: #17000b; font: 600 13px/1 var(--font-sans); }
+.law-map i b { position: absolute; left: -12px; top: -12px; }
+.theme-omerta .law-map i b { top: -25px; }
+.law-map ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 44px; }
+.law-map li b { margin-bottom: 10px; }
+.law-map strong { display: block; font: 600 17px/1.4 var(--font-sans); color: #fff; }
+.law-map li span { display: block; margin-top: 4px; font: 400 14px/1.5 var(--font-sans); color: rgba(255, 255, 255, 0.64); text-wrap: pretty; }
+.law-map li p { margin: 8px 0 0; font: 400 15px/1.55 var(--font-sans); color: rgba(255, 255, 255, 0.92); text-wrap: pretty; }
+.law-map svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+.law-map path { fill: none; stroke: #ff2d87; stroke-width: 2; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.1s var(--ease-out); }
+.law-map.is-in path { stroke-dashoffset: 0; }
+@media (max-width: 1080px) {
+  .law-map { grid-template-columns: 1fr 1fr; gap: 28px 32px; align-items: start; }
+  .law-map__img { grid-column: 1 / -1; order: -1; max-width: 620px; width: 100%; margin-inline: auto; }
+  .law-map ol { gap: 28px; }
+  .law-map svg { display: none; }
+}
+@media (max-width: 620px) {
+  .law-map { grid-template-columns: 1fr; }
+  .law-map i { border-width: 1.5px; border-radius: 4px; }
+  .law-map i b, .theme-omerta .law-map i b { width: 16px; height: 16px; font-size: 10px; left: -6px; top: -15px; }
+}
+@media (prefers-reduced-motion: reduce) { .law-map path { transition: none; } }

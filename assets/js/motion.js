@@ -49,6 +49,28 @@
     diagrams.forEach(function (d) { d.classList.add('is-in'); });
   }
 
+  /* UX laws: a line from each frame on the screen to its note */
+  document.querySelectorAll('.law-map').forEach(function (map) {
+    var NS = 'http://www.w3.org/2000/svg', svg = map.appendChild(document.createElementNS(NS, 'svg'));
+    var boxes = map.querySelectorAll('i'), dots = map.querySelectorAll('li b'), pic = map.querySelector('.law-map__img');
+    svg.setAttribute('aria-hidden', 'true');
+    boxes.forEach(function () { svg.appendChild(document.createElementNS(NS, 'path')).setAttribute('pathLength', 1); });
+    function draw() {
+      var m = map.getBoundingClientRect(), p = pic.getBoundingClientRect();
+      boxes.forEach(function (b, i) {
+        var r = b.getBoundingClientRect(), d = dots[i].getBoundingClientRect(), left = d.left < p.left;
+        var x = (left ? r.left : r.right) - m.left, y = r.top + r.height * (b.dataset.y || 0.5) - m.top;
+        var e = (left ? p.left : p.right) - m.left, nx = (left ? d.right : d.left) - m.left, ny = d.top + d.height / 2 - m.top;
+        if (left) nx = Math.max(nx, e - 52);
+        var c = (e + nx) / 2;
+        svg.children[i].setAttribute('d', 'M' + x + ' ' + y + 'H' + e + 'C' + c + ' ' + y + ' ' + c + ' ' + ny + ' ' + nx + ' ' + ny + (left ? 'H' + (d.right - m.left) : ''));
+      });
+    }
+    if ('ResizeObserver' in window) { var ro = new ResizeObserver(draw); ro.observe(map); map.querySelectorAll('ol').forEach(function (l) { ro.observe(l); }); } else draw();
+    if (reduce || !('IntersectionObserver' in window)) { map.classList.add('is-in'); return; }
+    new IntersectionObserver(function (en, o) { if (en[0].isIntersecting) { map.classList.add('is-in'); o.disconnect(); } }, { threshold: 0.25 }).observe(map);
+  });
+
   /* Home: project cover follows the pointer a little (mouse only) */
   if (!reduce && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
     document.querySelectorAll('.bcard.is-media').forEach(function (card) {
