@@ -19,9 +19,9 @@
   --text-dim:   rgba(255,255,255,0.42);
   --white:      #fafafa;
 
-  --font-serif: 'MinionPro', Georgia, serif;
-  --font-sans:  'Poppins', system-ui, sans-serif;
-  --font-mono:  'Space Mono', monospace;
+  --font-serif: 'Newsreader', Georgia, serif;
+  --font-sans:  'Instrument Sans', system-ui, sans-serif;
+  --font-mono:  'Instrument Sans', monospace;
 
   /* MSCHF brand — yellow */
   --ac:         #FFD700;

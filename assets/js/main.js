@@ -1,9 +1,6 @@
 /* ============================================================
    MAIN.JS — полная сборка
    1. Навигация + мобильное меню
-   2. Контактная форма + Telegram
-   3. Newsletter + Telegram
-   4. Посетитель-уведомление Telegram
    5. Fade-up анимации
    6. Счётчики
    7. Кастомный курсор
@@ -70,49 +67,6 @@
       if((page===''||page==='index.html')&&(lp==='index.html'||href==='/'||href==='../'||href==='./')) link.classList.add('active');
     });
   }
-
-  /* ── 3. КОНТАКТНАЯ ФОРМА + Telegram ── */
-  var form = document.getElementById('contactForm');
-  var popup = document.getElementById('popup');
-  var popupClose = document.getElementById('popupClose');
-  if (form) {
-    form.addEventListener('submit', function(e){
-      e.preventDefault();
-      var submitBtn = form.querySelector('.send-btn');
-      submitBtn.textContent='Sending...'; submitBtn.disabled=true;
-      var data = {
-        firstName: (document.getElementById('firstName')||{}).value||'',
-        lastName:  (document.getElementById('lastName') ||{}).value||'',
-        email:     (document.getElementById('email')    ||{}).value||'',
-        message:   (document.getElementById('message')  ||{}).value||'',
-      };
-      /* Telegram-уведомление теперь отправляет notify.js (в личный чат). */
-      Promise.all([
-        fetch('https://api.emailjs.com/api/v1.0/email/send',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({service_id:'service_ewg5w2n',template_id:'template_ce4qo7t',user_id:'mJztgAOONni1NaDaq',template_params:data})}),
-      ])
-      .then(function(){ form.reset(); if(popup) popup.classList.add('show'); })
-      .catch(function(){ if(popup) popup.classList.add('show'); })
-      .finally(function(){
-        submitBtn.innerHTML='Send Message <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>';
-        submitBtn.disabled=false;
-      });
-    });
-  }
-  if (popupClose) popupClose.addEventListener('click', function(){ popup.classList.remove('show'); });
-  if (popup) popup.addEventListener('click', function(e){ if(e.target===popup) popup.classList.remove('show'); });
-
-  /* ── 4. NEWSLETTER + Telegram ── */
-  var nlForm = document.getElementById('newsletterForm');
-  var nlEmail = document.getElementById('newsletterEmail');
-  if (nlForm) {
-    nlForm.addEventListener('submit', function(e){
-      e.preventDefault();
-      /* Telegram-уведомление о подписке отправляет notify.js. */
-      if (nlEmail) nlEmail.value='';
-    });
-  }
-
-  /* ── 5. Посетитель-уведомление → перенесено в notify.js (на все страницы, в личный чат) ── */
 
   /* ── 6. FADE-UP АНИМАЦИИ ── */
   document.addEventListener('DOMContentLoaded', function(){

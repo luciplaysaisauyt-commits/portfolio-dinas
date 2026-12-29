@@ -74,7 +74,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.getElementById('expandFull')?.addEventListener('click', () => {
     const btn = document.getElementById('expandFull');
-    const src = btn.dataset.src || '/assets/images/unniebox/main%20page.png';
+    const src = btn.dataset.src || '/assets/images/unniebox/main-page.webp';
     openModal(src);
   });
 

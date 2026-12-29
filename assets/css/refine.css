@@ -1,0 +1,132 @@
+/* refine.css — loaded last on every page.
+   One type system, flat navigation, no decorative glow/grain, real focus states. */
+
+/* ── One type system: Newsreader for display, Instrument Sans for everything else (self-hosted) ── */
+@font-face { font-family: 'Newsreader'; src: url('/assets/fonts/newsreader.woff2') format('woff2'); font-weight: 400 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Instrument Sans'; src: url('/assets/fonts/instrument-sans.woff2') format('woff2'); font-weight: 400 600; font-style: normal; font-display: swap; }
+:root {
+  --font-serif: 'Newsreader', Georgia, serif;
+  --font-sans: 'Instrument Sans', system-ui, sans-serif;
+  --font-mono: var(--font-sans);
+  --serif: var(--font-serif);
+  --sans: var(--font-sans);
+  --mono: var(--font-sans);
+  --font-display: var(--font-serif);
+  --font-body: var(--font-sans);
+  --nb-serif: var(--font-serif);
+  --nb-sans: var(--font-sans);
+  --nb-mono: var(--font-sans);
+  --tracking-mono: 0;
+  --tracking-mono-sm: 0;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+body { font-weight: 400; text-wrap: pretty; }
+h1, h2, h3, h4 { font-weight: 400; text-wrap: balance; }
+
+/* ── Remove decoration that reads as a template ── */
+body::before { display: none; }                                   /* grain overlay */
+.stat-n, .nb-stat-n, .case-stats .stat-n { text-shadow: none; }   /* glowing numbers */
+.bcard__title { text-shadow: none; }
+.bcard:hover { box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45); }      /* offset + blur, no gold halo */
+.intro__ring { display: none; }                                   /* decorative concentric ring */
+.pg-intro, .pg-cta, .pg-omerta, .pg-dairy { background-image: none; }
+.pg-intro, .pg-cta { background-color: #121110; }
+.pg-omerta { background-color: #1a0e0f; }
+.pg-dairy { background-color: #0c2b33; }
+
+/* Small labels above headings: the heading and the section nav already say it */
+.gallery-header__eyebrow, .intro__eyebrow, .cta__eyebrow, .about-eyebrow,
+.nb-eyebrow, .case-eyebrow, .eyebrow, .t-eyebrow { display: none; }
+
+/* ── Flat top navigation (index, about, contact) ── */
+body:has(#pillNav) { padding-top: 64px; }
+.pill-nav {
+  top: 0; left: 0; right: 0; transform: none; width: 100%;
+  height: 64px; padding: 0 clamp(20px, 4vw, 56px);
+  justify-content: space-between; gap: 24px;
+  background: var(--bg); backdrop-filter: none; -webkit-backdrop-filter: none;
+  border: 0; border-bottom: 1px solid var(--border); border-radius: 0;
+}
+.pill-nav.scrolled { top: 0; background: var(--bg); box-shadow: none; }
+.pill-nav__logo { order: 0; margin: 0; }
+.pill-nav__links { order: 1; gap: clamp(18px, 3vw, 36px); }
+.pill-nav__link {
+  font-family: var(--font-sans); font-size: 14px; letter-spacing: 0;
+  padding: 8px 0; min-height: 0; border-radius: 0;
+  color: var(--text-muted); border-bottom: 2px solid transparent;
+}
+.pill-nav__link:hover { background: none; color: #fff; }
+.pill-nav__link.active { background: none; color: #fff; border-bottom-color: var(--accent); }
+@media (max-width: 640px) {
+  body:has(#pillNav) { padding-top: 56px; }
+  .pill-nav { height: 56px; padding: 0 18px; top: 0; }
+  .pill-nav__link { font-size: 13px; padding: 8px 0; letter-spacing: 0; }
+  .pill-nav__links { gap: 20px; }
+}
+
+/* ── Flat section nav inside case studies (tabs, not capsules) ── */
+.case-subnav-pill {
+  border-radius: 0 !important; background: transparent !important;
+  border: 0 !important; border-bottom: 1px solid var(--border) !important;
+  box-shadow: none !important; backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important; padding: 0 !important;
+}
+.case-subnav-pill a, .case-subnav-link {
+  border-radius: 0 !important; background: transparent !important;
+  border-bottom: 2px solid transparent !important; padding: 14px 14px !important;
+}
+.case-subnav-pill a.active, .case-subnav-link.active, .case-subnav-pill a:hover {
+  background: transparent !important; color: #fff !important;
+}
+.case-subnav-pill a.active, .case-subnav-link.active { border-bottom-color: var(--accent) !important; }
+
+/* ── Stat cards in case studies become plain facts ── */
+.nb-stats, .case-stats { display: flex; flex-wrap: wrap; gap: 20px 48px; }
+.nb-stat, .nb-stat:hover, .case-stats .stat {
+  background: none !important; border: 0 !important; box-shadow: none !important;
+  padding: 0 !important; transform: none !important; border-radius: 0 !important;
+}
+
+/* ── Accessibility ── */
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.skip-link {
+  position: fixed; left: 16px; top: -64px; z-index: 10000;
+  background: #fff; color: #111; padding: 10px 16px; border-radius: 8px; font-size: 14px;
+}
+.skip-link:focus { top: 12px; }
+::selection { background: var(--accent); color: #111; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+
+/* ── Contact form error ── */
+.form-error { color: #ff9a8a; font-size: 14px; margin: 4px 0 12px; }
+.form-error[hidden] { display: none; }
+
+/* ── Project covers on the home grid: show the work, not a gradient ── */
+.bcard__cover { object-fit: cover; object-position: top center; opacity: 1; filter: none; }
+.bcard.is-media:hover .bcard__cover { filter: none; transform: scale(1.03); }
+.bcard__bg { filter: none; }
+.bcard__scrim { background: linear-gradient(to top, rgba(8,8,8,0.94) 0%, rgba(8,8,8,0.78) 26%, rgba(8,8,8,0.25) 52%, transparent 72%); }
+
+/* ── Case studies: no ambient glow layers or blueprint grid behind the content ── */
+.nb-bg::after, .ub-bg::after, .ps-bg::before, .bg-layer::before, .bg-glow::before, .bg-glow::after { background-image: none !important; }
+.nb-grid-overlay, .ub-grid-overlay, .bg-grid, .ps-grid { display: none !important; }
+.nb-accent { display: none; }
+
+/* ── Mobile ── */
+.case-subnav-pill { flex-wrap: nowrap !important; overflow-x: auto; justify-content: flex-start; scrollbar-width: none; }
+.case-subnav-pill::-webkit-scrollbar { display: none; }
+.case-subnav-pill a { white-space: nowrap; flex: none; }
+@media (max-width: 620px) {
+  .bc-intro { height: auto !important; aspect-ratio: auto !important; }
+  .bc-intro .bcard__content { height: auto; gap: 18px; }
+  /* cover on top, text below on a solid surface: nothing to read over a picture */
+  .bcard .bcard__cover { position: relative; height: auto; aspect-ratio: 16 / 10; }
+  .bcard:has(.bcard__cover) .bcard__bg, .bcard:has(.bcard__cover) .bcard__scrim { display: none; }
+  .bcard:has(.bcard__cover) { background: #141414; }
+  .bcard__reveal { grid-template-rows: 1fr; opacity: 1; }
+}
+@media (max-width: 620px) { .intro__bio { display: block; -webkit-line-clamp: unset; overflow: visible; } }

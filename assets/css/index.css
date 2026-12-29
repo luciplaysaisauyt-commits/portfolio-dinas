@@ -9,8 +9,8 @@ html { scroll-behavior: smooth; }
   --border: rgba(255,255,255,0.07);
   --border-h: rgba(200,169,110,0.30);
   --serif: 'Cormorant Garamond', Georgia, serif;
-  --sans: 'DM Sans', system-ui, sans-serif;
-  --mono: 'Space Mono', monospace;
+  --sans: 'Instrument Sans', system-ui, sans-serif;
+  --mono: 'Instrument Sans', monospace;
   --ease: cubic-bezier(0.4, 0, 0.2, 1);
   --gap: 10px;
 }
@@ -94,7 +94,7 @@ a { text-decoration: none; color: inherit; }
     "c4  c5  c6  c3"
     "c7  c7  c7  c8"
     "c12 c12 c13 c13"
-    "c9  c10 c10 c11";
+    "c10 c10 c10 c11";
   gap: var(--gap);
 }
 
@@ -310,7 +310,7 @@ a { text-decoration: none; color: inherit; }
 .bcard__phone-screen img{ width: 100%; height: 100%; object-fit: cover; display: block; }
 .bcard__phone-screen img.is-hidden{ display: none; }
 .bcard__phone-screen .ph-empty{
-  font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.01em; color: rgba(255,255,255,.32);
+  font-family: 'Instrument Sans', monospace; font-size: 11px; letter-spacing: 0.01em; color: rgba(255,255,255,.32);
 }
 
 .bcard__browser{
@@ -340,7 +340,7 @@ a { text-decoration: none; color: inherit; }
 .bcard__browser-screen img{ width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
 .bcard__browser-screen img.is-hidden{ display: none; }
 .bcard__browser-screen .ph-empty{
-  font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.01em; color: rgba(255,255,255,.32);
+  font-family: 'Instrument Sans', monospace; font-size: 11px; letter-spacing: 0.01em; color: rgba(255,255,255,.32);
 }
 
 /* small 1-cell cards need a smaller browser frame so it never overflows */

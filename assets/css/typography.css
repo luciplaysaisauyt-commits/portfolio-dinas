@@ -4,44 +4,13 @@
    ============================================================ */
 
 /* ── ЛОКАЛЬНЫЕ ШРИФТЫ (одно место для всего сайта) ── */
-@font-face {
-  font-family: 'MinionPro';
-  src: url('/assets/fonts/MinionPro-Regular.ttf') format('truetype');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'MinionPro';
-  src: url('/assets/fonts/MinionPro-Bold.ttf') format('truetype');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Poppins';
-  src: url('/assets/fonts/Poppins-Regular.ttf') format('truetype');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Poppins';
-  src: url('/assets/fonts/Poppins-Bold.ttf') format('truetype');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap');
-
 /* ── ГЛОБАЛЬНЫЕ ПЕРЕМЕННЫЕ ШРИФТОВ ── */
 :root {
-  --font-serif:   'MinionPro', Georgia, serif;         /* h1 h2 h3 h4 — заголовки */
-  --font-sans:    'Poppins', system-ui, sans-serif;    /* body, nav, кнопки, параграфы */
-  --font-mono:    'Space Mono', monospace;             /* теги, eyebrow, метаданные */
-  --font-display: 'MinionPro', Georgia, serif;         /* алиас для портфолио-файлов */
-  --font-body:    'Poppins', system-ui, sans-serif;    /* алиас для кейс-файлов */
+  --font-serif:   'Newsreader', Georgia, serif;         /* h1 h2 h3 h4 — заголовки */
+  --font-sans:    'Instrument Sans', system-ui, sans-serif;    /* body, nav, кнопки, параграфы */
+  --font-mono:    'Instrument Sans', monospace;             /* теги, eyebrow, метаданные */
+  --font-display: 'Newsreader', Georgia, serif;         /* алиас для портфолио-файлов */
+  --font-body:    'Instrument Sans', system-ui, sans-serif;    /* алиас для кейс-файлов */
 }
 
 /* ── BASE RESET — единые настройки для всех страниц ── */

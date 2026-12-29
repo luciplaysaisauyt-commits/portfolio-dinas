@@ -39,8 +39,8 @@
 
   /* Fonts */
   --nb-serif:   'Cormorant Garamond', Georgia, serif;
-  --nb-sans:    'Poppins', system-ui, sans-serif;
-  --nb-mono:    'Space Mono', monospace;
+  --nb-sans:    'Instrument Sans', system-ui, sans-serif;
+  --nb-mono:    'Instrument Sans', monospace;
 
   /* Layout */
   --navH:    64px;

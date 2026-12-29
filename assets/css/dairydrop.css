@@ -19,9 +19,9 @@
   --text-dim:   rgba(246,246,246,0.38);
   --white:      #FFFFFF;
 
-  --font-serif: 'MinionPro', Georgia, serif;
-  --font-sans:  'Poppins', system-ui, sans-serif;
-  --font-mono:  'Space Mono', monospace;
+  --font-serif: 'Newsreader', Georgia, serif;
+  --font-sans:  'Instrument Sans', system-ui, sans-serif;
+  --font-mono:  'Instrument Sans', monospace;
 
   /* Dairy Drop brand — cyan / teal */
   --ac:         #8CE4ED;

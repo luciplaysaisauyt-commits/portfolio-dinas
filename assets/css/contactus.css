@@ -14,8 +14,8 @@
       --accent: #c8a96e;
       --accent-2: #b8935a;
       --font-serif: 'Cormorant Garamond', Georgia, serif;
-      --font-sans: 'DM Sans', system-ui, sans-serif;
-      --font-mono: 'Space Mono', monospace;
+      --font-sans: 'Instrument Sans', system-ui, sans-serif;
+      --font-mono: 'Instrument Sans', monospace;
       --nav-h: 68px;
       --ease: cubic-bezier(0.4, 0, 0.2, 1);
     }

@@ -4,23 +4,33 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact · Dinmukhammed Aisauyt, UI/UX Designer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="/assets/css/style.css">
   <link rel="stylesheet" href="/assets/css/contactus.css">
   <link rel="icon" type="image/png" href="/assets/images/DIN.png">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@200;300;400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
   <style>
    
   </style>
+  <meta name="description" content="Contact Dinmukhammed Aisauyt about full-time UI/UX roles and freelance projects. Based in Mississauga, Ontario, Canada.">
+  <meta name="theme-color" content="#0e0e0e">
+  <link rel="canonical" href="https://portfolio-dinas.vercel.app/contactus.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dinmukhammed Aisauyt">
+  <meta property="og:title" content="Contact · Dinmukhammed Aisauyt, UI/UX Designer">
+  <meta property="og:description" content="Contact Dinmukhammed Aisauyt about full-time UI/UX roles and freelance projects. Based in Mississauga, Ontario, Canada.">
+  <meta property="og:url" content="https://portfolio-dinas.vercel.app/contactus.html">
+  <meta property="og:image" content="https://portfolio-dinas.vercel.app/assets/images/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/css/refine.css">
 </head>
 
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
   <!-- Cursor -->
 
   <!-- HEADER (injected via fetch) -->
   <div id="site-header"></div>
+<div id="main" tabindex="-1"></div>
 
 
   <!-- MAIN CONTACT -->
@@ -44,6 +54,7 @@
 
       <!-- Right form -->
       <form class="contact-right" id="theForm" novalidate>
+        <input type="text" name="website" id="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
         <div class="form-header">
           <h3 class="form-header__title">Send a message</h3>
         </div>
@@ -77,6 +88,7 @@
           <textarea id="message" name="message" placeholder="A few lines about the role or project" required></textarea>
         </div>
 
+        <p class="form-error" id="formError" role="alert" hidden></p>
         <div class="form-bottom">
           <button class="send-btn" type="submit">
             Send message
@@ -114,10 +126,37 @@
     const form = document.getElementById('theForm');
     const popup = document.getElementById('popup');
     const popupClose = document.getElementById('popupClose');
+    const formError = document.getElementById('formError');
+    const sendBtn = form.querySelector('.send-btn');
 
-    form.addEventListener('submit', e => {
+    const showError = msg => { formError.textContent = msg; formError.hidden = false; };
+
+    form.addEventListener('submit', async e => {
       e.preventDefault();
-      popup.classList.add('open');
+      formError.hidden = true;
+      const val = id => document.getElementById(id).value.trim();
+      const body = {
+        name: (val('firstName') + ' ' + val('lastName')).trim(),
+        email: val('email'),
+        message: val('message'),
+        topic: (document.querySelector('.chip-btn.active') || {}).dataset?.val || '',
+        website: val('website')
+      };
+      if (!body.name || !body.message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(body.email)) {
+        return showError('Please fill in your name, a valid email and a message.');
+      }
+      const label = sendBtn.innerHTML;
+      sendBtn.disabled = true; sendBtn.textContent = 'Sending…';
+      try {
+        const r = await fetch('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+        if (!r.ok) throw new Error(r.status);
+        popup.classList.add('open');
+        popupClose.focus();
+      } catch (err) {
+        showError('The message did not go through. Please email me directly: dinmukhammed.aisauyt@gmail.com');
+      } finally {
+        sendBtn.disabled = false; sendBtn.innerHTML = label;
+      }
     });
     popupClose.addEventListener('click', () => {
       popup.classList.remove('open');
@@ -147,22 +186,7 @@
 
     loadPartial('/header.html', 'site-header');
 
-    // Newsletter слушается ПОСЛЕ загрузки footer
-    loadPartial('/footer.html', 'site-footer', () => {
-      const newsletterForm = document.getElementById('newsletterForm');
-      if (newsletterForm) {
-        newsletterForm.addEventListener('submit', e => {
-          e.preventDefault();
-          const btn = e.target.querySelector('button');
-          btn.textContent = 'Subscribed ✓';
-          btn.style.background = '#3eb85a';
-          btn.style.color = '#fff';
-          setTimeout(() => { btn.textContent = 'Subscribe'; btn.style.background = ''; btn.style.color = ''; }, 3000);
-          e.target.querySelector('input').value = '';
-        });
-      }
-    });
+        loadPartial('/footer.html', 'site-footer');
   </script>
-  <script src="/assets/js/notify.js" defer></script>
 </body>
 </html>

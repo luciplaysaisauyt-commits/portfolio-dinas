@@ -20,36 +20,9 @@
       <div class="site-footer__item">Mississauga, Ontario, Canada</div>
     </div>
 
-    <div class="site-footer__col">
-      <p class="site-footer__col-title">Newsletter</p>
-      <p class="site-footer__form-label">Get an email when I add new work.</p>
-      <form class="site-footer__form" id="newsletterForm">
-        <input type="email" id="newsletterEmail" placeholder="your@email.com">
-        <button type="submit">Subscribe</button>
-      </form>
-    </div>
-
   </div>
   <div class="site-footer__bottom">
     <span>© 2026 Dinmukhammed Aisauyt</span>
     <span>Designed and built by me</span>
   </div>
 </footer>
-
-<script>
-  (function () {
-    const form = document.getElementById('newsletterForm');
-    if (!form) return;
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      const input = document.getElementById('newsletterEmail');
-      if (!input || !input.value) return;
-      input.value = '';
-      const btn = form.querySelector('button');
-      const orig = btn.textContent;
-      btn.textContent = 'Sent ✓';
-      btn.disabled = true;
-      setTimeout(function () { btn.textContent = orig; btn.disabled = false; }, 3000);
-    });
-  })();
-</script>
