@@ -373,6 +373,26 @@ body:has(#pillNav) { padding-top: 64px; }
 @media (max-width: 620px) { .bcard:has(.bcard__cover) { aspect-ratio: auto !important; height: auto !important; min-height: 0 !important; } .bcard:has(.bcard__cover) .bcard__content { position: static !important; height: auto !important; } }
 .pill-nav__link.active { background-image: linear-gradient(var(--accent), var(--accent)); background-repeat: no-repeat; background-position: 0 100%; }
 .gallery-header { scroll-margin-top: 104px; }
-.bc-omerta .bcard__scrim { background: linear-gradient(to top, rgba(8, 8, 8, 0.97) 0%, rgba(8, 8, 8, 0.92) 38%, rgba(8, 8, 8, 0.3) 66%, transparent 82%); }
+.bc-omerta .bcard__scrim, .bc-unnie .bcard__scrim, .bc-clm .bcard__scrim { background: linear-gradient(to top, rgba(8, 8, 8, 0.97) 0%, rgba(8, 8, 8, 0.92) 38%, rgba(8, 8, 8, 0.3) 66%, transparent 82%); }
 .bcard__desc { font-size: 14px; }
 @media (max-width: 1024px) { .bento { grid-template-rows: none; } }
+
+/* Omerta: before and after, gear menu, colours */
+.ba-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 28px; }
+.ba-pair figure { margin: 0; }
+.ba-pair img, .gear-row > img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid rgba(255, 255, 255, 0.14); }
+.ba-pair figcaption { margin-top: 14px; font: 400 15px/1.55 var(--font-sans); color: rgba(255, 255, 255, 0.72); text-wrap: pretty; }
+.ba-pair strong, .om-colours strong { display: block; font-weight: 600; color: #fff; }
+.gear-row { display: grid; grid-template-columns: minmax(0, 416px) 1fr; gap: 28px 56px; align-items: center; margin-top: 48px; }
+.gear-row .case-cols { margin: 0; grid-template-columns: 1fr; gap: 18px; }
+.om-colours { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; font: 400 15px/1.55 var(--font-sans); color: rgba(255, 255, 255, 0.72); }
+.om-colours i { display: block; height: 72px; margin-bottom: 14px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.18); }
+@media (max-width: 900px) { .om-colours { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 767px) { .ba-pair, .gear-row { grid-template-columns: 1fr; } }
+
+/* home order: Omerta, UnnieBox, CLM first */
+@media (min-width: 1025px) {
+  .bento { grid-template-rows: 380px 340px 260px 300px 380px; grid-template-areas: "c2 c2 c2 c8" "c3 c3 c3 c4" "c12 c12 c5 c6" "c7 c7 c13 c13" "c10 c10 c10 c11"; }
+}
+.bc-unnie .bcard__reveal { grid-template-rows: 1fr; opacity: 1; }
+@media (min-width: 621px) and (max-width: 1024px) { .bento { grid-auto-rows: 290px; } }

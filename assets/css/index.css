@@ -743,18 +743,6 @@ a { text-decoration: none; color: inherit; }
 
   .intro__bio { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
 
-  .bc-clm     { order: 2; }
-  .bc-omerta  { order: 1; }
-  .bc-dairy   { order: 4; }
-  .bc-unnie   { order: 5; }
-  .bc-nova    { order: 6; }
-  .bc-mschf   { order: 7; }
-  .bc-avion   { order: 8; }
-  .bc-weeknd  { order: 9; }
-  .bc-kinetic { order: 10; }
-  .bc-ktypo   { order: 11; }
-  .bc-loop    { order: 12; }
-  .bc-cta     { order: 13; }
 }
 
 /* ─────────────────────────────────────

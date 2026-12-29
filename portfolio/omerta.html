@@ -63,6 +63,10 @@
       <div class="case-subnav-inner">
         <div class="case-subnav-pill" role="navigation" aria-label="Case sections">
           <a href="#overview" class="case-subnav-link">Overview</a>
+          <a href="#table" class="case-subnav-link">Player feedback</a>
+          <a href="#colours" class="case-subnav-link">Colours</a>
+          <a href="#mistakes" class="case-subnav-link">Mistakes</a>
+          <a href="#laws" class="case-subnav-link">UX laws</a>
           <a href="#screens" class="case-subnav-link">Home page</a>
           <a href="#first-visit" class="case-subnav-link">First visit</a>
           <a href="#characters" class="case-subnav-link">Characters</a>
@@ -119,6 +123,104 @@
             </div>
           </section>
 
+          <section class="case-section" id="table" data-reveal>
+            <h2 class="case-h2">What players told us about the table</h2>
+            <p class="case-p">Players said the table was uncomfortable to use. They saw too many panels and buttons at the bottom, all at once. This came from player feedback, not from a formal usability test.</p>
+            <div class="ba-pair">
+              <figure><img src="/assets/images/omerta/bar-before.webp" alt="Old bottom bar with five buttons: Hide role, Settings, Shout, More and Pause" width="1000" height="200" loading="lazy" decoding="async"><figcaption><strong>Before, August 2026: five buttons</strong>Hide role, Settings, Shout, More and Pause stood in one row in different colours. The word on the Shout button did not fit.</figcaption></figure>
+              <figure><img src="/assets/images/omerta/bar-after.webp" alt="New bottom bar with a large Shout button, a More button and a gear" width="1000" height="200" loading="lazy" decoding="async"><figcaption><strong>After: two buttons and a gear</strong>Shout is the action you may need fast, so it is the only filled button. The rest moved behind the gear.</figcaption></figure>
+            </div>
+            <p class="case-p case-note">Both bars are rendered from the project code. This is what a player sees while someone else is speaking.</p>
+
+            <div class="gear-row">
+              <img src="/assets/images/omerta/menu.webp" alt="Gear menu with Exit, Hide roles, Pause, Table rules, Advanced, Device settings and sound levels" width="832" height="1028" loading="lazy" decoding="async">
+              <dl class="case-cols">
+                <div><dt>23 August 2026</dt><dd>Table settings moved from the bar to the gear.</dd></div>
+                <div><dt>14 September</dt><dd>Hide roles and Pause moved there too, with the new table design.</dd></div>
+                <div><dt>30 September</dt><dd>The sound button left the bar. Sound levels are in the menu.</dd></div>
+                <div><dt>21 October</dt><dd>Mafia and ten other games got the same bar and the same menu.</dd></div>
+              </dl>
+            </div>
+
+            <div class="pf" style="margin-top:48px;border-radius:16px" data-reveal>
+              <img src="/assets/images/omerta/table.webp" alt="Mafia table with ten players and a short bar at the bottom" width="1280" height="800" loading="lazy" decoding="async">
+            </div>
+            <p class="case-p case-note">The Mafia table before a game, November 2026. Sample characters stand in for real players.</p>
+          </section>
+
+          <section class="case-section" id="colours" data-reveal>
+            <h2 class="case-h2">Colours that are easy on the eyes</h2>
+            <p class="case-p">The first version had a burgundy tint and see-through menus. The table showed through them, and the text got lost. Now the background is neutral and the menus are solid.</p>
+            <ul class="om-colours">
+              <li><i style="background:#0E0E12"></i><strong>Background</strong>#0E0E12. Almost black, so white text does not glare as much as on pure black.</li>
+              <li><i style="background:#F4F0EA"></i><strong>Text</strong>#F4F0EA. A warm white with 17:1 contrast on the background.</li>
+              <li><i style="background:#CB443B"></i><strong>Red</strong>#CB443B. The main action, such as Play.</li>
+              <li><i style="background:#F2A93B"></i><strong>Amber</strong>#F2A93B. Shout, so it does not look like Play or Exit.</li>
+            </ul>
+          </section>
+
+          <section class="case-section" id="mistakes" data-reveal>
+            <h2 class="case-h2">Mistakes I made and fixed</h2>
+            <ol class="case-decisions">
+              <li>
+                <h3>Too many buttons in one bar</h3>
+                <p>Each new function got its own button at the bottom, even if people needed it once a game.</p>
+                <p><span>Now</span> The bar keeps what you need at that moment. The rest is behind the gear.</p>
+              </li>
+              <li>
+                <h3>Settings in two places</h3>
+                <p>Camera and microphone settings were at the top. Table settings were at the bottom.</p>
+                <p><span>Now</span> One gear opens both.</p>
+              </li>
+              <li>
+                <h3>A different bar in every game</h3>
+                <p>Games had their own bars and menus, so players had to learn each one again.</p>
+                <p><span>Now</span> One bar and one menu, shared by the games.</p>
+              </li>
+              <li>
+                <h3>Buttons overlapped on phones</h3>
+                <p>On screens 360–390 px wide, some buttons covered each other or went off the edge.</p>
+                <p><span>Now</span> The row slides sideways when it does not fit.</p>
+              </li>
+            </ol>
+          </section>
+
+          <section class="case-section" id="laws" data-reveal>
+            <h2 class="case-h2">UX laws behind the changes</h2>
+            <ol class="case-decisions">
+              <li>
+                <h3>Hick’s law</h3>
+                <p>The more choices people see, the longer they take to decide.</p>
+                <p><span>In Omerta</span> Five buttons became two while another player speaks.</p>
+              </li>
+              <li>
+                <h3>Fitts’s law</h3>
+                <p>Big targets that are close are easier to hit.</p>
+                <p><span>In Omerta</span> Shout is the largest button in the bar. On a phone, Play is near the thumb.</p>
+              </li>
+              <li>
+                <h3>Jakob’s law</h3>
+                <p>People expect a new product to work like the ones they already know.</p>
+                <p><span>In Omerta</span> The microphone and camera are at the bottom, as in video calls. The gear opens settings.</p>
+              </li>
+              <li>
+                <h3>Law of common region</h3>
+                <p>Things inside one frame look related.</p>
+                <p><span>In Omerta</span> The gear menu has separate blocks for options, camera and sound.</p>
+              </li>
+              <li>
+                <h3>Von Restorff effect</h3>
+                <p>People notice the one thing that looks different.</p>
+                <p><span>In Omerta</span> Only one button in the bar is filled: Ready before the game, Shout during it.</p>
+              </li>
+              <li>
+                <h3>Consistency (Nielsen’s heuristic)</h3>
+                <p>The same action should look and work the same everywhere.</p>
+                <p><span>In Omerta</span> If you know the menu in Mafia, you know it in the other games.</p>
+              </li>
+            </ol>
+          </section>
+
           <section class="case-section" id="screens" data-reveal>
             <h2 class="case-h2">A home page for 38 games</h2>
             <p class="case-p">The menu on the left has three groups: games, community and account. The middle shows the games first and then the tables you can join now. The red Play button is the strongest thing on the page.</p>
@@ -170,9 +272,9 @@
             </ol>
             <h2 class="case-h2">What I checked and what comes next</h2>
             <dl class="case-cols">
-              <div><dt>Text contrast (WCAG)</dt><dd>White text on the dark background has 19:1 contrast. White on the red Play button is 4.7:1 on a phone, but 3.9:1 on a computer, so that red has to be darker.</dd></div>
-              <div><dt>Not known yet</dt><dd>I have the number of users and daily players here, but not how many guests come back for a second game.</dd></div>
-              <div><dt>Next step</dt><dd>Measure the path from the first visit to the end of the first game and see where people leave.</dd></div>
+              <div><dt>Text contrast (WCAG)</dt><dd>Main text has 17:1 contrast on the background. White on the red Play button is 4.7:1 on a phone, but 3.9:1 on a computer, so that red has to be darker.</dd></div>
+              <div><dt>Not known yet</dt><dd>I have the number of users and daily players here, but not how many guests come back for a second game. I have also not measured how fast players find Pause in the new menu.</dd></div>
+              <div><dt>Next step</dt><dd>Watch five players do the same tasks at the table, such as hiding a role and pausing the game, and write down where they get stuck.</dd></div>
             </dl>
             <div class="cta-banner" data-reveal style="margin-top:48px">
               <h3>See it live</h3>
@@ -191,7 +293,7 @@
     <!-- FOOTER -->
     <nav class="case-pager" aria-label="More case studies">
       <a class="case-pager__link case-pager__link--prev" href="/portfolio/mschf.html" rel="prev"><img src="/assets/images/mschf/Pagemainweb.webp" alt="" loading="lazy" decoding="async"><span class="case-pager__text"><span class="case-pager__label">← Previous case</span><span class="case-pager__name">MSCHF Platform</span><span class="case-pager__cat">UI redesign · Concept</span></span></a>
-      <a class="case-pager__link case-pager__link--next" href="/portfolio/clm.html" rel="next"><img src="/assets/images/clm/Main_page_home.webp" alt="" loading="lazy" decoding="async"><span class="case-pager__text"><span class="case-pager__label">Next case →</span><span class="case-pager__name">CLM Mafia</span><span class="case-pager__cat">UI redesign · Client project</span></span></a>
+      <a class="case-pager__link case-pager__link--next" href="/portfolio/unnie-box.html" rel="next"><img src="/assets/images/unniebox/main-page.webp" alt="" loading="lazy" decoding="async"><span class="case-pager__text"><span class="case-pager__label">Next case →</span><span class="case-pager__name">UnnieBox</span><span class="case-pager__cat">UI/UX · Concept</span></span></a>
     </nav>
 
     <div id="site-footer" data-partial="/footer.html"></div>
