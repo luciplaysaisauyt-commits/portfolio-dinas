@@ -450,6 +450,16 @@ if (!isTouchPF) {
 
   window.projectFrames={open,close,rebind:bindCards,zoom:zoomTo,reset:resetScale,next:goNext,prev:goPrev};
 
+  /* ── 13b. FIGMA PROTOTYPES: loaded on click, the embed is heavy ── */
+  document.querySelectorAll('.proto[data-embed]').forEach(function(box){
+    box.querySelector('button').addEventListener('click',function(){
+      var f=document.createElement('iframe');
+      f.src=(matchMedia('(max-width: 767px)').matches&&box.dataset.embedMobile)||box.dataset.embed;
+      f.title='Interactive prototype'; f.allowFullscreen=true;
+      box.replaceChildren(f); f.focus();
+    });
+  });
+
   /* ── 14. PAGE TRANSITIONS ── */
 window.addEventListener('load', function () {
   document.body.style.opacity = '1';
