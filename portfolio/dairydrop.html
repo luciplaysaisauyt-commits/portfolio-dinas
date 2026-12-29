@@ -119,7 +119,7 @@
             <h2 class="case-h2">In short</h2>
             <dl class="case-cols">
               <div><dt>Problem</dt><dd>People do not know when their milk will arrive, and it is hard to pause or skip a subscription.</dd></div>
-              <div><dt>What I did</dt><dd>I compared 4 competitors, interviewed a target user, tested two layouts and designed 8 final screens.</dd></div>
+              <div><dt>What I did</dt><dd>I compared 4 competitors, surveyed 6 people, interviewed a target user, tested two layouts and designed 8 final screens.</dd></div>
               <div><dt>Result</dt><dd>A clickable prototype where you can browse without an account and skip a delivery in one tap.</dd></div>
             </dl>
           </section>
@@ -129,7 +129,7 @@
             <div class="case-eyebrow">Project Overview</div>
             <h2 class="case-h2">“Set it and forget it” dairy delivery</h2>
             <p class="case-p">DairyDrop is a subscription-based dairy and non-dairy delivery service that saves customers a trip to the grocery store. The goal was a simple flow built around search, transparency, and easy subscription control.</p>
-            <p class="case-p" style="margin-top:12px">I combined competitive research, an interview with a target user, and published market data to check my first assumptions about who the app is for.</p>
+            <p class="case-p" style="margin-top:12px">I combined competitive research, a survey with 6 people, an interview with a target user, and published market data to check my first assumptions about who the app is for.</p>
             <div class="case-stats" style="margin-top:26px">
               <div class="stat" data-reveal data-reveal-delay="1"><div class="stat-n">8</div><div class="stat-t">Hi-fi screens designed</div></div>
               <div class="stat" data-reveal data-reveal-delay="2"><div class="stat-n">2</div><div class="stat-t">Personas &amp; empathy maps</div></div>
@@ -166,7 +166,7 @@
                 <h3>My responsibilities</h3>
                 <ul class="case-list">
                   <li>Competitive analysis of four direct competitors across eight features</li>
-                  <li>Primary qualitative research: walk-and-talk interview with the target user</li>
+                  <li>Primary research: a survey with 6 people and a walk-and-talk interview with the target user</li>
                   <li>Secondary quantitative research: market sizing, delivery-abandonment data, food price indices</li>
                   <li>Two personas (first assumption and after research), empathy maps and user flows</li>
                   <li>Information architecture and sitemap</li>
@@ -222,12 +222,17 @@
           <section class="case-section" id="research" data-reveal>
             <div class="case-eyebrow">Discovery</div>
             <h2 class="case-h2">Research &amp; competitive benchmarking</h2>
-            <p class="case-p">I benchmarked four direct competitors across eight features, ran a walk-and-talk interview for qualitative insight, and checked my delivery-abandonment and market-size assumptions against secondary data.</p>
+            <p class="case-p">I benchmarked four direct competitors across eight features, surveyed six people, did a walk-and-talk interview, and checked my delivery-abandonment and market-size assumptions against secondary data.</p>
 
             <div class="pf pf--slide" style="margin-top:20px" data-reveal data-reveal-delay="1">
               <span class="pf__tag">Competitive Matrix</span>
               <img src="/assets/images/dairydrop/p009.webp" alt="Competitive matrix across eight features" loading="lazy" decoding="async">
             </div>
+
+            <h3 class="dg-h" id="survey">Survey: 6 people, 13 questions</h3>
+            <p class="case-p">I made a short Google Forms survey about delivery apps. These six answers changed the design most.</p>
+            <ul class="svy"><li><b>5 of 6</b><span class="svy__bar" aria-hidden="true"><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i></i></span><p>had trouble finding the cancel button in another app</p><small>A subscription can be skipped or cancelled from the profile.</small></li><li><b>4 of 6</b><span class="svy__bar" aria-hidden="true"><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i></i><i></i></span><p>look around as a guest before they decide to sign up</p><small>Sign-in moved from the start to checkout.</small></li><li><b>4 of 6</b><span class="svy__bar" aria-hidden="true"><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i></i><i></i></span><p>find a product with the search bar</p><small>Search is at the top of the home screen.</small></li><li><b>4 of 6</b><span class="svy__bar" aria-hidden="true"><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i></i><i></i></span><p>want the app to remind them what they may need</p><small>The flow asks “Anything else?” before the cart.</small></li><li><b>3 of 6</b><span class="svy__bar" aria-hidden="true"><i class=on></i><i class=on></i><i class=on></i><i></i><i></i><i></i></span><p>care most about a promo code at checkout</p><small>A promo code step was added to the checkout flow.</small></li><li><b>3 of 6</b><span class="svy__bar" aria-hidden="true"><i class=on></i><i class=on></i><i class=on></i><i></i><i></i><i></i></span><p>want the exact arrival time</p><small>Order tracking shows the minutes left.</small></li></ul>
+            <p class="svy__note">Six people is a small group. I used the answers to find problems, not to prove numbers.</p>
 
             <div class="pf-grid--slides">
               <div class="pf pf--slide" data-reveal data-reveal-delay="1">
@@ -278,7 +283,7 @@
           <section class="case-section" id="flows" data-reveal>
             <div class="case-eyebrow">Structure</div>
             <h2 class="case-h2">User flows, IA &amp; journey</h2>
-            <p class="case-p">I mapped a flow from my assumptions first, checked it against the user interview and secondary research, and rebuilt it. Guest browsing, search-first discovery, and one-tap subscription control all came out of those findings.</p>
+            <p class="case-p">I mapped a flow from my assumptions first, checked it against the survey, the interview and secondary research, and rebuilt it. Guest browsing, search-first discovery, and one-tap subscription control all came out of those findings.</p>
 
             <h3 class="dg-h">Site map</h3>
             <div class="dg dg-ia" role="group" aria-label="Dairy Drop information architecture"><div class="dg-trunk"><span class="dg-node dg-node--start">Dairy Drop app<small>Splash → log in or continue as a guest</small></span></div><div class="dg-cols" style="--cols:5"><section class="dg-col"><h4 class="dg-col__title">Home</h4><ul class="dg-list"><li>Delivery address</li><li>Search bar</li><li>Promo banner</li><li>Categories</li><li>Best sellers</li></ul></section><section class="dg-col"><h4 class="dg-col__title">Search</h4><ul class="dg-list"><li>Search bar</li><li>Category filters</li><li>Product list</li><li class="is-key">Product page<ul><li>Price and size</li><li>Quantity</li><li>Subscribe &amp; Save</li><li>Add to cart</li></ul></li></ul></section><section class="dg-col"><h4 class="dg-col__title">Cart</h4><ul class="dg-list"><li>Items and total</li><li class="is-key">Checkout<ul><li>Address</li><li>Payment</li><li>Promo code</li><li>Order review</li></ul></li><li>Confirmation</li><li>Delivery tracking</li></ul></section><section class="dg-col"><h4 class="dg-col__title">Profile</h4><ul class="dg-list"><li>My orders</li><li class="is-key">Subscriptions<ul><li>Skip</li><li>Edit</li><li>Cancel</li></ul></li><li>Saved addresses</li><li>Payment methods</li><li>Notifications</li><li>Accessibility mode</li><li>Account settings</li></ul></section><section class="dg-col"><h4 class="dg-col__title">Saved</h4><ul class="dg-list"><li>Saved products</li></ul></section></div></div>
@@ -292,7 +297,7 @@
             <dl class="case-cols dg-changes">
               <div><dt>Guest first</dt><dd>The sign-in step moved from the start to checkout.</dd></div>
               <div><dt>Search first</dt><dd>Search is the main way to find a product.</dd></div>
-              <div><dt>Faster payment</dt><dd>Checkout got a promo code field and Apple Pay.</dd></div>
+              <div><dt>Faster payment</dt><dd>The checkout flow got a promo code step and Apple Pay.</dd></div>
               <div><dt>Easy to skip</dt><dd>A delivery can be skipped or cancelled from the profile.</dd></div>
             </dl>
 
@@ -385,12 +390,12 @@
             <ol class="case-decisions">
               <li>
                 <h3>Put search at the top</h3>
-                <p>In the interview, search came first. In a small preference test, layout A got 60% and layout B got 40%.</p>
+                <p>4 of 6 people in the survey find a product by search, and it came first in the interview too. In a small preference test, layout A got 60% and layout B got 40%.</p>
                 <p><span>Instead of</span> Layout B. It showed more, but the feedback was that it felt crowded.</p>
               </li>
               <li>
                 <h3>Let people look before they sign up</h3>
-                <p>The person I interviewed closed a competitor's app in 4 seconds when it asked her to sign in. Here you can continue as a guest.</p>
+                <p>The person I interviewed closed a competitor's app in 4 seconds when it asked her to sign in. In the survey, 4 of 6 look around as a guest first. Here you can continue as a guest.</p>
                 <p><span>Instead of</span> Asking for an account on the first screen.</p>
               </li>
               <li>
@@ -402,8 +407,8 @@
             <h2 class="case-h2">What I checked and what comes next</h2>
             <dl class="case-cols">
               <div><dt>Text contrast (WCAG)</dt><dd>Black on cyan has 14:1 contrast. Cyan text on white is only 1.5:1, so the active tab label is too light.</dd></div>
-              <div><dt>Not known yet</dt><dd>I interviewed one person and the layout test was small. It shows a direction, not proof.</dd></div>
-              <div><dt>Next step</dt><dd>Make the active tab label black, then test skipping a delivery with more people.</dd></div>
+              <div><dt>Not known yet</dt><dd>I surveyed 6 people and interviewed one, and the layout test was small. It shows a direction, not proof.</dd></div>
+              <div><dt>Next step</dt><dd>Make the active tab label black and add the promo code field to the final checkout screen. Then test skipping a delivery with more people.</dd></div>
             </dl>
           </section>
 
@@ -414,7 +419,7 @@
             <div class="learn-grid">
               <div class="learn-card" data-reveal data-reveal-delay="1"><div class="learn-n">01</div><div class="learn-t">Being proven wrong</div><div class="learn-p">The assumptive persona expected a sustainability-driven user. Observation showed the opposite: she skipped the ethical story and looked for a farm name and best-before date. Concrete details mattered more to her than the brand story.</div></div>
               <div class="learn-card" data-reveal data-reveal-delay="2"><div class="learn-n">02</div><div class="learn-t">Sign-in placement matters</div><div class="learn-p">The person I interviewed closed a competitor app in 4 seconds, right at the sign-in screen. That made guest browsing a requirement.</div></div>
-              <div class="learn-card" data-reveal data-reveal-delay="3"><div class="learn-n">03</div><div class="learn-t">Cancel-ability = trust</div><div class="learn-p">Subscription, assumed to be a simple benefit, triggered the strongest emotion: fear of not being able to cancel. Easy pause and skip controls make people more willing to subscribe.</div></div>
+              <div class="learn-card" data-reveal data-reveal-delay="3"><div class="learn-n">03</div><div class="learn-t">Cancel-ability = trust</div><div class="learn-p">Subscription, assumed to be a simple benefit, triggered the strongest emotion: fear of not being able to cancel. In the survey, 5 of 6 had trouble finding a cancel button in another app. Easy pause and skip controls make people more willing to subscribe.</div></div>
               <div class="learn-card" data-reveal data-reveal-delay="4"><div class="learn-n">04</div><div class="learn-t">Watching beats asking</div><div class="learn-p">The person I interviewed said she likes to browse, then went straight to the search bar. I now trust what people do more than what they say.</div></div>
             </div>
 
