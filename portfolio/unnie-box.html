@@ -55,6 +55,7 @@
   <meta property="og:image" content="https://portfolio-dinas.vercel.app/assets/images/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet"><!-- only for the UnnieBox type specimen -->
+  <link rel="stylesheet" href="/assets/css/diagrams.css">
   <link rel="stylesheet" href="/assets/css/refine.css">
 </head>
 
@@ -159,7 +160,7 @@
             </div>
 
             <!-- RIGHT IMAGE -->
-            <div class="pf pf--hero" data-reveal data-reveal-delay="2">
+            <div class="pf pf--hero" data-parallax data-reveal data-reveal-delay="2">
               <img
                 src="/assets/images/unniebox/main-page.webp"
                 alt="UnnieBox Korean beauty subscription landing page design"
@@ -1513,15 +1514,7 @@
     error states belong in the flow.
   </p>
 
-  <div class="pf pf--full" style="margin-top:24px" data-reveal data-reveal-delay="1">
-    <img
-      src="/assets/images/unniebox/IA.webp"
-      alt="UnnieBox information architecture site map"
-      loading="lazy"
-      decoding="async"
-    />
-    <span class="pf__tag">Information architecture: site map</span>
-  </div>
+  <div class="dg dg-ia" role="group" aria-label="UnnieBox information architecture: landing page sections, conversion flows and modal layer"><h3 class="dg-title">UNNIE BOX · Landing page</h3><p class="dg-sub">Site map and modal layer</p><ul class="dg-legend" aria-label="Legend"><li><span class="dg-swatch" style="background:var(--dg-ok);border-color:var(--dg-ok)"></span>Order</li><li><span class="dg-swatch" style="background:var(--dg-warn);border-color:var(--dg-warn)"></span>Lead capture</li><li><span class="dg-swatch" style="background:var(--dg-err);border-color:var(--dg-err)"></span>Phone / social</li><li><span class="dg-swatch" style="background:#aab0bb;border-color:#aab0bb"></span>Objection</li><li>Coloured square = opens a modal</li></ul><div class="dg-cols dg-cols--plain" style="--cols:4;grid-template-columns:1fr 1.5fr 1.1fr 1fr"><section class="dg-col"><h4 class="dg-col__title">Header &amp; nav</h4><ul class="dg-list"><li>Banner ad · seasonal set</li><li>Menu</li><li>Ulzzang Box comparison · page</li><li>Loss effect of buying · page</li><li>Login + back to top</li><li>Contact: email</li><li>Social: phone / chat / WhatsApp</li></ul></section><section class="dg-col"><h4 class="dg-col__title">Page sections</h4><ol class="dg-list"><li data-kind="order">Hero + CTA<span class="dg-dot" aria-hidden="true"></span></li><li>Team &amp; experts</li><li>Testing process · up to 5 months</li><li>Box composition · winner box</li><li>Value · up to 50% cheaper</li><li>Influencer proof · video</li><li>Results · 2 weeks → how to use</li><li data-kind="lead">Free guide · lead magnet<span class="dg-dot" aria-hidden="true"></span></li><li data-kind="phone">Reviews · Instagram proof<span class="dg-dot" aria-hidden="true"></span></li><li>FAQ · objections</li><li data-kind="order">Order CTA · limited edition<span class="dg-dot" aria-hidden="true"></span></li></ol></section><section class="dg-col"><h4 class="dg-col__title">Conversion & sub-pages</h4><p class="dg-col__hint">Order flow</p><ol class="dg-list"><li>Select box · winter / limited</li><li>Cart · 1 piece</li><li>Checkout</li><li>Payment</li><li>Order confirmation</li></ol><p class="dg-col__hint" style="margin-top:14px">Lead magnet</p><ul class="dg-list"><li>WhatsApp / Email + guide sent</li><li>Contact: WhatsApp / Email / social</li></ul><p class="dg-col__hint" style="margin-top:14px">Sub-page</p><ul class="dg-list"><li>Effect of buying page</li></ul></section><section class="dg-col"><h4 class="dg-col__title">Footer</h4><ul class="dg-list"><li data-kind="order">Order Unnie Box CTA<span class="dg-dot" aria-hidden="true"></span></li><li>Subscribe · Instagram</li><li>Contact · email / WhatsApp hours</li><li data-kind="obj">Payment help · can’t pay for the box?<span class="dg-dot" aria-hidden="true"></span></li></ul></section></div><div class="dg-divider"><b>Modal / overlay layer</b></div><p class="dg-note">Modals open from several places in the page, so they sit in their own layer rather than under one branch.</p><div class="dg-modals"><article class="dg-modal" data-kind="order"><div class="dg-modal__head"><span class="dg-modal__name">Order Form</span><span class="dg-modal__tag">Order</span></div><dl><div><dt>Purpose</dt><dd>Place an order</dd></div><div><dt>Opens from</dt><dd>Hero CTA · Order CTA · Footer CTA</dd></div><div><dt>Fields</dt><dd>name, email address</dd></div><div><dt>Outcome</dt><dd>Proceed to payment → confirmation</dd></div></dl></article><article class="dg-modal" data-kind="lead"><div class="dg-modal__head"><span class="dg-modal__name">Daily Care Tip</span><span class="dg-modal__tag">Lead</span></div><dl><div><dt>Purpose</dt><dd>Skincare guide, phone capture</dd></div><div><dt>Opens from</dt><dd>Section 8 · Free guide / care section</dd></div><div><dt>Fields</dt><dd>name, phone</dd></div><div><dt>Outcome</dt><dd>Guide via WhatsApp → lead captured</dd></div></dl></article><article class="dg-modal" data-kind="lead"><div class="dg-modal__head"><span class="dg-modal__name">Instagram Follow</span><span class="dg-modal__tag">Lead</span></div><dl><div><dt>Purpose</dt><dd>“One more step”, phone capture</dd></div><div><dt>Opens from</dt><dd>After the Daily Care Tip modal</dd></div><div><dt>Fields</dt><dd>phone</dd></div><div><dt>Outcome</dt><dd>Guide sent → lead captured</dd></div></dl></article><article class="dg-modal" data-kind="phone"><div class="dg-modal__head"><span class="dg-modal__name">Instagram Unlock</span><span class="dg-modal__tag">Phone</span></div><dl><div><dt>Purpose</dt><dd>Follow → create your own beauty box</dd></div><div><dt>Opens from</dt><dd>Section 9 · Reviews / more options</dd></div><div><dt>Outcome</dt><dd>Opens Instagram → social growth</dd></div></dl></article><article class="dg-modal" data-kind="obj"><div class="dg-modal__head"><span class="dg-modal__name">Payment Help</span><span class="dg-modal__tag">Social / objection</span></div><dl><div><dt>Purpose</dt><dd>“Can’t pay for the box?”</dd></div><div><dt>Opens from</dt><dd>Footer · payment help link</dd></div><div><dt>Outcome</dt><dd>Payment steps / instructions → back to order</dd></div></dl></article></div></div>
 
   <div class="uxflow-caption" style="margin-top:16px">
     <div class="uxflow-cap-item"><span class="uxflow-dot"></span>Top-level sections: Hero / Products / Trust / Reviews / Order</div>
@@ -1587,14 +1580,7 @@
                 id="tab-userflow"
                 style="margin-top: 16px"
               >
-                <div class="pf pf--full" data-reveal data-reveal-delay="1">
-                  <img
-                    src="/assets/images/unniebox/userfllow.png"
-                    alt="UnnieBox User Flow 3 paths"
-                    loading="lazy"
-                    decoding="async"
-                  />
-              </div>
+                <div class="dg dg-flowbox" role="group" aria-label="UnnieBox user flow: from first visit to order or lead capture"><h3 class="dg-title">UNNIE BOX · Landing page journey</h3><p class="dg-sub">Three outcomes: order placed, lead captured, or leave</p><ul class="dg-legend" aria-label="Legend"><li><span class="dg-swatch dg-swatch--entry"></span>Entry / order placed</li><li><span class="dg-swatch"></span>Step</li><li><span class="dg-swatch dg-swatch--decision"></span>Decision</li><li><span class="dg-swatch dg-swatch--error"></span>Leave</li><li><span class="dg-swatch dg-swatch--end"></span>Lead captured</li></ul><div class="dg-flow"><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">1</span><span>Arrive<small>first visit</small></span></div><ol class="dg-steps"><li class="dg-step dg-step--entry"><span>Start · traffic</span><small>Instagram, TikTok, influencer, referral</small></li><li class="dg-step"><span>Landing</span><small>hero + main CTA</small></li><li class="dg-step dg-step--decision"><span class="dg-q">Interested?</span><ul class="dg-branches"><li class="n"><b>No</b> → leave</li><li class="y"><b>Yes</b> → scroll</li></ul></li><li class="dg-step"><span>Explore trust sections</span><small>team, testing, value, proof, results, reviews</small></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">2</span><span>Decide<small>before ordering</small></span></div><ol class="dg-steps"><li class="dg-step dg-step--decision"><span class="dg-q">Ready to order?</span><ul class="dg-branches"><li class="y"><b>Ready</b> → go to order (path 3)</li><li class=""><b>Doubts</b> → FAQ: payment? sensitive skin? next season?</li><li class="n"><b>Not ready</b> → free guide</li></ul></li><li class="dg-step"><span>FAQ</span><small>once decided, back to order</small></li><li class="dg-step"><span>Free guide</span><small>WhatsApp or email capture</small></li><li class="dg-step dg-step--end"><span>Lead captured</span><small>nurture sequence</small></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">3</span><span>Order<small>path to purchase</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Order UnnieBox</span></li><li class="dg-step"><span>Select box</span><small>winter / limited</small></li><li class="dg-step"><span>Cart</span><small>1 piece</small></li><li class="dg-step"><span>Checkout</span></li><li class="dg-step"><span>Payment</span></li><li class="dg-step dg-step--end"><span>Order placed</span></li></ol></div></div><p class="dg-also">Alternative route: contact via WhatsApp → consultant → order.</p></div></div>
             </section>
 
             <!-- COLORS -->
@@ -1938,5 +1924,6 @@
     <script src="/assets/js/unniebox.js"></script>
     <script src="/assets/js/projectframes.js" defer></script>
 
+  <script src="/assets/js/motion.js" defer></script>
 </body>
 </html>
