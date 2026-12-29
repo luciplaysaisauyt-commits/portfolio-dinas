@@ -13,17 +13,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }, { passive: true });
   }
 
-  /* ── Subnav active highlight ── */
-  const subnavLinks = document.querySelectorAll('.case-subnav-link, .case-subnav-pill a');
-  const secObs = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (!e.isIntersecting) return;
-      const id = e.target.id;
-      subnavLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + id));
-    });
-  }, { threshold: 0.22 });
-  document.querySelectorAll('.case-section[id]').forEach(s => secObs.observe(s));
-
   /* ── Lightbox ── */
   const modal    = document.getElementById('imgModal');
   const modalImg = document.getElementById('imgModalSrc');

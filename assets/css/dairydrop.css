@@ -189,7 +189,7 @@ h1, h2, h3, h4 {
 
 .case-eyebrow {
   font-family: var(--font-mono);
-  font-size: 11px; letter-spacing: 0.01em;
+  font-size: 12px; letter-spacing: 0.01em;
   color: rgba(140,228,237,0.85); margin-bottom: 16px;
 }
 
@@ -241,7 +241,7 @@ h1, h2, h3, h4 {
 
 .meta-k {
   font-family: var(--font-mono);
-  font-size: 11px; letter-spacing: 0.01em;
+  font-size: 12px; letter-spacing: 0.01em;
   color: rgba(140,228,237,0.85);
 }
 
@@ -255,7 +255,7 @@ h1, h2, h3, h4 {
   padding: 4px 10px; border-radius: 999px;
   border: 1px solid rgba(255,255,255,.14);
   background: rgba(255,255,255,.05);
-  font-size: 11px; letter-spacing: 0.01em;
+  font-size: 12px; letter-spacing: 0.01em;
   white-space: nowrap; color: rgba(255,255,255,.9);
 }
 
@@ -328,7 +328,7 @@ h1, h2, h3, h4 {
 }
 .pstep:hover { transform: translateY(-4px); border-color: var(--ac-bdr-h); }
 
-.pnum  { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.01em; color: rgba(140,228,237,.70); margin-bottom: 8px; }
+.pnum  { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.01em; color: rgba(140,228,237,.70); margin-bottom: 8px; }
 .ptitle { font-family: var(--font-serif); font-size: 15px; color: var(--white); margin-bottom: 6px; }
 .pdesc  { color: var(--text-muted); font-size: 14px; line-height: 1.58; }
 
@@ -343,7 +343,7 @@ h1, h2, h3, h4 {
 .case-hmw__k {
   display: inline-block;
   font-family: var(--font-mono);
-  font-size: 11px; letter-spacing: 0.01em;
+  font-size: 12px; letter-spacing: 0.01em;
   color: var(--ac); margin-bottom: 10px;
 }
 .case-hmw__q {
@@ -368,7 +368,7 @@ h1, h2, h3, h4 {
   counter-increment: cl;
   content: counter(cl, decimal-leading-zero);
   top: 0; left: 0; width: auto; height: auto; border-radius: 0; background: none;
-  font-family: var(--font-mono); font-size: 10px; letter-spacing: .1em; color: var(--ac);
+  font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--ac);
 }
 
 /* ── Problem & Role: white panels for readability on the dark page ── */
@@ -429,8 +429,8 @@ h1, h2, h3, h4 {
 
 .sw { border-radius: 16px; border: 1px solid rgba(140,228,237,.16); overflow: hidden; background: rgba(18,58,64,.08); }
 .sw::before { content: ''; display: block; height: 52px; background: var(--c); }
-.sw span    { display: block; padding: 8px 10px 0; font-size: 11px; color: rgba(255,255,255,.60); }
-.sw b       { display: block; padding: 3px 10px 10px; font-size: 11px; letter-spacing: .06em; color: rgba(255,255,255,.88); }
+.sw span    { display: block; padding: 8px 10px 0; font-size: 12px; color: rgba(255,255,255,.60); }
+.sw b       { display: block; padding: 3px 10px 10px; font-size: 12px; letter-spacing: .06em; color: rgba(255,255,255,.88); }
 
 /* ── TYPE CARDS ── */
 .case-type-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px; }
@@ -440,7 +440,7 @@ h1, h2, h3, h4 {
   border: 1px solid var(--ac-bdr);
   border-radius: 18px; padding: 18px;
 }
-.type-k { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.01em; color: rgba(140,228,237,.85); }
+.type-k { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.01em; color: rgba(140,228,237,.85); }
 .type-s { font-family: var(--font-serif); font-size: 15px; color: var(--white); margin-top: 7px; }
 .type-ex { font-size: 26px; margin-top: 10px; color: rgba(255,255,255,.88); }
 
@@ -536,7 +536,7 @@ h1, h2, h3, h4 {
 .case-footer__logo    { width: 38px; height: 38px; object-fit: contain; margin-bottom: 12px; filter: brightness(0) invert(1); }
 .case-footer__tagline { font-size: 13px; color: rgba(255,255,255,.40); line-height: 1.7; max-width: 240px; }
 
-.case-footer__title { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.01em; color: rgba(140,228,237,0.75); margin-bottom: 18px; }
+.case-footer__title { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.01em; color: rgba(140,228,237,0.75); margin-bottom: 18px; }
 
 .case-footer__nav   { display: flex; flex-direction: column; gap: 11px; }
 .case-footer__nav a { font-size: 14px; color: rgba(255,255,255,.50); transition: color .2s, transform .2s; display: inline-block; }
@@ -561,7 +561,7 @@ h1, h2, h3, h4 {
   background: rgba(34,184,201,.18);
   border: 1px solid rgba(140,228,237,.22);
   border-radius: 8px; color: #fff;
-  font-family: var(--font-sans); font-size: 11px;
+  font-family: var(--font-sans); font-size: 12px;
   font-weight: 600; letter-spacing: 0.01em;
   cursor: pointer; white-space: nowrap; transition: background .2s;
 }

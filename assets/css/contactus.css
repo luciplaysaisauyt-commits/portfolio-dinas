@@ -70,7 +70,7 @@
     /* Corner marks */
     .corner-mark {
       position: absolute; pointer-events: none;
-      font-family: var(--font-mono); font-size: 11px;
+      font-family: var(--font-mono); font-size: 12px;
       letter-spacing: 0.01em;
       color: rgba(200,169,110,0.18);
     }
@@ -96,7 +96,7 @@
     }
     .contact-hero__eyebrow {
       font-family: var(--font-mono);
-      font-size: 11px; letter-spacing: 0.01em;
+      font-size: 12px; letter-spacing: 0.01em;
       color: var(--accent); margin-bottom: 20px;
       opacity: 0; animation: fadeUp 0.8s var(--ease) 0.1s forwards;
     }
@@ -126,7 +126,7 @@
     .contact-hero__scroll {
       display: inline-flex; align-items: center; gap: 12px;
       font-family: var(--font-mono);
-      font-size: 11px; letter-spacing: 0.01em;
+      font-size: 12px; letter-spacing: 0.01em;
       color: rgba(255,255,255,0.50);
       transition: color 0.2s, gap 0.2s; cursor: pointer;
       opacity: 0; animation: fadeUp 0.8s var(--ease) 0.55s forwards;
@@ -167,7 +167,7 @@
     }
     .contact-left__label {
       font-family: var(--font-mono);
-      font-size: 11px; letter-spacing: 0.01em;
+      font-size: 12px; letter-spacing: 0.01em;
       color: var(--accent); margin-bottom: 14px; display: block;
     }
     .contact-left__title {
@@ -201,7 +201,7 @@
     }
     .contact-link dt {
       font-family: var(--font-mono);
-      font-size: 11px; color: var(--text-dim);
+      font-size: 12px; color: var(--text-dim);
     }
     .contact-link dd {
       margin: 0; font-size: 14px; color: rgba(255,255,255,0.92);
@@ -230,7 +230,7 @@
     .form-header { margin-bottom: 28px; }
     .form-header__eyebrow {
       font-family: var(--font-mono);
-      font-size: 11px; letter-spacing: 0.01em;
+      font-size: 12px; letter-spacing: 0.01em;
       color: var(--accent); margin-bottom: 10px; display: block;
     }
     .form-header__title {
@@ -249,7 +249,7 @@
 
     label {
       font-family: var(--font-mono);
-      font-size: 11px; letter-spacing: 0.01em;
+      font-size: 12px; letter-spacing: 0.01em;
       color: var(--text-dim);
       transition: color 0.2s;
     }
@@ -284,7 +284,7 @@
     .subject-chips__label {
       width: 100%;
       font-family: var(--font-mono);
-      font-size: 11px; letter-spacing: 0.01em;
+      font-size: 12px; letter-spacing: 0.01em;
       color: var(--text-dim); margin-bottom: 4px;
     }
     .chip-btn {
@@ -408,7 +408,7 @@
     }
     .site-footer__col-title {
       font-family: var(--font-mono);
-      font-size: 11px; letter-spacing: 0.01em;
+      font-size: 12px; letter-spacing: 0.01em;
       color: rgba(255,255,255,0.50); margin-bottom: 20px;
     }
     .site-footer__nav { display: flex; flex-direction: column; gap: 12px; }
@@ -439,7 +439,7 @@
       padding-top: 24px; border-top: 1px solid var(--border);
       display: flex; justify-content: space-between; align-items: center;
       font-family: var(--font-mono);
-      font-size: 11px; letter-spacing: 0.01em;
+      font-size: 12px; letter-spacing: 0.01em;
       color: var(--text-dim);
     }
     @media (max-width: 900px) {

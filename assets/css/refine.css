@@ -425,3 +425,42 @@ body:has(#pillNav) { padding-top: 64px; }
   .law-map i b, .theme-omerta .law-map i b { width: 16px; height: 16px; font-size: 10px; left: -6px; top: -15px; }
 }
 @media (prefers-reduced-motion: reduce) { .law-map path { transition: none; } }
+
+/* Readable small labels and buttons (4.5:1 or more), tap areas 32 px+ on phones */
+[class*="theme-"] :is(.learn-n, .nb-learn-n, .type-k, .nb-type-k, .nb-ds-block-title, .pnum, .nb-pnum, .rp-persona__group-title, .rp-decision-card span + span) { color: var(--accent) !important; }
+.theme-dairy #problem .pnum { color: #0b5a66 !important; }   /* white cards */
+.theme-clm .btn-case.primary:not(.cta-banner *) { background: #d92626; border-color: #d92626; }
+.theme-clm .btn-case.primary:not(.cta-banner *):hover { background: #c42020; }
+.nb-body .btn-case.nb-btn-primary, .nb-body .btn-case.nb-btn-primary:hover { color: #160a05; }
+.theme-dairy .case-hero .btn-case.primary { background: #8ce4ed; border-color: #8ce4ed; color: #06222a; }
+.theme-dairy .case-hero .btn-case.primary:hover { background: #a9ecf3; color: #06222a; }
+.dg-ia .dg-cols > .dg-col:nth-child(2) { --c: #4c7721; }
+.dg-ia .dg-cols > .dg-col:nth-child(4) { --c: #b93f28; }
+.dg-ia .dg-cols > .dg-col:nth-child(5) { --c: #925b0c; }
+@media (max-width: 767px) {
+  .site-footer__nav, .site-footer__nav--cases { gap: 2px 20px; }
+  .site-footer__nav a { padding: 8px 0; }
+  .chip-btn { min-height: 40px; }
+  .more-link { padding: 10px 0; }
+}
+
+/* Home cards: the text never lies on the artwork */
+.bcard .sgc-card-stage { bottom: 96px; }
+.bc-kinetic { background: #082342; }
+.bc-kinetic :is(.bcard__bg, .bcard__scrim) { display: none; }
+.bcard__scrim { background: linear-gradient(to top, rgba(8,8,8,0.97) 0%, rgba(8,8,8,0.92) 34%, rgba(8,8,8,0.55) 54%, transparent 78%); }
+.bcard--video .bcard__scrim { background: linear-gradient(to top, rgba(8,8,8,0.94) 0%, rgba(8,8,8,0.7) 26%, transparent 60%); }
+@media (max-width: 620px) {
+  .bcard:is(.bc-kinetic, .bc-weeknd, .bc-loop) { aspect-ratio: auto !important; min-height: 0 !important; background: #141414; }
+  .bcard:is(.bc-kinetic, .bc-weeknd, .bc-loop) :is(.bcard__bg, .bcard__scrim) { display: none; }
+  .bcard:is(.bc-kinetic, .bc-weeknd, .bc-loop) .bcard__content { position: relative !important; inset: auto !important; }
+  .bcard.bcard--video:is(.bc-weeknd, .bc-loop) .bcard__media { position: relative !important; display: block; height: auto !important; aspect-ratio: 16 / 10; }
+  .bcard.bc-loop .bcard__media { aspect-ratio: 16 / 9; }
+  .bcard.bc-kinetic .sgc-card-stage { position: relative; inset: auto; aspect-ratio: 16 / 13; padding: 16px 0; box-sizing: border-box; }
+}
+
+/* The window scrolls, not <body>: with overflow-x hidden the body was its own scroller, so the section tabs never saw the scroll */
+html { overflow-x: visible; }   /* lets the body lock (open lightbox) reach the window */
+body { overflow-x: clip; height: auto; min-height: 100%; }
+.theme-mschf .card-num { color: rgba(255, 215, 0, 0.6); }
+:where(img[height]) { height: auto; }   /* width and height in HTML only reserve the space, so section links land in the right place */
