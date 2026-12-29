@@ -90,7 +90,7 @@ a { text-decoration: none; color: inherit; }
   grid-template-columns: 1.25fr 0.8fr 0.8fr 1.85fr;
   grid-template-rows: 360px 180px 200px 320px 360px;
   grid-template-areas:
-    "c1  c2  c2  c3"
+    "c2  c2  c2  c3"
     "c4  c5  c6  c3"
     "c7  c7  c7  c8"
     "c12 c12 c13 c13"
@@ -98,7 +98,6 @@ a { text-decoration: none; color: inherit; }
   gap: var(--gap);
 }
 
-.bc-intro   { grid-area: c1; }
 .bc-omerta  { grid-area: c2; }  /* live product — prominent top-wide slot */
 .bc-clm     { grid-area: c3; }  /* real client project — hero slot (top-right, largest) */
 .bc-kinetic { grid-area: c7; }
@@ -747,9 +746,8 @@ a { text-decoration: none; color: inherit; }
 
   .intro__bio { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
 
-  .bc-intro   { order: 1; }
-  .bc-clm     { order: 2; }  /* real client — first */
-  .bc-omerta  { order: 3; }  /* live product — second */
+  .bc-clm     { order: 2; }
+  .bc-omerta  { order: 1; }
   .bc-dairy   { order: 4; }
   .bc-unnie   { order: 5; }
   .bc-nova    { order: 6; }

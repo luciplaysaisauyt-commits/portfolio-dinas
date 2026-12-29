@@ -14,13 +14,13 @@
   <link rel="stylesheet" href="/assets/css/novabank.css?v=2">
   <link rel="stylesheet" href="/assets/css/project-frames.css?v=2">
 
-  <meta name="description" content="Nova Bank: a concept mobile banking app. Research, wireframes, user flows, A/B testing, a design system and high-fidelity screens.">
+  <meta name="description" content="Nova Bank: a concept mobile banking app. Research, wireframes, user flows, layout comparison, a design system and high-fidelity screens.">
   <meta name="theme-color" content="#0e0e0e">
   <link rel="canonical" href="https://portfolio-dinas.vercel.app/portfolio/novabank.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Dinmukhammed Aisauyt">
   <meta property="og:title" content="Nova Bank · Case study by Dinmukhammed Aisauyt">
-  <meta property="og:description" content="Nova Bank: a concept mobile banking app. Research, wireframes, user flows, A/B testing, a design system and high-fidelity screens.">
+  <meta property="og:description" content="Nova Bank: a concept mobile banking app. Research, wireframes, user flows, layout comparison, a design system and high-fidelity screens.">
   <meta property="og:url" content="https://portfolio-dinas.vercel.app/portfolio/novabank.html">
   <meta property="og:image" content="https://portfolio-dinas.vercel.app/assets/images/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -38,10 +38,10 @@
 
   <!-- NAV -->
   <header class="nav nb-nav" id="topnav">
-    <div class="logo"><a href="../index.html"><img src="/assets/images/DIN.png" alt="DIN" class="logo-img"></a></div>
+    <div class="logo"><a class="din-link" href="/index.html" aria-label="DIN, go to the home page"><svg class="pill-nav__logo-img logo-draw" viewBox="0 0 352.64 353.31" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path class="logo-path" d="M45.65,18.5s134.84-.16,134.85,161.84c0,153.77-145.96,161.58-160.78,161.98-.56.02-.93-.57-.69-1.08,40.62-86.89,40.78-173.74.33-260.55-.3-.63.34-1.3.98-1.02,100.83,43.7,207.18,127.94,319.9,260,.53.62,1.79-.04,1.3-.7-79.53-105.27-84.04-212.57.97-320.64"/><circle class="logo-dot" cx="18.5" cy="18.5" r="18"/><circle class="pen" r="13"/></svg><span class="din-link__tip" aria-hidden="true">Home</span></a></div>
     <button class="burger" id="burger" aria-label="Menu" type="button"><span></span><span></span><span></span></button>
     <nav class="menu">
-      <a href="../index.html">Home</a>
+      <a href="../index.html" class="active" aria-current="true">Home</a>
       <a href="../about.html">About</a>
       <a href="../contactus.html">Contact</a>
     </nav>
@@ -63,7 +63,7 @@
           <a href="#ia"          class="case-subnav-link">IA</a>
           <a href="#wireframes"  class="case-subnav-link">Wireframes</a>
           <a href="#userflow"    class="case-subnav-link">User Flow</a>
-          <a href="#abtesting"   class="case-subnav-link">A/B testing</a>
+          <a href="#layouts"     class="case-subnav-link">Layouts</a>
           <a href="#designsys"   class="case-subnav-link">Design System</a>
           <a href="#screens"     class="case-subnav-link">Screens</a>
           <a href="#prototype"   class="case-subnav-link">Prototype</a>
@@ -94,7 +94,7 @@
             </h1>
 
             <p class="case-sub nb-sub">
-             A concept mobile banking app built to make balances, transfers, and cards easy to read at a glance. The case study covers research, wireframes, user flows, A/B testing, a design system, and high-fidelity mobile screens.
+             A concept mobile banking app built to make balances, transfers, and cards easy to read at a glance. The case study covers research, wireframes, user flows, layout comparison, a design system, and high-fidelity mobile screens.
             </p>
 
             <div class="case-actions">
@@ -106,7 +106,7 @@
               <div><dt>Role</dt><dd>UI/UX designer</dd></div>
               <div><dt>Type</dt><dd>Concept mobile app</dd></div>
               <div><dt>Tools</dt><dd>Figma, Adobe Illustrator</dd></div>
-              <div><dt>Deliverables</dt><dd>Mobile screens, design system, components, A/B testing</dd></div>
+              <div><dt>Deliverables</dt><dd>Mobile screens, design system, components, prototype</dd></div>
             </dl>
           </div>
 
@@ -330,7 +330,7 @@ UI system built from scratch</div>
                     <td class="nb-yes" data-label="Revolut"><span class="nb-icon nb-icon-yes" aria-label="Yes"><svg viewBox="0 0 24 24"><path class="nb-icon-path" d="M4 12.5L9.5 18L20 6"/></svg></span></td>
                     <td class="nb-yes" data-label="Monzo"><span class="nb-icon nb-icon-yes" aria-label="Yes"><svg viewBox="0 0 24 24"><path class="nb-icon-path" d="M4 12.5L9.5 18L20 6"/></svg></span></td>
                     <td class="nb-yes" data-label="Chime"><span class="nb-icon nb-icon-yes" aria-label="Yes"><svg viewBox="0 0 24 24"><path class="nb-icon-path" d="M4 12.5L9.5 18L20 6"/></svg></span></td>
-                    <td class="nb-yes" data-label="Nova Bank"><span class="nb-icon nb-icon-yes" aria-label="Yes"><svg viewBox="0 0 24 24"><path class="nb-icon-path" d="M4 12.5L9.5 18L20 6"/></svg></span></td>
+                    <td class="nb-no" data-label="Nova Bank"><span class="nb-icon nb-icon-no" aria-label="No"><svg viewBox="0 0 24 24"><path class="nb-icon-path" d="M5 5L19 19"/><path class="nb-icon-path" d="M19 5L5 19"/></svg></span></td>
                   </tr>
                   <tr>
                     <td data-label="Feature">Distinctive, non-generic visual identity</td>
@@ -425,8 +425,8 @@ UI system built from scratch</div>
               </div>
               <div class="nb-pstep" data-reveal data-reveal-delay="3">
                 <div class="nb-pnum">03</div>
-                <div class="nb-ptitle">Wireframe, User Flow & A/B Testing</div>
-                <div class="nb-pdesc">Mid-fi layouts, complete interaction flows, and a structured A/B comparison of key screens, from onboarding to money transfer.</div>
+                <div class="nb-ptitle">Wireframe, User Flow &amp; Layouts</div>
+                <div class="nb-pdesc">Mid-fi layouts, complete interaction flows, and a side-by-side comparison of two home screen layouts.</div>
               </div>
               <div class="nb-pstep" data-reveal data-reveal-delay="4">
                 <div class="nb-pnum">04</div>
@@ -457,34 +457,33 @@ UI system built from scratch</div>
   <div class="dg dg-ia" role="group" aria-label="Nova Bank information architecture: app structure and screens"><div class="dg-trunk"><span class="dg-node dg-node--start">Nova Bank app<small>App start → Splash screen → Home dashboard</small></span></div><div class="dg-cols" style="--cols:5"><section class="dg-col"><h4 class="dg-col__title">Onboarding &amp; auth</h4><ol class="dg-list"><li>Welcome / get started</li><li>Create account · email or phone</li><li>Verify identity · OTP code</li><li>Create &amp; confirm PIN</li><li>Verify ID · KYC document</li><li>Tell us about yourself</li><li>Verification<span class="dg-small">in progress / failed / verified</span></li><li>Login · Face ID, PIN or password</li></ol></section><section class="dg-col"><h4 class="dg-col__title">Home</h4><ul class="dg-list"><li>Balance</li><li>My cards preview</li><li>Recent transactions</li><li class="is-key">Transfer flow<ul><li>Transfer form · account, receiver, amount, purpose</li><li>PIN confirmation</li><li>Processing → Successful or Failed</li><li>Incorrect PIN</li></ul></li></ul></section><section class="dg-col"><h4 class="dg-col__title">Cards</h4><ul class="dg-list"><li>Card list</li><li class="is-key">Card detail<ul><li>Show full card number / CVV</li></ul></li><li class="is-key">Card settings<ul><li>Change PIN</li><li>Remove card</li></ul></li><li class="is-key">Card transactions<ul><li>Transaction list</li><li>View statement</li></ul></li><li>Suspicious activity<span class="dg-small">→ warning popup</span></li></ul></section><section class="dg-col"><h4 class="dg-col__title">Transactions</h4><ul class="dg-list"><li>Full history list</li><li>All</li><li>Income</li><li>Expense</li></ul></section><section class="dg-col"><h4 class="dg-col__title">Profile</h4><ul class="dg-list"><li>Edit avatar</li><li>Edit fields · name, email, phone, password</li><li>Save changes<span class="dg-small">→ profile updated</span></li></ul></section></div></div>
 
   <div class="nb-tab-caption" style="margin-top:16px">
-    <div class="nb-cap-item"><span class="nb-cap-dot"></span>Top-level navigation: Home / Transfer / Cards / Transactions / Profile</div>
-    <div class="nb-cap-item"><span class="nb-cap-dot"></span>Auth entry points and PIN confirmation nested under Transfer</div>
+    <div class="nb-cap-item"><span class="nb-cap-dot"></span>Bottom navigation: Home / Cards / Transactions / Profile</div>
+    <div class="nb-cap-item"><span class="nb-cap-dot"></span>PIN confirmation nested under Transfer</div>
     <div class="nb-cap-item"><span class="nb-cap-dot"></span>Card detail sub-screens: Settings, Change PIN, Remove Card, Statement</div>
     <div class="nb-cap-item"><span class="nb-cap-dot"></span>Success / error states mapped for every core flow</div>
   </div>
 </section>
 
-          <!-- anchor for subnav (A/B testing scrolls here, right above the tabs) -->
-          <div id="abtesting" style="margin-top:-52px;padding-top:52px;pointer-events:none"></div>
+          <!-- anchor for subnav (Layouts scrolls here, right above the tabs) -->
+          <div id="layouts" style="margin-top:-52px;padding-top:52px;pointer-events:none"></div>
 
-          <!-- ── WIREFRAME & USER FLOW & A/B TESTING (TABBED) ── -->
+          <!-- ── WIREFRAME, USER FLOW, LAYOUTS (TABBED) ── -->
           <section class="case-section nb-section" id="wireframes" data-reveal>
             <div class="nb-eyebrow">Research &amp; planning</div>
-            <h2 class="case-h2 nb-h2">Wireframe, User Flow &amp; A/B Testing</h2>
+            <h2 class="case-h2 nb-h2">Wireframe, User Flow &amp; Layouts</h2>
             <p class="case-p nb-p">
               Before styling anything, I mapped the screen structure and interaction paths.
               The wireframes set layout and hierarchy, and the user flow covers all 4 core paths
               (onboarding, transfer, transactions, and card management) so edge cases were designed up front.
-              I then ran a concept-level A/B comparison of the dashboard and transfer confirmation screens:
-              two layout and copy variants, judged against clarity and friction heuristics. There was no live
-              traffic, since this is a concept project. The comparison helped me choose a direction before finalizing the UI.
+              I also put two home screen layouts side by side and compared them on two questions: is the balance clear at once,
+              and is anything hidden or cut off? This was my own design review, not a test with users.
             </p>
 
             <!-- TABS -->
             <div class="nb-tabs" style="margin-top:24px">
               <button class="nb-tab active" data-nbtab="wireframe">Wireframe</button>
               <button class="nb-tab" data-nbtab="userflow">User Flow</button>
-              <button class="nb-tab" data-nbtab="abtesting">A/B Testing</button>
+              <button class="nb-tab" data-nbtab="layouts">Layouts</button>
             </div>
 
             <!-- PANEL: WIREFRAME -->
@@ -504,7 +503,7 @@ UI system built from scratch</div>
 
             <!-- PANEL: USER FLOW -->
             <div class="nb-tab-panel nb-tab-panel--hidden" id="nbtab-userflow" style="margin-top:16px">
-              <div class="dg dg-flowbox" role="group" aria-label="Nova Bank user flow: five paths from opening the app to checking transactions"><ul class="dg-legend" aria-label="Legend"><li><span class="dg-swatch dg-swatch--entry"></span>Entry</li><li><span class="dg-swatch"></span>Screen / step</li><li><span class="dg-swatch dg-swatch--decision"></span>Decision</li><li><span class="dg-swatch dg-swatch--error"></span>Error state</li><li><span class="dg-swatch dg-swatch--end"></span>End</li></ul><div class="dg-flow"><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">1</span><span>Open the app<small>every session starts here</small></span></div><ol class="dg-steps"><li class="dg-step dg-step--entry"><span>App launch</span><small>push, referral link or returning user</small></li><li class="dg-step"><span>Splash screen</span></li><li class="dg-step dg-step--decision"><span class="dg-q">Have an account?</span><ul class="dg-branches"><li class="n"><b>No</b> → join (path 2)</li><li class="y"><b>Yes</b> → log in with Face ID or PIN</li></ul></li><li class="dg-step"><span>Home dashboard</span></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">2</span><span>Join<small>new users</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Create account</span><small>email or phone, then OTP code</small></li><li class="dg-step"><span>Create &amp; confirm PIN</span></li><li class="dg-step"><span>Verify ID</span><small>KYC document</small></li><li class="dg-step"><span>Tell us about yourself</span></li><li class="dg-step dg-step--decision"><span class="dg-q">Verified?</span><ul class="dg-branches"><li class="y"><b>Yes</b> → card issued, go to Home</li><li class="n"><b>No</b> → verification failed: retry or contact support</li></ul></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">3</span><span>Send money<small>from Home → Transfer</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Transfer form</span><small>account, receiver, amount, purpose</small></li><li class="dg-step dg-step--decision"><span class="dg-q">PIN correct?</span><ul class="dg-branches"><li class="y"><b>Yes</b> → processing</li><li class="n"><b>No</b> → incorrect PIN, try again</li></ul></li><li class="dg-step"><span>Processing</span></li><li class="dg-step dg-step--decision"><span class="dg-q">Did it go through?</span><ul class="dg-branches"><li class="y"><b>Yes</b> → success screen</li><li class="n"><b>No</b> → failed screen with retry</li></ul></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">4</span><span>Manage cards<small>from the Cards tab</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Card list</span></li><li class="dg-step"><span>Card detail</span><small>show full number and CVV</small></li><li class="dg-step dg-step--decision"><span class="dg-q">What next?</span><ul class="dg-branches"><li class=""><b>Settings</b> → change PIN or remove card</li><li class=""><b>Transactions</b> → list and statement</li><li class="n"><b>Suspicious activity</b> → warning popup</li></ul></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">5</span><span>Check transactions<small>from the Transactions tab</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Transactions</span><small>full history</small></li><li class="dg-step"><span>Filter</span><small>All, Income or Expense</small></li><li class="dg-step"><span>Transaction detail</span></li><li class="dg-step dg-step--end"><span>Dispute or export</span></li></ol></div></div></div>
+              <div class="dg dg-flowbox" role="group" aria-label="Nova Bank user flow: five paths from opening the app to checking transactions"><ul class="dg-legend" aria-label="Legend"><li><span class="dg-swatch dg-swatch--entry"></span>Entry</li><li><span class="dg-swatch"></span>Screen / step</li><li><span class="dg-swatch dg-swatch--decision"></span>Decision</li><li><span class="dg-swatch dg-swatch--error"></span>Error state</li><li><span class="dg-swatch dg-swatch--end"></span>End</li></ul><div class="dg-flow"><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">1</span><span>Open the app<small>every session starts here</small></span></div><ol class="dg-steps"><li class="dg-step dg-step--entry"><span>App launch</span><small>push, referral link or returning user</small></li><li class="dg-step"><span>Splash screen</span></li><li class="dg-step dg-step--decision"><span class="dg-q">Have an account?</span><ul class="dg-branches"><li class="n"><b>No</b> → join (path 2)</li><li class="y"><b>Yes</b> → log in with Face ID or PIN</li></ul></li><li class="dg-step"><span>Home dashboard</span></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">2</span><span>Join<small>new users</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Create account</span><small>email or phone, then OTP code</small></li><li class="dg-step"><span>Create &amp; confirm PIN</span></li><li class="dg-step"><span>Verify ID</span><small>KYC document</small></li><li class="dg-step"><span>Tell us about yourself</span></li><li class="dg-step dg-step--decision"><span class="dg-q">Verified?</span><ul class="dg-branches"><li class="y"><b>Yes</b> → card issued, go to Home</li><li class="n"><b>No</b> → verification failed: retry or contact support</li></ul></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">3</span><span>Send money<small>from Home → Transfer</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Transfer form</span><small>account, receiver, amount, purpose</small></li><li class="dg-step dg-step--decision"><span class="dg-q">PIN correct?</span><ul class="dg-branches"><li class="y"><b>Yes</b> → processing</li><li class="n"><b>No</b> → incorrect PIN, try again</li></ul></li><li class="dg-step"><span>Processing</span></li><li class="dg-step dg-step--decision"><span class="dg-q">Did it go through?</span><ul class="dg-branches"><li class="y"><b>Yes</b> → success screen</li><li class="n"><b>No</b> → failed screen with retry</li></ul></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">4</span><span>Manage cards<small>from the Cards tab</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Card list</span></li><li class="dg-step"><span>Card detail</span><small>show full number and CVV</small></li><li class="dg-step dg-step--decision"><span class="dg-q">What next?</span><ul class="dg-branches"><li class=""><b>Settings</b> → change PIN or remove card</li><li class=""><b>Transactions</b> → list and statement</li><li class="n"><b>Suspicious activity</b> → warning popup</li></ul></li></ol></div><div class="dg-lane"><div class="dg-lane__label"><span class="dg-lane__n">5</span><span>Check transactions<small>from the Transactions tab</small></span></div><ol class="dg-steps"><li class="dg-step"><span>Transactions</span><small>full history</small></li><li class="dg-step dg-step--end"><span>Filter</span><small>All, Income or Expense</small></li></ol></div></div></div>
 
               
               
@@ -517,26 +516,26 @@ UI system built from scratch</div>
                 <div class="nb-flow-card" data-reveal data-reveal-delay="2">
                   <div class="nb-flow-num">02</div>
                   <div class="nb-flow-title">Send Money</div>
-                  <div class="nb-flow-desc">Choose recipient → enter amount → confirm → success. Three taps from start to finish.</div>
+                  <div class="nb-flow-desc">Transfer form → PIN → processing → success or failed. Each result has its own screen.</div>
                 </div>
                 <div class="nb-flow-card" data-reveal data-reveal-delay="3">
                   <div class="nb-flow-num">03</div>
-                  <div class="nb-flow-title">Transaction Detail</div>
-                  <div class="nb-flow-desc">Dashboard → tap transaction → detail view → dispute/export. Every detail screen has a next step.</div>
+                  <div class="nb-flow-title">Transactions</div>
+                  <div class="nb-flow-desc">Full history → filter by income or expense. An unusual payment opens a warning.</div>
                 </div>
                 <div class="nb-flow-card" data-reveal data-reveal-delay="4">
                   <div class="nb-flow-num">04</div>
                   <div class="nb-flow-title">Card Management</div>
-                  <div class="nb-flow-desc">View card → freeze/unfreeze → limits → virtual card. All card controls in one place.</div>
+                  <div class="nb-flow-desc">Card → settings → change PIN or remove card. Payments and statements are on the same screen.</div>
                 </div>
               </div>
             </div>
 
-            <!-- PANEL: A/B TESTING -->
-            <div class="nb-tab-panel nb-tab-panel--hidden" id="nbtab-abtesting" style="margin-top:16px">
-              <div class="pf nb-pf-full" data-reveal data-reveal-delay="1">
-                <img src="/assets/images/novabank/abtesting.webp" alt="Nova Bank A/B Testing" style="width:100%;display:block">
-                <span class="pf__tag nb-pf-tag">A/B testing: home page (concept-level)</span>
+            <!-- PANEL: LAYOUT COMPARISON -->
+            <div class="nb-tab-panel nb-tab-panel--hidden" id="nbtab-layouts" style="margin-top:16px">
+              <div class="layout-pair">
+                <figure><img src="/assets/images/novabank/home-layout-a.webp" alt="Home screen layout A: large balance, round action buttons, two full cards and two transactions" width="410" height="886" loading="lazy" decoding="async"><figcaption><strong>Layout A, chosen</strong>The balance is the largest thing on the screen. Both cards and the transactions are fully visible.</figcaption></figure>
+                <figure><img src="/assets/images/novabank/home-layout-b.webp" alt="Home screen layout B: balance card with trend and limit bar, cards in a side-scrolling row" width="408" height="886" loading="lazy" decoding="async"><figcaption><strong>Layout B</strong>It adds a spending trend, a limit bar and dates. But the second card is cut off, so it is easy to miss.</figcaption></figure>
               </div>
             </div>
 
@@ -875,8 +874,8 @@ UI system built from scratch</div>
               </div>
               <div class="nb-learn-card" data-reveal data-reveal-delay="5">
                 <div class="nb-learn-n">05</div>
-                <div class="nb-learn-t">Structured comparison beats assumptions</div>
-                <div class="nb-learn-p">Laying the card layout against the list layout, and single-step confirm against two-step review, forced me to justify each choice against clear usability criteria instead of instinct. On a live product the next step would be validating these with real traffic.</div>
+                <div class="nb-learn-t">Side by side is easier to judge</div>
+                <div class="nb-learn-p">Putting two home screens next to each other made me explain every choice instead of trusting my first idea. The next step is to show both to real people.</div>
               </div>
             </div>
 

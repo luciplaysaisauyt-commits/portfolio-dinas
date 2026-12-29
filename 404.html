@@ -13,14 +13,16 @@
     .nf h1 { font-size: clamp(40px, 8vw, 72px); }
     .nf p { color: var(--text-muted); }
     .nf nav { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 8px; }
-    .nf a { border-bottom: 1px solid var(--accent); padding-bottom: 2px; }
+    .nf nav a { border-bottom: 1px solid var(--accent); padding-bottom: 2px; }
   </style>
 </head>
 <body>
   <main class="nf" id="main">
+    <a class="din-link" href="/index.html" aria-label="DIN, go to the home page"><svg class="pill-nav__logo-img logo-draw" viewBox="0 0 352.64 353.31" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path class="logo-path" d="M45.65,18.5s134.84-.16,134.85,161.84c0,153.77-145.96,161.58-160.78,161.98-.56.02-.93-.57-.69-1.08,40.62-86.89,40.78-173.74.33-260.55-.3-.63.34-1.3.98-1.02,100.83,43.7,207.18,127.94,319.9,260,.53.62,1.79-.04,1.3-.7-79.53-105.27-84.04-212.57.97-320.64"/><circle class="logo-dot" cx="18.5" cy="18.5" r="18"/><circle class="pen" r="13"/></svg><span class="din-link__tip" aria-hidden="true">Home</span></a>
     <h1>Page not found</h1>
     <p>This link does not lead anywhere. The projects are on the home page.</p>
     <nav><a href="/index.html">Home</a><a href="/about.html">About</a><a href="/contactus.html">Contact</a></nav>
   </main>
+  <script src="/assets/js/motion.js?v=2" defer></script>
 </body>
 </html>

@@ -68,7 +68,7 @@
       link.classList.remove('active');
       var href=link.getAttribute('href')||'', lp=href.split('/').pop();
       if(!lp) return;
-      if(lp===page){link.classList.add('active');return;}
+      if(lp===page||(lp==='index.html'&&location.pathname.indexOf('/portfolio/')===0)){link.classList.add('active');return;}
       if((page===''||page==='index.html')&&(lp==='index.html'||href==='/'||href==='../'||href==='./')) link.classList.add('active');
     });
   }

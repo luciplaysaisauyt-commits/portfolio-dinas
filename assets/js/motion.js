@@ -1,6 +1,22 @@
 /* motion.js — small, dependency-free. Respects prefers-reduced-motion. */
 (function () {
   'use strict';
+
+  /* DIN logo: redraw on hover and click; on the home page a click goes to the top */
+  function redraw(link) {
+    var s = link.querySelector('.logo-draw');
+    s.replaceWith(s.cloneNode(true));   /* a fresh node restarts the CSS animation */
+  }
+  document.addEventListener('mouseover', function (e) {
+    var l = e.target.closest && e.target.closest('.din-link');
+    if (l && !l.contains(e.relatedTarget) && e.relatedTarget && e.relatedTarget.isConnected) redraw(l);
+  });
+  document.addEventListener('click', function (e) {
+    var l = e.target.closest && e.target.closest('.din-link');
+    if (!l || e.ctrlKey || e.metaKey || e.shiftKey || !/^\/(index\.html)?$/.test(location.pathname)) return;
+    e.preventDefault(); redraw(l); scrollTo(0, 0); document.body.scrollTo(0, 0);
+  });
+
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* Diagrams: number items so they stagger, then reveal when scrolled into view */

@@ -10,13 +10,13 @@
   <link rel="stylesheet" href="/assets/css/typography.css?v=2">
   <link rel="stylesheet" href="/assets/css/dairydrop.css?v=2">
   <link rel="stylesheet" href="/assets/css/project-frames.css?v=2">
-  <meta name="description" content="Dairy Drop: a subscription dairy delivery app. Research, personas, information architecture, A/B tests and 8 high-fidelity screens.">
+  <meta name="description" content="Dairy Drop: a subscription dairy delivery app. Research, personas, information architecture, layout tests and 8 high-fidelity screens.">
   <meta name="theme-color" content="#0e0e0e">
   <link rel="canonical" href="https://portfolio-dinas.vercel.app/portfolio/dairydrop.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Dinmukhammed Aisauyt">
   <meta property="og:title" content="Dairy Drop · Case study by Dinmukhammed Aisauyt">
-  <meta property="og:description" content="Dairy Drop: a subscription dairy delivery app. Research, personas, information architecture, A/B tests and 8 high-fidelity screens.">
+  <meta property="og:description" content="Dairy Drop: a subscription dairy delivery app. Research, personas, information architecture, layout tests and 8 high-fidelity screens.">
   <meta property="og:url" content="https://portfolio-dinas.vercel.app/portfolio/dairydrop.html">
   <meta property="og:image" content="https://portfolio-dinas.vercel.app/assets/images/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -33,10 +33,10 @@
 
   <!-- HEADER -->
   <header class="nav" id="topnav">
-    <div class="logo"><a href="../index.html"><img src="/assets/images/DIN.png" alt="DIN" class="logo-img"></a></div>
+    <div class="logo"><a class="din-link" href="/index.html" aria-label="DIN, go to the home page"><svg class="pill-nav__logo-img logo-draw" viewBox="0 0 352.64 353.31" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path class="logo-path" d="M45.65,18.5s134.84-.16,134.85,161.84c0,153.77-145.96,161.58-160.78,161.98-.56.02-.93-.57-.69-1.08,40.62-86.89,40.78-173.74.33-260.55-.3-.63.34-1.3.98-1.02,100.83,43.7,207.18,127.94,319.9,260,.53.62,1.79-.04,1.3-.7-79.53-105.27-84.04-212.57.97-320.64"/><circle class="logo-dot" cx="18.5" cy="18.5" r="18"/><circle class="pen" r="13"/></svg><span class="din-link__tip" aria-hidden="true">Home</span></a></div>
     <button class="burger" id="burger" aria-label="Menu" type="button"><span></span><span></span><span></span></button>
     <nav class="menu">
-      <a href="../index.html">Home</a>
+      <a href="../index.html" class="active" aria-current="true">Home</a>
       <a href="../about.html">About</a>
       <a href="../contactus.html">Contact</a>
     </nav>
@@ -126,8 +126,8 @@
           <section class="case-section" id="overview" data-reveal>
             <div class="case-eyebrow">Project Overview</div>
             <h2 class="case-h2">“Set it and forget it” dairy delivery</h2>
-            <p class="case-p">DairyDrop is a subscription-based dairy and non-dairy delivery service that saves customers a trip to the grocery store. The goal was a validated, low-friction flow built around search, transparency, and easy subscription control.</p>
-            <p class="case-p" style="margin-top:12px">I combined competitive research, primary user interviews, and quantitative market data to move from assumptions about the target user to a design based on how people actually behave.</p>
+            <p class="case-p">DairyDrop is a subscription-based dairy and non-dairy delivery service that saves customers a trip to the grocery store. The goal was a simple flow built around search, transparency, and easy subscription control.</p>
+            <p class="case-p" style="margin-top:12px">I combined competitive research, an interview with a target user, and published market data to check my first assumptions about who the app is for.</p>
             <div class="case-stats" style="margin-top:26px">
               <div class="stat" data-reveal data-reveal-delay="1"><div class="stat-n">8</div><div class="stat-t">Hi-fi screens designed</div></div>
               <div class="stat" data-reveal data-reveal-delay="2"><div class="stat-n">2</div><div class="stat-t">Personas &amp; empathy maps</div></div>
@@ -142,7 +142,7 @@
 
             <div class="case-hmw" data-reveal data-reveal-delay="1">
               <span class="case-hmw__k">How might we</span>
-              <p class="case-hmw__q">Help customers achieve reliable, flexible dairy delivery without dealing with unpredictable delivery windows and confusing subscription management?</p>
+              <p class="case-hmw__q">How might we give customers reliable, flexible dairy delivery without dealing with unpredictable delivery windows and confusing subscription management?</p>
             </div>
 
             <div class="case-eyebrow" style="margin-top:28px">The Challenges</div>
@@ -163,12 +163,12 @@
               <div class="case-card" data-reveal data-reveal-delay="1">
                 <h3>My responsibilities</h3>
                 <ul class="case-list">
-                  <li>Competitive analysis of four direct competitors across ten feature dimensions</li>
+                  <li>Competitive analysis of four direct competitors across eight features</li>
                   <li>Primary qualitative research: walk-and-talk interview with the target user</li>
                   <li>Secondary quantitative research: market sizing, delivery-abandonment data, food price indices</li>
-                  <li>Assumptive and validated personas, empathy maps and user flows</li>
+                  <li>Two personas (first assumption and after research), empathy maps and user flows</li>
                   <li>Information architecture and sitemap</li>
-                  <li>Speed sketching, A/B testing, low-, mid- and high-fidelity wireframes</li>
+                  <li>Speed sketching, a layout preference test, low-, mid- and high-fidelity wireframes</li>
                   <li>Customer journey map</li>
                   <li>Interactive prototype and brand-aligned UI system</li>
                 </ul>
@@ -220,11 +220,11 @@
           <section class="case-section" id="research" data-reveal>
             <div class="case-eyebrow">Discovery</div>
             <h2 class="case-h2">Research &amp; competitive benchmarking</h2>
-            <p class="case-p">I benchmarked four direct competitors across ten feature dimensions, ran a walk-and-talk interview for qualitative insight, and checked my delivery-abandonment and market-size assumptions against secondary data.</p>
+            <p class="case-p">I benchmarked four direct competitors across eight features, ran a walk-and-talk interview for qualitative insight, and checked my delivery-abandonment and market-size assumptions against secondary data.</p>
 
             <div class="pf pf--slide" style="margin-top:20px" data-reveal data-reveal-delay="1">
               <span class="pf__tag">Competitive Matrix</span>
-              <img src="/assets/images/dairydrop/p009.webp" alt="Competitive matrix across ten feature dimensions" loading="lazy" decoding="async">
+              <img src="/assets/images/dairydrop/p009.webp" alt="Competitive matrix across eight features" loading="lazy" decoding="async">
             </div>
 
             <div class="pf-grid--slides">
@@ -251,7 +251,7 @@
           <section class="case-section" id="personas" data-reveal>
             <div class="case-eyebrow">Users</div>
             <h2 class="case-h2">Personas &amp; empathy maps</h2>
-            <p class="case-p">I worked from two personas: Maya, an assumptive qualitative “Explorer,” and David, a validated quantitative “Sage.” Empathy maps turned their frustrations, fears and gains into design requirements.</p>
+            <p class="case-p">I worked from two personas: Maya, the “Explorer,” based on my first assumptions, and David, the “Sage,” based on published data. Empathy maps turned their frustrations, fears and gains into design requirements.</p>
             <div class="pf-grid--slides">
               <div class="pf pf--slide" data-reveal data-reveal-delay="1">
                 <span class="pf__tag">Persona: the Explorer</span>
@@ -276,7 +276,7 @@
           <section class="case-section" id="flows" data-reveal>
             <div class="case-eyebrow">Structure</div>
             <h2 class="case-h2">User flows, IA &amp; journey</h2>
-            <p class="case-p">I mapped an assumptive flow first, checked it against the user interview and secondary research, and rebuilt it. Guest browsing, search-first discovery, and one-tap subscription control all came out of those findings.</p>
+            <p class="case-p">I mapped a flow from my assumptions first, checked it against the user interview and secondary research, and rebuilt it. Guest browsing, search-first discovery, and one-tap subscription control all came out of those findings.</p>
 
             <div class="pf-grid--slides">
               <div class="pf pf--slide" data-reveal data-reveal-delay="1">
@@ -284,8 +284,8 @@
                 <img src="/assets/images/dairydrop/p022.png" alt="Assumptive user flow" loading="lazy" decoding="async">
               </div>
               <div class="pf pf--slide" data-reveal data-reveal-delay="2">
-                <span class="pf__tag pf__tag--after">Validated Flow</span>
-                <img src="/assets/images/dairydrop/p023.webp" alt="Validated user flow" loading="lazy" decoding="async">
+                <span class="pf__tag pf__tag--after">Flow after research</span>
+                <img src="/assets/images/dairydrop/p023.webp" alt="User flow after research" loading="lazy" decoding="async">
               </div>
             </div>
 
@@ -307,8 +307,8 @@
                 <img src="/assets/images/dairydrop/p016.webp" alt="Eight speed-sketch layout variants" loading="lazy" decoding="async">
               </div>
               <div class="pf pf--slide" data-reveal data-reveal-delay="2">
-                <span class="pf__tag">A/B Testing</span>
-                <img src="/assets/images/dairydrop/p017.webp" alt="A/B testing of two layouts" loading="lazy" decoding="async">
+                <span class="pf__tag">Layout preference test</span>
+                <img src="/assets/images/dairydrop/p017.webp" alt="Preference test of two layouts" loading="lazy" decoding="async">
               </div>
             </div>
             <div class="pf pf--slide" style="margin-top:16px" data-reveal data-reveal-delay="1">
@@ -368,12 +368,12 @@
             <ol class="case-decisions">
               <li>
                 <h3>Put search at the top</h3>
-                <p>People said they like to browse, but went straight to search. Layout A won a small preference test, 60% to 40%.</p>
-                <p><span>Instead of</span> Layout B. It showed more, but people called it crowded.</p>
+                <p>In the interview, search came first. In a small preference test, layout A got 60% and layout B got 40%.</p>
+                <p><span>Instead of</span> Layout B. It showed more, but the feedback was that it felt crowded.</p>
               </li>
               <li>
                 <h3>Let people look before they sign up</h3>
-                <p>A sign-in screen at the start made me leave a competitor's app, so I removed that step here.</p>
+                <p>The person I interviewed closed a competitor's app in 4 seconds when it asked her to sign in. Here you can continue as a guest.</p>
                 <p><span>Instead of</span> Asking for an account on the first screen.</p>
               </li>
               <li>
@@ -385,7 +385,7 @@
             <h2 class="case-h2">What I checked and what comes next</h2>
             <dl class="case-cols">
               <div><dt>Text contrast (WCAG)</dt><dd>Black on cyan has 14:1 contrast. Cyan text on white is only 1.5:1, so the active tab label is too light.</dd></div>
-              <div><dt>Not known yet</dt><dd>The research group was small. It shows a direction, not proof.</dd></div>
+              <div><dt>Not known yet</dt><dd>I interviewed one person and the layout test was small. It shows a direction, not proof.</dd></div>
               <div><dt>Next step</dt><dd>Make the active tab label black, then test skipping a delivery with more people.</dd></div>
             </dl>
           </section>
@@ -396,9 +396,9 @@
             <h2 class="case-h2">What the research changed</h2>
             <div class="learn-grid">
               <div class="learn-card" data-reveal data-reveal-delay="1"><div class="learn-n">01</div><div class="learn-t">Being proven wrong</div><div class="learn-p">The assumptive persona expected a sustainability-driven user. Observation showed the opposite: she skipped the ethical story and looked for a farm name and best-before date. Concrete details mattered more to her than the brand story.</div></div>
-              <div class="learn-card" data-reveal data-reveal-delay="2"><div class="learn-n">02</div><div class="learn-t">Sign-in placement matters</div><div class="learn-p">A sign-in wall right after the splash made me abandon a competitor app almost immediately. That made guest browsing a requirement.</div></div>
+              <div class="learn-card" data-reveal data-reveal-delay="2"><div class="learn-n">02</div><div class="learn-t">Sign-in placement matters</div><div class="learn-p">The person I interviewed closed a competitor app in 4 seconds, right at the sign-in screen. That made guest browsing a requirement.</div></div>
               <div class="learn-card" data-reveal data-reveal-delay="3"><div class="learn-n">03</div><div class="learn-t">Cancel-ability = trust</div><div class="learn-p">Subscription, assumed to be a simple benefit, triggered the strongest emotion: fear of not being able to cancel. Easy pause and skip controls make people more willing to subscribe.</div></div>
-              <div class="learn-card" data-reveal data-reveal-delay="4"><div class="learn-n">04</div><div class="learn-t">Watching beats asking</div><div class="learn-p">Users described themselves as browsers, then went straight to the search bar every time. I now weigh what people do over what they say.</div></div>
+              <div class="learn-card" data-reveal data-reveal-delay="4"><div class="learn-n">04</div><div class="learn-t">Watching beats asking</div><div class="learn-p">The person I interviewed said she likes to browse, then went straight to the search bar. I now trust what people do more than what they say.</div></div>
             </div>
 
             <div class="ps-cta-banner" data-reveal style="margin-top:32px">
