@@ -177,20 +177,23 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }
 
-    /* Doughnut — Purchase Factors */
+    /* Bar — Purchase Factors (multiple answers, so not parts of a whole) */
     const pieEl = document.getElementById('rpPieChart');
     if (pieEl) {
       new Chart(pieEl, {
-        type: 'doughnut',
+        type: 'bar',
         data: {
           labels: ['Price', 'Clean ingr.', 'Personalized', 'Quality'],
           datasets: [{
             data: [63, 56, 64, 53],
-            backgroundColor: [blue, '#4aa2ff', '#22c55e', '#e8c15a'],
-            borderWidth: 0
+            backgroundColor: blue,
+            borderRadius: 6, maxBarThickness: 56
           }]
         },
-        options: { ...base, cutout: '62%' }
+        options: { ...base, scales: {
+          x: { ticks: { color: tickColor, font: { size: 11 } }, grid: { display: false } },
+          y: { min: 0, max: 100, ticks: { color: tickColor, font: { size: 11 }, stepSize: 25, callback: v => v + '%' }, grid: { color: gridColor } }
+        } }
       });
     }
 
@@ -203,7 +206,7 @@ document.addEventListener('DOMContentLoaded', () => {
           labels: ['Word of mouth', 'TikTok / Social', 'Search', 'Other'],
           datasets: [{
             data: [38, 31, 18, 13],
-            backgroundColor: [blue, '#4aa2ff', '#e8c15a', 'rgba(255,255,255,0.2)'],
+            backgroundColor: [blue, '#4aa2ff', '#a9cffb', 'rgba(255,255,255,0.28)'],
             borderWidth: 0
           }]
         },

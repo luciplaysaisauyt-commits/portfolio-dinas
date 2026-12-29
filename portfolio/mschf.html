@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DIN – MSCHF Platform Case Study</title>
+  <title>MSCHF Platform · Case study by Dinmukhammed Aisauyt</title>
   <link rel="icon" type="image/png" href="/assets/images/DIN.png">
   <link rel="stylesheet" href="/assets/css/style.css">
   <link rel="stylesheet" href="/assets/css/typography.css">
@@ -14,7 +14,7 @@
   <link rel="canonical" href="https://portfolio-dinas.vercel.app/portfolio/mschf.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Dinmukhammed Aisauyt">
-  <meta property="og:title" content="DIN – MSCHF Platform Case Study">
+  <meta property="og:title" content="MSCHF Platform · Case study by Dinmukhammed Aisauyt">
   <meta property="og:description" content="MSCHF: an unofficial concept redesign of the MSCHF platform.">
   <meta property="og:url" content="https://portfolio-dinas.vercel.app/portfolio/mschf.html">
   <meta property="og:image" content="https://portfolio-dinas.vercel.app/assets/images/og.jpg">
@@ -69,6 +69,7 @@
       <a href="#uikit"        class="case-subnav-link">UI Kit</a>
       <a href="#screens"      class="case-subnav-link">Screens</a>
       <a href="#mobile"       class="case-subnav-link">Mobile</a>
+      <a href="#decisions"    class="case-subnav-link">Decisions</a>
       <a href="#learnings"    class="case-subnav-link">Learnings</a>
     </div>
   </div>
@@ -100,36 +101,16 @@
     </p>
 
     <div class="case-actions">
-      <a class="btn-case primary" href="../index.html">← Back to gallery</a>
-      <a class="btn-case" href="../contactus.html">Get in touch</a>
-      <a class="btn-case" href="avion.html">← Prev</a>
-      <a class="btn-case" href="clm.html">Next →</a>
-    </div>
+              <a class="btn-case primary" href="/contactus.html">Get in touch</a>
+              <a class="btn-case" href="/index.html">← All projects</a>
+            </div>
 
-    <div class="case-meta" style="margin-top:22px">
-      <div class="meta-card">
-        <div class="meta-k">Role</div>
-        <div class="meta-v">UI / UX Designer</div>
-      </div>
-
-      <div class="meta-card">
-        <div class="meta-k">Tools</div>
-        <div class="meta-v">
-          <span class="chip">Figma</span>
-          <span class="chip">Illustrator</span>
-        </div>
-      </div>
-
-      <div class="meta-card">
-        <div class="meta-k">Type</div>
-        <div class="meta-v">Concept redesign · Not affiliated with MSCHF</div>
-      </div>
-
-      <div class="meta-card">
-        <div class="meta-k">Deliverables</div>
-        <div class="meta-v">Core screens · UI system · Components</div>
-      </div>
-    </div>
+    <dl class="case-facts">
+      <div><dt>Role</dt><dd>UI/UX designer</dd></div>
+      <div><dt>Type</dt><dd>Concept redesign, not affiliated with MSCHF</dd></div>
+      <div><dt>Tools</dt><dd>Figma, Adobe Illustrator</dd></div>
+      <div><dt>Deliverables</dt><dd>Core screens, UI system, components</dd></div>
+    </dl>
 
   </div>
 
@@ -163,6 +144,15 @@
         </div>
 
         <div class="case-sections">
+
+          <section class="case-section" id="summary" data-reveal>
+            <h2 class="case-h2">In short</h2>
+            <dl class="case-cols">
+              <div><dt>Problem</dt><dd>The products are loud, but the site felt like an ordinary online store. New drops were easy to miss.</dd></div>
+              <div><dt>What I did</dt><dd>I redesigned the core pages for web and mobile around one thing: the next drop.</dd></div>
+              <div><dt>Result</dt><dd>A concept with a home page, product pages, a mobile version and a UI kit. It was not made for MSCHF.</dd></div>
+            </dl>
+          </section>
 
           <!-- OVERVIEW -->
           <section class="case-section" id="overview" data-reveal>
@@ -318,6 +308,33 @@
             </div>
           </section>
 
+          <section class="case-section" id="decisions" data-reveal>
+            <h2 class="case-h2">Key decisions</h2>
+            <ol class="case-decisions">
+              <li>
+                <h3>Organize the site around drops</h3>
+                <p>People come for the newest release, so it is the first thing they see.</p>
+                <p><span>Instead of</span> A usual store menu with product categories.</p>
+              </li>
+              <li>
+                <h3>Design the phone version first</h3>
+                <p>I assumed most fans buy on their phones, so the timer, photos and buy button had to fit there first.</p>
+                <p><span>Instead of</span> Shrinking a finished desktop page.</p>
+              </li>
+              <li>
+                <h3>Keep it loud, but in order</h3>
+                <p>The yellow and heavy type stay. Size and spacing show what to look at first.</p>
+                <p><span>Instead of</span> A calm, neutral store template.</p>
+              </li>
+            </ol>
+            <h2 class="case-h2">What I checked and what comes next</h2>
+            <dl class="case-cols">
+              <div><dt>Text contrast (WCAG)</dt><dd>Black on yellow has 14:1 contrast. White on red is 3.5:1, so I would use it only for large text.</dd></div>
+              <div><dt>Not known yet</dt><dd>I did not test this concept with buyers. The idea that most of them use phones is still an assumption.</dd></div>
+              <div><dt>Next step</dt><dd>Ask a few people to find a drop and buy it on a phone, and see where they stop.</dd></div>
+            </dl>
+          </section>
+
           <!-- LEARNINGS -->
           <section class="case-section" id="learnings" data-reveal>
             <div class="eyebrow-mschf">Key Learnings</div>
@@ -361,36 +378,12 @@
     </main>
 
     <!-- FOOTER -->
-    <footer class="case-footer">
-      <div class="case-footer__inner">
-        <div class="case-footer__brand">
-          <img src="/assets/images/DIN.png" alt="DIN Logo" class="case-footer__logo">
-          <p class="case-footer__tagline">UI/UX and web designer based in Canada (GTA).</p>
-        </div>
-        <div>
-          <p class="case-footer__title">Navigation</p>
-          <nav class="case-footer__nav">
-            <a href="/index.html">Home</a>
-            <a href="/about.html">About</a>
-            <a href="/contactus.html">Contact</a>
-          </nav>
-        </div>
-        <div>
-          <p class="case-footer__title">Contact</p>
-          <div class="case-footer__item">dinmukhammed.aisauyt@gmail.com</div>
-          <div class="case-footer__item">Canada</div>
-        </div>
-      </div>
-      <div class="case-footer__bottom">
-        <span>© 2026 Dinmukhammed Aisauyt</span>
-        <span class="case-footer__case-label">MSCHF concept redesign · Not affiliated with MSCHF</span>
-        <div class="case-footer__proj-nav">
-          <a href="/index.html">All projects</a>
-          <a href="clm.html">Next →</a>
-          <a class="cta" href="/contactus.html">Hire me →</a>
-        </div>
-      </div>
-    </footer>
+    <nav class="case-pager" aria-label="More case studies">
+      <a class="case-pager__link case-pager__link--prev" href="/portfolio/avion.html" rel="prev"><img src="/assets/images/avion/Homev1web.webp" alt="" loading="lazy" decoding="async"><span class="case-pager__text"><span class="case-pager__label">← Previous case</span><span class="case-pager__name">Avion Furniture</span><span class="case-pager__cat">UI · Concept</span></span></a>
+      <a class="case-pager__link case-pager__link--next" href="/portfolio/clm.html" rel="next"><img src="/assets/images/clm/Main_page_home.webp" alt="" loading="lazy" decoding="async"><span class="case-pager__text"><span class="case-pager__label">Next case →</span><span class="case-pager__name">CLM Mafia</span><span class="case-pager__cat">UI web design · Client project</span></span></a>
+    </nav>
+
+    <div id="site-footer" data-partial="/footer.html"></div>
 
   </div>
 

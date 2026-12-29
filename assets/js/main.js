@@ -26,6 +26,11 @@
     document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', initNav) : initNav();
   }
 
+  /* Общий подвал: один footer.html на все страницы (у кейсов через data-partial) */
+  document.querySelectorAll('[data-partial]').forEach(function(el){
+    fetch(el.dataset.partial).then(function(r){ if(!r.ok) throw new Error(r.status); return r.text(); }).then(function(html){ el.innerHTML = html; }).catch(function(){});
+  });
+
   function initNav() {
     var nav = document.getElementById('topnav');
     var burger = document.getElementById('burger');

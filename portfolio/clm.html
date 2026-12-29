@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DIN – CLM Mafia Platform Case Study</title>
+  <title>CLM Mafia · Case study by Dinmukhammed Aisauyt</title>
   <link rel="icon" type="image/png" href="/assets/images/DIN.png">
   <link rel="stylesheet" href="/assets/css/style.css">
   <link rel="stylesheet" href="/assets/css/typography.css">
@@ -15,7 +15,7 @@
   <link rel="canonical" href="https://portfolio-dinas.vercel.app/portfolio/clm.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Dinmukhammed Aisauyt">
-  <meta property="og:title" content="DIN – CLM Mafia Platform Case Study">
+  <meta property="og:title" content="CLM Mafia · Case study by Dinmukhammed Aisauyt">
   <meta property="og:description" content="CLM Mafia: a full redesign of a live Mafia tournament platform. 20+ screens for 4 user roles.">
   <meta property="og:url" content="https://portfolio-dinas.vercel.app/portfolio/clm.html">
   <meta property="og:image" content="https://portfolio-dinas.vercel.app/assets/images/og.jpg">
@@ -70,6 +70,7 @@
           <a href="#uikit"        class="case-subnav-link">UI Kit</a>
           <a href="#screens"      class="case-subnav-link">Screens</a>
           <a href="#admin"        class="case-subnav-link">Admin</a>
+          <a href="#decisions"    class="case-subnav-link">Decisions</a>
           <a href="#learnings"    class="case-subnav-link">Learnings</a>
         </div>
       </div>
@@ -86,17 +87,15 @@
         <h1 class="case-title">CLM Mafia<br>Platform</h1>
         <p class="case-sub">Full redesign of a competitive Mafia game platform: ratings, tournaments, clubs and game tracking. I took it from a cluttered legacy interface to a modern product that real players use today.</p>
         <div class="case-actions">
-          <a class="btn-case primary" href="../index.html">← Back to gallery</a>
-          <a class="btn-case" href="../contactus.html">Get in touch</a>
-          <a class="btn-case" href="mschf.html">← Prev</a>
-          <a class="btn-case" href="Novabank.html">Next →</a>
-        </div>
-        <div class="case-meta" style="margin-top:22px">
-          <div class="meta-card"><div class="meta-k">Role</div><div class="meta-v">UI Designer</div></div>
-          <div class="meta-card"><div class="meta-k">Tools</div><div class="meta-v"><span class="chip">Figma</span><span class="chip">Adobe Illustrator</span></div></div>
-          <div class="meta-card"><div class="meta-k">Type</div><div class="meta-v">Real client project · Full redesign</div></div>
-          <div class="meta-card"><div class="meta-k">Deliverables</div><div class="meta-v">20+ screens · UI system · Components</div></div>
-        </div>
+              <a class="btn-case primary" href="/contactus.html">Get in touch</a>
+              <a class="btn-case" href="/index.html">← All projects</a>
+            </div>
+        <dl class="case-facts">
+          <div><dt>Role</dt><dd>UI designer</dd></div>
+          <div><dt>Type</dt><dd>Client project, full redesign</dd></div>
+          <div><dt>Tools</dt><dd>Figma, Adobe Illustrator</dd></div>
+          <div><dt>Deliverables</dt><dd>20+ screens, UI system, components</dd></div>
+        </dl>
       </div>
 
       <!-- HERO IMAGE -->
@@ -108,6 +107,15 @@
     </div>
 
     <div class="case-sections">
+
+          <section class="case-section" id="summary" data-reveal>
+            <h2 class="case-h2">In short</h2>
+            <dl class="case-cols">
+              <div><dt>Problem</dt><dd>The old site worked, but it was hard to read: dense tables, small text and confusing menus. New players got lost.</dd></div>
+              <div><dt>What I did</dt><dd>I regrouped everything into 7 clear sections and designed 20+ screens for players, judges, club owners and admins.</dd></div>
+              <div><dt>Result</dt><dd>The client got a full redesign and a component library, so new pages can be built from the same parts.</dd></div>
+            </dl>
+          </section>
 
           <!-- OVERVIEW -->
           <section class="case-section" id="overview" data-reveal>
@@ -290,6 +298,33 @@
             </div>
           </section>
 
+          <section class="case-section" id="decisions" data-reveal>
+            <h2 class="case-h2">Key decisions</h2>
+            <ol class="case-decisions">
+              <li>
+                <h3>Plan the menu and the roles first</h3>
+                <p>Four types of users see different things. Until that was clear, the visual style could not solve the confusion.</p>
+                <p><span>Instead of</span> Starting with colors and nice-looking screens.</p>
+              </li>
+              <li>
+                <h3>Build a component library early</h3>
+                <p>Tables, cards and badges repeat on almost every page. Shared parts kept 20+ screens consistent.</p>
+                <p><span>Instead of</span> Drawing every screen from scratch.</p>
+              </li>
+              <li>
+                <h3>Two views of a club page</h3>
+                <p>A visitor wants to know the club. A member wants to manage it. Each one sees only what they need.</p>
+                <p><span>Instead of</span> One page with every button for everyone.</p>
+              </li>
+            </ol>
+            <h2 class="case-h2">What I checked and what comes next</h2>
+            <dl class="case-cols">
+              <div><dt>Text contrast (WCAG)</dt><dd>White text on the dark background has 17:1 contrast. White on the red button is 3.5:1, which is only enough for large text.</dd></div>
+              <div><dt>Not known yet</dt><dd>This page has no before and after usage numbers, so I only describe what was designed.</dd></div>
+              <div><dt>Next step</dt><dd>Darken the red behind small button text, then watch new players look for a tournament and a rating.</dd></div>
+            </dl>
+          </section>
+
           <!-- LEARNINGS -->
           <section class="case-section" id="learnings" data-reveal>
             <div class="eyebrow">Key Learnings</div>
@@ -315,28 +350,12 @@
     </main>
 
     <!-- FOOTER -->
-    <footer class="case-footer case-footer--clm">
-      <div class="case-footer__inner">
-        <div class="case-footer__brand"><img src="/assets/images/DIN.png" alt="DIN Logo" class="case-footer__logo"><p class="case-footer__tagline">UI/UX and web designer based in Canada (GTA).</p></div>
-        <div class="case-footer__col"><p class="case-footer__title">Navigation</p><nav class="case-footer__nav"><a href="../index.html">Home</a><a href="../index.html">Gallery</a><a href="../about.html">About</a><a href="../contactus.html">Contact</a></nav></div>
-        <div class="case-footer__col"><p class="case-footer__title">Contact</p><div class="case-footer__item">dinmukhammed.aisauyt@gmail.com</div><div class="case-footer__item">Canada</div></div>
-        <div class="case-footer__col">
-          <p class="case-footer__title">Resume</p>
-          <div class="case-footer__item"><a href="/assets/images/pdf/Dinmukhammedeng.pdf" download="Dinmukhammed-Aisauyt-CV-EN.pdf">Download CV (PDF)</a></div>
-          <div class="case-footer__item"><a href="https://www.linkedin.com/in/dinmukhammed-aisauyt/" target="_blank" rel="noopener">LinkedIn</a></div>
-        </div>
-      </div>
-      <div class="case-footer__bottom">
-        <span>© 2026 Dinmukhammed Aisauyt</span>
-        <span class="case-footer__case-label">CLM Mafia Platform · UI Case Study</span>
-        <div class="case-footer__proj-nav">
-          <a href="../index.html">All projects</a>
-          <a href="mschf.html">← Prev</a>
-          <a href="unnie-box.html">Next →</a>
-          <a class="cta" href="../contactus.html">Hire me →</a>
-        </div>
-      </div>
-    </footer>
+    <nav class="case-pager" aria-label="More case studies">
+      <a class="case-pager__link case-pager__link--prev" href="/portfolio/mschf.html" rel="prev"><img src="/assets/images/mschf/Pagemainweb.webp" alt="" loading="lazy" decoding="async"><span class="case-pager__text"><span class="case-pager__label">← Previous case</span><span class="case-pager__name">MSCHF Platform</span><span class="case-pager__cat">UI redesign · Concept</span></span></a>
+      <a class="case-pager__link case-pager__link--next" href="/portfolio/novabank.html" rel="next"><img src="/assets/images/novabank/varioscolourssrceens.webp" alt="" loading="lazy" decoding="async"><span class="case-pager__text"><span class="case-pager__label">Next case →</span><span class="case-pager__name">Nova Bank</span><span class="case-pager__cat">UI/UX · Concept</span></span></a>
+    </nav>
+
+    <div id="site-footer" data-partial="/footer.html"></div>
 
   </div><!-- /page-wrap -->
 

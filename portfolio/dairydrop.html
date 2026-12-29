@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DIN – Dairy Drop Case Study</title>
+  <title>Dairy Drop · Case study by Dinmukhammed Aisauyt</title>
   <link rel="icon" type="image/png" href="/assets/images/DIN.png">
   <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css">
@@ -15,7 +15,7 @@
   <link rel="canonical" href="https://portfolio-dinas.vercel.app/portfolio/dairydrop.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Dinmukhammed Aisauyt">
-  <meta property="og:title" content="DIN – Dairy Drop Case Study">
+  <meta property="og:title" content="Dairy Drop · Case study by Dinmukhammed Aisauyt">
   <meta property="og:description" content="Dairy Drop: a subscription dairy delivery app. Research, personas, information architecture, A/B tests and 8 high-fidelity screens.">
   <meta property="og:url" content="https://portfolio-dinas.vercel.app/portfolio/dairydrop.html">
   <meta property="og:image" content="https://portfolio-dinas.vercel.app/assets/images/og.jpg">
@@ -71,6 +71,7 @@
           <a href="#flows"     class="case-subnav-link">Flows & IA</a>
           <a href="#screens"   class="case-subnav-link">Mid-Fi</a>
           <a href="#screens-hi" class="case-subnav-link">Hi-Fi</a>
+          <a href="#decisions" class="case-subnav-link">Decisions</a>
           <a href="#learnings" class="case-subnav-link">Reflection</a>
         </div>
       </div>
@@ -90,15 +91,15 @@
             <div class="case-actions">
               <a class="btn-case primary" href="https://www.figma.com/proto/KAhnhnkhG43kO1ZOyrz4lA/UX-dairy?node-id=176-1966&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=176%3A1966&amp;page-id=0%3A1" target="_blank" rel="noopener">▶ Live prototype</a>
               <a class="btn-case" href="/assets/images/pdf/DairyDrop-CaseStudy.pdf" download="DairyDrop-CaseStudy.pdf">⤓ Download PDF</a>
-              <a class="btn-case" href="../index.html">← Back to gallery</a>
+              <a class="btn-case" href="../index.html">← All projects</a>
               <a class="btn-case" href="../contactus.html">Get in touch</a>
             </div>
-            <div class="case-meta" style="margin-top:22px">
-              <div class="meta-card"><div class="meta-k">Role</div><div class="meta-v">Sole UX/UI Designer</div></div>
-              <div class="meta-card"><div class="meta-k">Tools</div><div class="meta-v"><span class="chip">Figma</span><span class="chip">Miro</span></div></div>
-              <div class="meta-card"><div class="meta-k">Focus</div><div class="meta-v">Research · IA · Subscription UX</div></div>
-              <div class="meta-card"><div class="meta-k">Deliverables</div><div class="meta-v">8 hi-fi screens · Prototype</div></div>
-            </div>
+            <dl class="case-facts">
+              <div><dt>Role</dt><dd>Sole UX/UI designer</dd></div>
+              <div><dt>Focus</dt><dd>Research, IA, subscription UX</dd></div>
+              <div><dt>Tools</dt><dd>Figma, Miro</dd></div>
+              <div><dt>Deliverables</dt><dd>8 high-fidelity screens, prototype</dd></div>
+            </dl>
           </div>
 
           <!-- HERO IMAGE -->
@@ -110,6 +111,15 @@
         </div>
 
         <div class="case-sections">
+
+          <section class="case-section" id="summary" data-reveal>
+            <h2 class="case-h2">In short</h2>
+            <dl class="case-cols">
+              <div><dt>Problem</dt><dd>People do not know when their milk will arrive, and it is hard to pause or skip a subscription.</dd></div>
+              <div><dt>What I did</dt><dd>I compared 4 competitors, interviewed a target user, tested two layouts and designed 8 final screens.</dd></div>
+              <div><dt>Result</dt><dd>A clickable prototype where you can browse without an account and skip a delivery in one tap.</dd></div>
+            </dl>
+          </section>
 
           <!-- OVERVIEW -->
           <section class="case-section" id="overview" data-reveal>
@@ -342,6 +352,33 @@
             </div>
           </section>
 
+          <section class="case-section" id="decisions" data-reveal>
+            <h2 class="case-h2">Key decisions</h2>
+            <ol class="case-decisions">
+              <li>
+                <h3>Put search at the top</h3>
+                <p>People said they like to browse, but went straight to search. Layout A won a small preference test, 60% to 40%.</p>
+                <p><span>Instead of</span> Layout B. It showed more, but people called it crowded.</p>
+              </li>
+              <li>
+                <h3>Let people look before they sign up</h3>
+                <p>A sign-in screen at the start made me leave a competitor's app, so I removed that step here.</p>
+                <p><span>Instead of</span> Asking for an account on the first screen.</p>
+              </li>
+              <li>
+                <h3>Show the farm and the best-before date</h3>
+                <p>The user skipped the eco story and looked for facts about the product.</p>
+                <p><span>Instead of</span> A page built around sustainability.</p>
+              </li>
+            </ol>
+            <h2 class="case-h2">What I checked and what comes next</h2>
+            <dl class="case-cols">
+              <div><dt>Text contrast (WCAG)</dt><dd>Black on cyan has 14:1 contrast. Cyan text on white is only 1.5:1, so the active tab label is too light.</dd></div>
+              <div><dt>Not known yet</dt><dd>The research group was small. It shows a direction, not proof.</dd></div>
+              <div><dt>Next step</dt><dd>Make the active tab label black, then test skipping a delivery with more people.</dd></div>
+            </dl>
+          </section>
+
           <!-- LEARNINGS -->
           <section class="case-section" id="learnings" data-reveal>
             <div class="case-eyebrow">Reflection</div>
@@ -370,42 +407,12 @@
     </main>
 
     <!-- FOOTER -->
-    <footer class="case-footer case-footer--avion">
-      <div class="case-footer__inner">
-        <div class="case-footer__brand">
-          <img src="/assets/images/DIN.png" alt="DIN Logo" class="case-footer__logo">
-          <p class="case-footer__tagline">UI/UX and web designer based in Canada (GTA).</p>
-        </div>
-        <div class="case-footer__col">
-          <p class="case-footer__title">Navigation</p>
-          <nav class="case-footer__nav">
-            <a href="../index.html">Home</a>
-            <a href="../about.html">About</a>
-            <a href="../contactus.html">Contact</a>
-          </nav>
-        </div>
-        <div class="case-footer__col">
-          <p class="case-footer__title">Contact</p>
-          <div class="case-footer__item">dinmukhammed.aisauyt@gmail.com</div>
-          <div class="case-footer__item">Canada</div>
-        </div>
-        <div class="case-footer__col">
-          <p class="case-footer__title">Resume</p>
-          <div class="case-footer__item"><a href="/assets/images/pdf/Dinmukhammedeng.pdf" download="Dinmukhammed-Aisauyt-CV-EN.pdf">Download CV (PDF)</a></div>
-          <div class="case-footer__item"><a href="https://www.linkedin.com/in/dinmukhammed-aisauyt/" target="_blank" rel="noopener">LinkedIn</a></div>
-        </div>
-      </div>
-      <div class="case-footer__bottom">
-        <span>© 2026 Dinmukhammed Aisauyt</span>
-        <span class="case-footer__case-label">Dairy Drop · UX/UI Case Study</span>
-        <div class="case-footer__proj-nav">
-          <a href="../index.html">All projects</a>
-          <a href="clm.html">← Prev</a>
-          <a href="avion.html">Next →</a>
-          <a class="cta" href="../contactus.html">Hire me →</a>
-        </div>
-      </div>
-    </footer>
+    <nav class="case-pager" aria-label="More case studies">
+      <a class="case-pager__link case-pager__link--prev" href="/portfolio/unnie-box.html" rel="prev"><img src="/assets/images/unniebox/main-page.webp" alt="" loading="lazy" decoding="async"><span class="case-pager__text"><span class="case-pager__label">← Previous case</span><span class="case-pager__name">UnnieBox</span><span class="case-pager__cat">UI/UX · Concept</span></span></a>
+      <a class="case-pager__link case-pager__link--next" href="/portfolio/avion.html" rel="next"><img src="/assets/images/avion/Homev1web.webp" alt="" loading="lazy" decoding="async"><span class="case-pager__text"><span class="case-pager__label">Next case →</span><span class="case-pager__name">Avion Furniture</span><span class="case-pager__cat">UI · Concept</span></span></a>
+    </nav>
+
+    <div id="site-footer" data-partial="/footer.html"></div>
 
   </div><!-- /ps-page-wrap -->
 

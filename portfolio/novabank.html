@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DIN – Nova Bank Case Study</title>
+  <title>Nova Bank · Case study by Dinmukhammed Aisauyt</title>
   <link rel="icon" type="image/png" href="/assets/images/DIN.png">
 
   <!-- Google Fonts -->
@@ -19,7 +19,7 @@
   <link rel="canonical" href="https://portfolio-dinas.vercel.app/portfolio/novabank.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Dinmukhammed Aisauyt">
-  <meta property="og:title" content="DIN – Nova Bank Case Study">
+  <meta property="og:title" content="Nova Bank · Case study by Dinmukhammed Aisauyt">
   <meta property="og:description" content="Nova Bank: a concept mobile banking app. Research, wireframes, user flows, A/B testing, a design system and high-fidelity screens.">
   <meta property="og:url" content="https://portfolio-dinas.vercel.app/portfolio/novabank.html">
   <meta property="og:image" content="https://portfolio-dinas.vercel.app/assets/images/og.jpg">
@@ -67,6 +67,7 @@
           <a href="#designsys"   class="case-subnav-link">Design System</a>
           <a href="#screens"     class="case-subnav-link">Screens</a>
           <a href="#prototype"   class="case-subnav-link">Prototype</a>
+          <a href="#decisions"   class="case-subnav-link">Decisions</a>
           <a href="#learnings"   class="case-subnav-link">Learnings</a>
         </div>
       </div>
@@ -88,7 +89,7 @@
               UI/UX design · Mobile app · Case study
             </div>
 
-            <h1 class="case-title nb-title" style="font-family:'Poppins',sans-serif;font-weight:700">
+            <h1 class="case-title nb-title">
               Nova Bank
             </h1>
 
@@ -96,34 +97,17 @@
              A concept mobile banking app built to make balances, transfers, and cards easy to read at a glance. The case study covers research, wireframes, user flows, A/B testing, a design system, and high-fidelity mobile screens.
             </p>
 
-            <div class="case-actions" style="margin-top:20px">
-              <a class="btn-case primary nb-btn-primary" href="../index.html">← Back to gallery</a>
-              <a class="btn-case nb-btn" href="../contactus.html">Get in touch</a>
-              <a class="btn-case nb-btn" href="unnie-box.html" rel="prev">← Prev</a>
-              <a class="btn-case nb-btn" href="avion.html" rel="next">Next →</a>
+            <div class="case-actions">
+              <a class="btn-case primary nb-btn-primary" href="/contactus.html">Get in touch</a>
+              <a class="btn-case nb-btn" href="/index.html">← All projects</a>
             </div>
 
-            <div class="case-meta nb-meta" style="margin-top:22px">
-              <div class="meta-card nb-meta-card">
-                <div class="meta-k nb-meta-k">Role</div>
-                <div class="meta-v">UI/UX</div>
-              </div>
-              <div class="meta-card nb-meta-card">
-                <div class="meta-k nb-meta-k">Tools</div>
-                <div class="meta-v">
-                  <span class="chip nb-chip">Figma</span>
-                  <span class="chip nb-chip">Adobe Illustrator</span>
-                </div>
-              </div>
-              <div class="meta-card nb-meta-card">
-                <div class="meta-k nb-meta-k">Type</div>
-                <div class="meta-v">Mobile App · UI System · Concept & more</div>
-              </div>
-              <div class="meta-card nb-meta-card">
-                <div class="meta-k nb-meta-k">Deliverables</div>
-                <div class="meta-v">Screens · Design System · Components · A/B Testing & more</div>
-              </div>
-            </div>
+            <dl class="case-facts">
+              <div><dt>Role</dt><dd>UI/UX designer</dd></div>
+              <div><dt>Type</dt><dd>Concept mobile app</dd></div>
+              <div><dt>Tools</dt><dd>Figma, Adobe Illustrator</dd></div>
+              <div><dt>Deliverables</dt><dd>Mobile screens, design system, components, A/B testing</dd></div>
+            </dl>
           </div>
 
           <!-- RIGHT — hero image -->
@@ -148,6 +132,15 @@
              SECTIONS
         ═══════════════════════════════════════════ -->
         <section class="case-sections">
+
+          <section class="case-section nb-section" id="summary" data-reveal>
+            <h2 class="case-h2 nb-h2">In short</h2>
+            <dl class="case-cols">
+              <div><dt>Problem</dt><dd>Banking apps often hide simple things. People struggle to find their balance, understand a fee or send money.</dd></div>
+              <div><dt>What I did</dt><dd>I studied reviews of 3 popular banking apps, mapped the main flows and designed the app with its own design system.</dd></div>
+              <div><dt>Result</dt><dd>A concept app with 25 screens and a prototype you can click through.</dd></div>
+            </dl>
+          </section>
 
           <!-- ── OVERVIEW ── -->
           <section class="case-section nb-section" id="overview" data-reveal>
@@ -461,7 +454,7 @@ UI system built from scratch</div>
     and error states sit in the tree.
   </p>
 
-  <div class="dg dg-ia" role="group" aria-label="Nova Bank information architecture: app structure and screens"><div class="dg-trunk"><span class="dg-node dg-node--start">App start</span><span class="dg-sep"></span><span class="dg-node">Splash screen</span><span class="dg-sep"></span><span class="dg-node">Home dashboard</span></div><div class="dg-cols" style="--cols:5"><section class="dg-col"><h4 class="dg-col__title">Onboarding &amp; auth</h4><ol class="dg-list"><li>Welcome / get started</li><li>Create account · email or phone</li><li>Verify identity · OTP code</li><li>Create &amp; confirm PIN</li><li>Verify ID · KYC document</li><li>Tell us about yourself</li><li>Verification<span class="dg-small">in progress / failed / verified</span></li><li>Login · Face ID, PIN or password</li></ol></section><section class="dg-col"><h4 class="dg-col__title">Home</h4><ul class="dg-list"><li>Balance</li><li>My cards preview</li><li>Recent transactions</li><li class="is-key">Transfer flow<ul><li>Transfer form · account, receiver, amount, purpose</li><li>PIN confirmation</li><li>Processing → Successful or Failed</li><li>Incorrect PIN</li></ul></li></ul></section><section class="dg-col"><h4 class="dg-col__title">Cards</h4><ul class="dg-list"><li>Card list</li><li class="is-key">Card detail<ul><li>Show full card number / CVV</li></ul></li><li class="is-key">Card settings<ul><li>Change PIN</li><li>Remove card</li></ul></li><li class="is-key">Card transactions<ul><li>Transaction list</li><li>View statement</li></ul></li><li>Suspicious activity<span class="dg-small">→ warning popup</span></li></ul></section><section class="dg-col"><h4 class="dg-col__title">Transactions</h4><ul class="dg-list"><li>Full history list</li><li>All</li><li>Income</li><li>Expense</li></ul></section><section class="dg-col"><h4 class="dg-col__title">Profile</h4><ul class="dg-list"><li>Edit avatar</li><li>Edit fields · name, email, phone, password</li><li>Save changes<span class="dg-small">→ profile updated</span></li></ul></section></div></div>
+  <div class="dg dg-ia" role="group" aria-label="Nova Bank information architecture: app structure and screens"><div class="dg-trunk"><span class="dg-node dg-node--start">Nova Bank app<small>App start → Splash screen → Home dashboard</small></span></div><div class="dg-cols" style="--cols:5"><section class="dg-col"><h4 class="dg-col__title">Onboarding &amp; auth</h4><ol class="dg-list"><li>Welcome / get started</li><li>Create account · email or phone</li><li>Verify identity · OTP code</li><li>Create &amp; confirm PIN</li><li>Verify ID · KYC document</li><li>Tell us about yourself</li><li>Verification<span class="dg-small">in progress / failed / verified</span></li><li>Login · Face ID, PIN or password</li></ol></section><section class="dg-col"><h4 class="dg-col__title">Home</h4><ul class="dg-list"><li>Balance</li><li>My cards preview</li><li>Recent transactions</li><li class="is-key">Transfer flow<ul><li>Transfer form · account, receiver, amount, purpose</li><li>PIN confirmation</li><li>Processing → Successful or Failed</li><li>Incorrect PIN</li></ul></li></ul></section><section class="dg-col"><h4 class="dg-col__title">Cards</h4><ul class="dg-list"><li>Card list</li><li class="is-key">Card detail<ul><li>Show full card number / CVV</li></ul></li><li class="is-key">Card settings<ul><li>Change PIN</li><li>Remove card</li></ul></li><li class="is-key">Card transactions<ul><li>Transaction list</li><li>View statement</li></ul></li><li>Suspicious activity<span class="dg-small">→ warning popup</span></li></ul></section><section class="dg-col"><h4 class="dg-col__title">Transactions</h4><ul class="dg-list"><li>Full history list</li><li>All</li><li>Income</li><li>Expense</li></ul></section><section class="dg-col"><h4 class="dg-col__title">Profile</h4><ul class="dg-list"><li>Edit avatar</li><li>Edit fields · name, email, phone, password</li><li>Save changes<span class="dg-small">→ profile updated</span></li></ul></section></div></div>
 
   <div class="nb-tab-caption" style="margin-top:16px">
     <div class="nb-cap-item"><span class="nb-cap-dot"></span>Top-level navigation: Home / Transfer / Cards / Transactions / Profile</div>
@@ -827,6 +820,33 @@ UI system built from scratch</div>
   </div>
 </section>
 
+          <section class="case-section nb-section" id="decisions" data-reveal>
+            <h2 class="case-h2 nb-h2">Key decisions</h2>
+            <ol class="case-decisions">
+              <li>
+                <h3>Show every card in full</h3>
+                <p>The cards are in a simple list, so nothing is cut off at the edge of the screen.</p>
+                <p><span>Instead of</span> A side-scrolling row of cards with a spending trend and a limit bar.</p>
+              </li>
+              <li>
+                <h3>Design the bad moments too</h3>
+                <p>A wrong PIN, a failed transfer or a failed ID check is when people worry most. Each one says what to do next.</p>
+                <p><span>Instead of</span> Showing only the screens where everything works.</p>
+              </li>
+              <li>
+                <h3>Do fewer things clearly</h3>
+                <p>Other apps already have many features. I focused on balance, cards and transfers.</p>
+                <p><span>Instead of</span> Adding every feature that competitors have.</p>
+              </li>
+            </ol>
+            <h2 class="case-h2 nb-h2">What I checked and what comes next</h2>
+            <dl class="case-cols">
+              <div><dt>Text contrast (WCAG)</dt><dd>Main text on the dark background has 17:1 contrast. White on the orange button is only 2.6:1, which is too low.</dd></div>
+              <div><dt>Not known yet</dt><dd>It is a concept, so there are no results from real customers.</dd></div>
+              <div><dt>Next step</dt><dd>Change orange buttons to dark text, which gives 7.4:1, and test sending money with new users.</dd></div>
+            </dl>
+          </section>
+
           <!-- ── LEARNINGS ── -->
           <section class="case-section nb-section" id="learnings" data-reveal>
             <div class="nb-eyebrow">Key learnings</div>
@@ -877,42 +897,12 @@ UI system built from scratch</div>
     <!-- ══════════════════════════════════════════
          FOOTER
     ═══════════════════════════════════════════ -->
-    <footer class="nb-footer">
-      <div class="nb-footer-inner">
-        <div class="nb-footer-brand">
-          <img src="/assets/images/DIN.png" alt="DIN Logo" class="nb-footer-logo">
-          <p class="nb-footer-tagline">UI/UX and web designer based in Canada (GTA).</p>
-        </div>
-        <div class="nb-footer-col">
-          <p class="nb-footer-title">Navigation</p>
-          <nav class="nb-footer-nav">
-            <a href="../index.html">Home</a>
-            <a href="../about.html">About</a>
-            <a href="../contactus.html">Contact</a>
-          </nav>
-        </div>
-        <div class="nb-footer-col">
-          <p class="nb-footer-title">Contact</p>
-          <div class="nb-footer-item">dinmukhammed.aisauyt@gmail.com</div>
-          <div class="nb-footer-item">Canada</div>
-        </div>
-        <div class="nb-footer-col">
-          <p class="nb-footer-title">Resume</p>
-          <div class="nb-footer-item"><a href="/assets/images/pdf/Dinmukhammedeng.pdf" download="Dinmukhammed-Aisauyt-CV-EN.pdf">Download CV (PDF)</a></div>
-          <div class="nb-footer-item"><a href="https://www.linkedin.com/in/dinmukhammed-aisauyt/" target="_blank" rel="noopener">LinkedIn</a></div>
-        </div>
-      </div>
-      <div class="nb-footer-bottom">
-        <span>© 2026 Dinmukhammed Aisauyt</span>
-        <span class="nb-footer-case-label">Nova Bank · UI UX Case Study</span>
-        <div class="nb-footer-proj-nav">
-          <a href="../index.html">All projects</a>
-          <a href="unnie-box.html">← Prev</a>
-          <a href="avion.html">Next →</a>
-          <a class="cta" href="../contactus.html">Hire me →</a>
-        </div>
-      </div>
-    </footer>
+    <nav class="case-pager" aria-label="More case studies">
+      <a class="case-pager__link case-pager__link--prev" href="/portfolio/clm.html" rel="prev"><img src="/assets/images/clm/Main_page_home.webp" alt="" loading="lazy" decoding="async"><span class="case-pager__text"><span class="case-pager__label">← Previous case</span><span class="case-pager__name">CLM Mafia</span><span class="case-pager__cat">UI web design · Client project</span></span></a>
+      <a class="case-pager__link case-pager__link--next" href="/portfolio/unnie-box.html" rel="next"><img src="/assets/images/unniebox/main-page.webp" alt="" loading="lazy" decoding="async"><span class="case-pager__text"><span class="case-pager__label">Next case →</span><span class="case-pager__name">UnnieBox</span><span class="case-pager__cat">UI/UX · Concept</span></span></a>
+    </nav>
+
+    <div id="site-footer" data-partial="/footer.html"></div>
 
   </div><!-- /nb-page-wrap -->
 

@@ -132,3 +132,33 @@ ol.dg-list > li::after { content: counter(dg); position: absolute; left: 11px; t
   .dg-cols { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)) !important; gap: 26px 18px; margin-top: 26px; }
   .dg-cols::before, .dg-cols::after, .dg-cols .dg-col::before { display: none !important; }
 }
+
+/* ───────── sitemap look: one colour per branch, solid headers, clear connectors ───────── */
+.dg-ia { --dg-conn: rgba(255, 255, 255, 0.55); }
+.dg-ia .dg-cols > .dg-col:nth-child(1) { --c: #1779a6; }
+.dg-ia .dg-cols > .dg-col:nth-child(2) { --c: #5a8a28; }
+.dg-ia .dg-cols > .dg-col:nth-child(3) { --c: #7845cc; }
+.dg-ia .dg-cols > .dg-col:nth-child(4) { --c: #c9482f; }
+.dg-ia .dg-cols > .dg-col:nth-child(5) { --c: #a86a10; }
+.dg-ia .dg-cols > .dg-col:nth-child(6) { --c: #167a70; }
+
+.dg-ia .dg-trunk .dg-node { background: #3b3f45; border-color: rgba(255, 255, 255, 0.22); color: #fff; font-weight: 500; padding: 10px 20px; border-radius: 8px; }
+.dg-ia .dg-trunk .dg-sep, .dg-ia .dg-trunk .dg-sep::after { background: var(--dg-conn); }
+.dg-ia .dg-trunk .dg-sep { height: 2px; }
+.dg-ia .dg-trunk .dg-sep::after { background: none; border-left-color: var(--dg-conn); }
+
+.dg-ia .dg-cols::before { height: 2px; background: var(--dg-conn); top: -20px; }
+.dg-ia .dg-cols::after { width: 2px; margin-left: -1px; background: var(--dg-conn); top: -39px; height: 19px; }
+.dg-ia .dg-cols:not(.dg-cols--plain) .dg-col::before { width: 2px; margin-left: -1px; background: var(--dg-conn); top: -20px; height: 20px; }
+
+.dg-ia .dg-col__title { background: var(--c); border-color: var(--c); color: #fff; border-radius: 8px; padding: 11px 14px; }
+.dg-ia .dg-list { border-left: 2px solid var(--c); margin-left: 16px; }
+.dg-ia .dg-list > li { background: color-mix(in srgb, var(--c) 24%, transparent); border-color: color-mix(in srgb, var(--c) 65%, transparent); border-radius: 6px; margin-left: 14px; }
+.dg-ia .dg-list > li::before { left: -14px; width: 14px; height: 2px; background: var(--c); }
+.dg-ia .dg-list > li > ul { border-left: 2px solid color-mix(in srgb, var(--c) 60%, transparent); margin-left: 4px; }
+.dg-ia .dg-list > li > ul > li { background: color-mix(in srgb, var(--c) 11%, transparent); color: var(--dg-text); border-color: color-mix(in srgb, var(--c) 40%, transparent); border-style: dashed; margin-left: 12px; }
+.dg-ia .dg-list > li > ul > li::before { left: -12px; width: 12px; height: 2px; background: color-mix(in srgb, var(--c) 60%, transparent); }
+.dg-ia ol.dg-list > li::after { color: rgba(255, 255, 255, 0.75); }
+.dg-ia .dg-col__hint { color: var(--dg-muted); font-weight: 500; }
+.dg-ia .dg-trunk .dg-node { text-align: center; }
+.dg-ia .dg-trunk .dg-node small { display: block; margin-top: 2px; font-size: 12px; font-weight: 400; color: rgba(255, 255, 255, 0.75); }
